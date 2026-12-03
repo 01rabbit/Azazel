@@ -1,5 +1,10 @@
 # Azazel Nexus and Boot Cross-Repository Development Plan
 
+## Gateway topology correction (owner direction, 2026-12-03)
+
+Nexus inherits Edge's WAN-to-protected Ethernet and WLAN AP gateway. Protected services reside downstream; WAN may be wired or wireless. The AP is a transmitting protected interface, not a passive sensor. Capture of transit traffic must not depend on a separate zero-transmit NIC. Independent capture equipment remains a test instrument. This is a target contract, not an implementation or hardware qualification claim. Existing authorization, isolation, audit and fail-closed requirements remain binding. See [#94](https://github.com/01rabbit/Azazel/issues/94) and [Nexus #511](https://github.com/01rabbit/Azazel-Nexus/issues/511).
+
+
 Status: proposed program baseline, with the owner-approved Boot scope correction below (2026-09-28)
 Scope: Azazel, Azazel-Fabric, Azazel-Edge, Azazel-Knowledge, Azazel-Deception, Azazel-Nexus, and Azazel-Boot
 
@@ -257,7 +262,7 @@ Exit gate:
 - model download or verification failure leaves a working Core environment.
 - old-generation replay, renderer/config replacement, path substitution, parallel boot races, and service-default fallback produce zero operational packets/actions.
 - a deployment overlay cannot weaken Edge approval, scope, lease, policy, or trust settings.
-- observation roles remain Layer-3 unnumbered and transmit zero DHCP, RA, mDNS, LLDP, Wi-Fi probe, or other packets through link flap, resume, and driver reload tests.
+- optional dedicated passive-sensor observation roles remain Layer-3 unnumbered and transmit zero DHCP, RA, mDNS, LLDP, Wi-Fi probe, or other packets through link flap, resume, and driver reload tests. Gateway transit capture instead uses explicitly commissioned WAN/protected paths and must not require a silent sensor; those paths necessarily transmit legitimate traffic.
 
 ### R3 — Deterministic Core integration
 
@@ -267,7 +272,7 @@ Deliverables:
 - preserve existing constrained-device support as a separate compatibility profile; Nexus does not call the current device-specific network installer;
 - add a Nexus adapter without moving Edge authority into the integrator;
 - map Fabric evidence, decision, receipt, state, audit, and notification projections alongside Edge-native records;
-- generate capture configuration for one or more approved observation interfaces;
+- generate capture configuration for approved gateway transit interfaces or, optionally, dedicated passive observation interfaces;
 - implement action leases, idempotency, effective-state verification, rollback, and adapter fencing;
 - expose Core health through the common status view.
 
