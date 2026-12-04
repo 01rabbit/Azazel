@@ -1,0 +1,973 @@
+{
+  "candidates": {
+    "DFIR-IRIS": {
+      "decision": "pending",
+      "evidence": {
+        "review": {
+          "path": "adoption.md",
+          "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
+        }
+      },
+      "reason": "See the candidate-specific recommendation and remaining design decision in adoption.md."
+    },
+    "Falco": {
+      "decision": "pending",
+      "evidence": {
+        "review": {
+          "path": "adoption.md",
+          "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
+        }
+      },
+      "reason": "See the candidate-specific recommendation and remaining design decision in adoption.md."
+    },
+    "OpenCTI": {
+      "decision": "pending",
+      "evidence": {
+        "review": {
+          "path": "adoption.md",
+          "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
+        }
+      },
+      "reason": "See the candidate-specific recommendation and remaining design decision in adoption.md."
+    },
+    "Oxylabs": {
+      "decision": "rejected",
+      "evidence": {
+        "design": {
+          "path": "adoption.md",
+          "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
+        },
+        "review": {
+          "path": "attestations/oxylabs.json",
+          "sha256": "9e8270925b6807ac71792b70d710466453432170cb4b69562f76c70a35addc59"
+        }
+      },
+      "reason": "The owner expressly rejected this candidate in Azazel #83."
+    },
+    "Sigma": {
+      "decision": "pending",
+      "evidence": {
+        "review": {
+          "path": "adoption.md",
+          "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
+        }
+      },
+      "reason": "See the candidate-specific recommendation and remaining design decision in adoption.md."
+    },
+    "Suricata": {
+      "decision": "pending",
+      "evidence": {
+        "review": {
+          "path": "adoption.md",
+          "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
+        }
+      },
+      "reason": "See the candidate-specific recommendation and remaining design decision in adoption.md."
+    },
+    "Velociraptor": {
+      "decision": "pending",
+      "evidence": {
+        "review": {
+          "path": "adoption.md",
+          "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
+        }
+      },
+      "reason": "See the candidate-specific recommendation and remaining design decision in adoption.md."
+    },
+    "Wazuh": {
+      "decision": "pending",
+      "evidence": {
+        "review": {
+          "path": "adoption.md",
+          "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
+        }
+      },
+      "reason": "See the candidate-specific recommendation and remaining design decision in adoption.md."
+    },
+    "YARA-X": {
+      "decision": "pending",
+      "evidence": {
+        "review": {
+          "path": "adoption.md",
+          "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
+        }
+      },
+      "reason": "See the candidate-specific recommendation and remaining design decision in adoption.md."
+    },
+    "Zeek": {
+      "decision": "pending",
+      "evidence": {
+        "review": {
+          "path": "adoption.md",
+          "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
+        }
+      },
+      "reason": "See the candidate-specific recommendation and remaining design decision in adoption.md."
+    }
+  },
+  "repositories": {
+    "Azazel": {
+      "classification": "active",
+      "commit": "fea6e0faa80824817c9d1ba064ec359f0ca25883",
+      "profiles": {
+        "azazel-pages": {
+          "architecture": "web",
+          "disposition": "distribution",
+          "evidence": {
+            "review": {
+              "path": "evidence/platforms/README.md",
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
+            },
+            "source": {
+              "path": "evidence/source/Azazel.spdx.json.gz",
+              "sha256": "f4c0bb4d46cd83acf230b84d028d5169ffef72ff9e03b78a8b58efcef3852932"
+            }
+          },
+          "reason": "The published site and its build were inspected; verify the rebuilt site includes the pinned theme and notices and resolve ownership of project artwork.",
+          "status": "blocked"
+        },
+        "azazel-source": {
+          "architecture": "all",
+          "disposition": "source-only",
+          "evidence": {
+            "review": {
+              "path": "evidence/platforms/README.md",
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
+            },
+            "source": {
+              "path": "evidence/source/Azazel.spdx.json.gz",
+              "sha256": "f4c0bb4d46cd83acf230b84d028d5169ffef72ff9e03b78a8b58efcef3852932"
+            }
+          },
+          "reason": "Scope and attribution of the series logo, published assets and inherited brand sources require evidence.",
+          "status": "blocked"
+        }
+      }
+    },
+    "Azazel-Boot": {
+      "classification": "active",
+      "commit": "c9055853b2848c4235952b4c8f813ff754f146f9",
+      "profiles": {
+        "boot-dev-ci": {
+          "architecture": "linux-amd64",
+          "disposition": "source-only",
+          "evidence": {
+            "review": {
+              "path": "evidence/platforms/README.md",
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Boot.spdx.json.gz",
+              "sha256": "20f460acce0dd0e1f320cac8c7298c70c254d6a930c91f23678782b9cdde9bfa"
+            }
+          },
+          "reason": "Resolve the hosted builder, dev dependency notices and the selected PEP 517 setuptools backend for wheel/sdist builds, if such a Boot artifact is produced. Neither Boot source closure qualifies a packaged installation.",
+          "status": "blocked"
+        },
+        "boot-retired-media": {
+          "architecture": "historical",
+          "disposition": "out-of-scope",
+          "evidence": {
+            "exclusion": {
+              "path": "evidence/platforms/README.md",
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
+            },
+            "review": {
+              "path": "attestations/boot-retired-media.json",
+              "sha256": "75d89ac62352ba551bf0b9026b4cdf02c253dd31fb4c474abd343ef26af54a71"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Boot.spdx.json.gz",
+              "sha256": "20f460acce0dd0e1f320cac8c7298c70c254d6a930c91f23678782b9cdde9bfa"
+            }
+          },
+          "reason": "Boot ADR-0012 superseded the historical media builder. Historical assets are tracked in the source inventory.",
+          "status": "excluded"
+        },
+        "boot-scaffold-python": {
+          "architecture": "any-python",
+          "disposition": "source-only",
+          "evidence": {
+            "grant_boot_mit": {
+              "path": "evidence/platforms/boot-scaffold/original-LICENSE.txt",
+              "sha256": "1a74a002cb7bd960142ef0c17b8433ba4d48a95eb8cc8a6db8f19d268e5c8033"
+            },
+            "licenses": {
+              "path": "evidence/platforms/boot-scaffold/licenses.json",
+              "sha256": "fb1b3c977b76fcc0007afa1baa3fc4d912fd01efd7c04d7fbadb502da741c712"
+            },
+            "method": {
+              "path": "evidence/platforms/boot-scaffold/README.md",
+              "sha256": "78d28c61a66ef44895d7ff3743fc02bf13b4707c236f29e74be0344ef2cbb0a0"
+            },
+            "obligations": {
+              "path": "evidence/platforms/boot-scaffold/obligations.json",
+              "sha256": "47357b7a459daaf2ad7463a6fd829f78f45e20add64b97910b6c2dc5ff60ad11"
+            },
+            "proof_licensed_archive": {
+              "path": "evidence/platforms/boot-scaffold/source-archive-proof.json",
+              "sha256": "aa162c475c3b0732a68288ffedd3c851d01a419deaa56a4f4a46939f941011e2"
+            },
+            "review": {
+              "path": "evidence/platforms/boot-scaffold/review.json",
+              "sha256": "3a2261367296f298d812612c809ba638ba54ffc8f6056b3b5e6749e78bf603c7"
+            },
+            "sbom": {
+              "path": "evidence/platforms/boot-scaffold/source.spdx.json",
+              "sha256": "e9d557354dc57a6411f08dc0bf236176720668e984f68c7b858fef1f4cc1c6e4"
+            },
+            "software_replay": {
+              "path": "evidence/platforms/boot-scaffold/runtime-replay.json",
+              "sha256": "5d3eacfa026e205503a44727d6afeade46df0fa9317c0546941944e8bcc75d9b"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Boot.spdx.json.gz",
+              "sha256": "20f460acce0dd0e1f320cac8c7298c70c254d6a930c91f23678782b9cdde9bfa"
+            }
+          },
+          "reason": "Pinned source-only CLI scope verified. The four-module copy retains the original MIT notice and ran directly on operator-provided CPython 3.11 and 3.12 without site packages. Package installation and build environment are outside this closure.",
+          "status": "verified"
+        },
+        "boot-source": {
+          "architecture": "all",
+          "disposition": "source-only",
+          "evidence": {
+            "grant_boot_mit": {
+              "path": "evidence/platforms/boot-source/original-LICENSE.txt",
+              "sha256": "1a74a002cb7bd960142ef0c17b8433ba4d48a95eb8cc8a6db8f19d268e5c8033"
+            },
+            "licenses": {
+              "path": "evidence/platforms/boot-source/licenses.json",
+              "sha256": "cd5aa34ec7314d7896e1ae8c8b1ea265d5a2cc5d382e6f56e44c3643745b8522"
+            },
+            "method": {
+              "path": "evidence/platforms/boot-source/README.md",
+              "sha256": "358e4867d5842091c3caa8bd97e55a342d05422f59b43fd288d0e32e9200724d"
+            },
+            "obligations": {
+              "path": "evidence/platforms/boot-source/obligations.json",
+              "sha256": "b3ab3f860c20d07cd7e01176c951cd2c0398e8e7424a6a4a16037f3c19380cc6"
+            },
+            "proof_licensed_archive": {
+              "path": "evidence/platforms/boot-source/source-archive-proof.json",
+              "sha256": "6ff6d4db596662f3388badf155dd0bf6dfd4fbe7aee49f6ac082974767b648d8"
+            },
+            "review": {
+              "path": "evidence/platforms/boot-source/review.json",
+              "sha256": "91ec3dd0a4bce76640f22ec6c6d5b95ec559ca35cd536dbf9c01becb0fde92a4"
+            },
+            "sbom": {
+              "path": "evidence/platforms/boot-source/source.spdx.json",
+              "sha256": "9836cbbe439d1630573a2ee36b673eda6c6698c0732da27a748473e85b14024e"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Boot.spdx.json.gz",
+              "sha256": "20f460acce0dd0e1f320cac8c7298c70c254d6a930c91f23678782b9cdde9bfa"
+            }
+          },
+          "reason": "Inspected all 27 UTF-8 files at the pinned commit and verified that a complete source-only archive carries the original MIT grant. CI dependencies, generated packages and user-supplied Live media are separate profiles.",
+          "status": "verified"
+        },
+        "boot-user-supplied-live": {
+          "architecture": "amd64",
+          "disposition": "out-of-scope",
+          "evidence": {
+            "exclusion": {
+              "path": "evidence/platforms/README.md",
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
+            },
+            "review": {
+              "path": "attestations/boot-user-supplied-live.json",
+              "sha256": "b1680dd2063ae159b1825bc51d180f9eaf339e858ba6fa4acc215ba3e93018f3"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Boot.spdx.json.gz",
+              "sha256": "20f460acce0dd0e1f320cac8c7298c70c254d6a930c91f23678782b9cdde9bfa"
+            }
+          },
+          "reason": "The user supplies Live media under ADR-0012. Keep the user's medium separate from Boot distribution.",
+          "status": "excluded"
+        }
+      }
+    },
+    "Azazel-Deception": {
+      "classification": "active",
+      "commit": "fe0f44e07b80d2cdbd94a3e2e080415234efaced",
+      "profiles": {
+        "deception-python": {
+          "architecture": "py3-any",
+          "disposition": "distribution",
+          "evidence": {
+            "review": {
+              "path": "evidence/planes/README.md",
+              "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Deception.spdx.json.gz",
+              "sha256": "baa4a68bcdf0a23d3ef51c7b40349f836c7622a625ede1a5ba8714cfd19e5c62"
+            }
+          },
+          "reason": "Complete Python dependency/license closure for delivered profile.",
+          "status": "blocked"
+        },
+        "deception-reference-oci-amd64": {
+          "architecture": "amd64",
+          "disposition": "distribution",
+          "evidence": {
+            "review": {
+              "path": "evidence/planes/README.md",
+              "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Deception.spdx.json.gz",
+              "sha256": "baa4a68bcdf0a23d3ef51c7b40349f836c7622a625ede1a5ba8714cfd19e5c62"
+            }
+          },
+          "reason": "Review original terms, source fulfillment and licenses for the actual image packages.",
+          "status": "blocked"
+        },
+        "deception-reference-oci-arm64": {
+          "architecture": "arm64",
+          "disposition": "distribution",
+          "evidence": {
+            "review": {
+              "path": "evidence/planes/README.md",
+              "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Deception.spdx.json.gz",
+              "sha256": "baa4a68bcdf0a23d3ef51c7b40349f836c7622a625ede1a5ba8714cfd19e5c62"
+            }
+          },
+          "reason": "Review original terms, source fulfillment and licenses for the actual image packages.",
+          "status": "blocked"
+        },
+        "deception-sealed-reference": {
+          "architecture": "all",
+          "disposition": "source-only",
+          "evidence": {
+            "review": {
+              "path": "evidence/planes/README.md",
+              "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Deception.spdx.json.gz",
+              "sha256": "baa4a68bcdf0a23d3ef51c7b40349f836c7622a625ede1a5ba8714cfd19e5c62"
+            }
+          },
+          "reason": "Resolve and review sealed package and build inputs for selected profile.",
+          "status": "blocked"
+        }
+      }
+    },
+    "Azazel-Edge": {
+      "classification": "active",
+      "commit": "298cd0ce9fd26d85b0e07f46d30d4a46f52ee233",
+      "profiles": {
+        "edge-core-amd64": {
+          "architecture": "amd64",
+          "disposition": "distribution",
+          "evidence": {
+            "review": {
+              "path": "evidence/gateway/README.md",
+              "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Edge.spdx.json.gz",
+              "sha256": "2d637c64bbc01ac500cc84696e1f2ddfbb3e8fff7b6a2ae8193b2104f104de3a"
+            }
+          },
+          "reason": "Verify companion notices travel with exact signed package, including native Rust components.",
+          "status": "blocked"
+        },
+        "edge-core-arm64": {
+          "architecture": "arm64",
+          "disposition": "source-only",
+          "evidence": {
+            "review": {
+              "path": "evidence/gateway/README.md",
+              "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Edge.spdx.json.gz",
+              "sha256": "2d637c64bbc01ac500cc84696e1f2ddfbb3e8fff7b6a2ae8193b2104f104de3a"
+            }
+          },
+          "reason": "Review actual platform-specific package and the original license closure before distribution.",
+          "status": "blocked"
+        },
+        "edge-raspberry-pi-standalone": {
+          "architecture": "Pi-arm64",
+          "disposition": "distribution",
+          "evidence": {
+            "review": {
+              "path": "evidence/gateway/README.md",
+              "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Edge.spdx.json.gz",
+              "sha256": "2d637c64bbc01ac500cc84696e1f2ddfbb3e8fff7b6a2ae8193b2104f104de3a"
+            }
+          },
+          "reason": "Resolve exact Raspberry Pi OS, optional software and rule/data redistribution obligations.",
+          "status": "blocked"
+        },
+        "edge-tagged-source": {
+          "architecture": "all",
+          "disposition": "distribution",
+          "evidence": {
+            "published-archives": {
+              "path": "evidence/tagged-archives.json",
+              "sha256": "70a08e5c3614422a95181f4100ad559fe4ed1de0c9c2d9564c67fde037ad889c"
+            },
+            "review": {
+              "path": "evidence/gateway/README.md",
+              "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Edge.spdx.json.gz",
+              "sha256": "2d637c64bbc01ac500cc84696e1f2ddfbb3e8fff7b6a2ae8193b2104f104de3a"
+            }
+          },
+          "reason": "Tagged source archives are hash-checked. Verify inherited font grants and their source notices.",
+          "status": "blocked"
+        }
+      }
+    },
+    "Azazel-Fabric": {
+      "classification": "active",
+      "commit": "5c75f4a6b3948936ad8891f444f5caf4ff3660a9",
+      "profiles": {
+        "fabric-main-dev": {
+          "architecture": "linux-amd64-arm64",
+          "disposition": "source-only",
+          "evidence": {
+            "review": {
+              "path": "evidence/planes/README.md",
+              "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Fabric.spdx.json.gz",
+              "sha256": "cc22f9c44602f0c6b9821d5019f0af98c15493e5a04292f01e9a23eb055124f9"
+            }
+          },
+          "reason": "Close dev, optional and packaging tools beyond representative wheel resolution.",
+          "status": "blocked"
+        },
+        "fabric-nexus-wheel": {
+          "architecture": "py3-any",
+          "disposition": "distribution",
+          "evidence": {
+            "review": {
+              "path": "evidence/planes/README.md",
+              "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Fabric.spdx.json.gz",
+              "sha256": "cc22f9c44602f0c6b9821d5019f0af98c15493e5a04292f01e9a23eb055124f9"
+            }
+          },
+          "reason": "Resolve the pinned consumer wheel against original grants and build dependencies.",
+          "status": "blocked"
+        },
+        "fabric-release": {
+          "architecture": "source",
+          "disposition": "distribution",
+          "evidence": {
+            "published-archives": {
+              "path": "evidence/tagged-archives.json",
+              "sha256": "70a08e5c3614422a95181f4100ad559fe4ed1de0c9c2d9564c67fde037ad889c"
+            },
+            "review": {
+              "path": "evidence/planes/README.md",
+              "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Fabric.spdx.json.gz",
+              "sha256": "cc22f9c44602f0c6b9821d5019f0af98c15493e5a04292f01e9a23eb055124f9"
+            }
+          },
+          "reason": "Validate release contents, complete build provenance and original notices.",
+          "status": "blocked"
+        }
+      }
+    },
+    "Azazel-Gadget": {
+      "classification": "active",
+      "commit": "a598efa0d1b615f00b2f8a191b4afd8484ca7d83",
+      "profiles": {
+        "gadget-pages": {
+          "architecture": "web",
+          "disposition": "distribution",
+          "evidence": {
+            "review": {
+              "path": "evidence/platforms/README.md",
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Gadget.spdx.json.gz",
+              "sha256": "fad2442aa92c25b5334c6afa26045630f6492a2caa90b47cd30204f9a6d9d368"
+            }
+          },
+          "reason": "Resolve web assets, generated site and build environment.",
+          "status": "blocked"
+        },
+        "gadget-pi-default-arm64": {
+          "architecture": "arm64",
+          "disposition": "distribution",
+          "evidence": {
+            "review": {
+              "path": "evidence/platforms/README.md",
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Gadget.spdx.json.gz",
+              "sha256": "fad2442aa92c25b5334c6afa26045630f6492a2caa90b47cd30204f9a6d9d368"
+            }
+          },
+          "reason": "Confirm exact OS and installed software and resolve inherited asset notices.",
+          "status": "blocked"
+        },
+        "gadget-pi-default-armhf": {
+          "architecture": "armhf",
+          "disposition": "distribution",
+          "evidence": {
+            "review": {
+              "path": "evidence/platforms/README.md",
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Gadget.spdx.json.gz",
+              "sha256": "fad2442aa92c25b5334c6afa26045630f6492a2caa90b47cd30204f9a6d9d368"
+            }
+          },
+          "reason": "Confirm exact OS and installed software and resolve inherited asset notices.",
+          "status": "blocked"
+        },
+        "gadget-pi-optional-arm64": {
+          "architecture": "arm64",
+          "disposition": "distribution",
+          "evidence": {
+            "review": {
+              "path": "evidence/platforms/README.md",
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Gadget.spdx.json.gz",
+              "sha256": "fad2442aa92c25b5334c6afa26045630f6492a2caa90b47cd30204f9a6d9d368"
+            }
+          },
+          "reason": "Resolve optional backend and download versions, runtime assets and the OS closure.",
+          "status": "blocked"
+        },
+        "gadget-pi-optional-armhf": {
+          "architecture": "armhf",
+          "disposition": "distribution",
+          "evidence": {
+            "review": {
+              "path": "evidence/platforms/README.md",
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Gadget.spdx.json.gz",
+              "sha256": "fad2442aa92c25b5334c6afa26045630f6492a2caa90b47cd30204f9a6d9d368"
+            }
+          },
+          "reason": "Resolve optional backend and download versions, runtime assets and the OS closure.",
+          "status": "blocked"
+        },
+        "gadget-python-dev-ci": {
+          "architecture": "linux-amd64",
+          "disposition": "source-only",
+          "evidence": {
+            "review": {
+              "path": "evidence/platforms/README.md",
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Gadget.spdx.json.gz",
+              "sha256": "fad2442aa92c25b5334c6afa26045630f6492a2caa90b47cd30204f9a6d9d368"
+            }
+          },
+          "reason": "Resolve test/build tools to an immutable environment and original notices.",
+          "status": "blocked"
+        },
+        "gadget-release-source": {
+          "architecture": "all",
+          "disposition": "distribution",
+          "evidence": {
+            "published-archives": {
+              "path": "evidence/tagged-archives.json",
+              "sha256": "70a08e5c3614422a95181f4100ad559fe4ed1de0c9c2d9564c67fde037ad889c"
+            },
+            "review": {
+              "path": "evidence/platforms/README.md",
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Gadget.spdx.json.gz",
+              "sha256": "fad2442aa92c25b5334c6afa26045630f6492a2caa90b47cd30204f9a6d9d368"
+            }
+          },
+          "reason": "Published tag archive bytes are inventoried. Substantiate inherited licenses before redistribution.",
+          "status": "blocked"
+        },
+        "gadget-source": {
+          "architecture": "all",
+          "disposition": "source-only",
+          "evidence": {
+            "review": {
+              "path": "evidence/platforms/README.md",
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Gadget.spdx.json.gz",
+              "sha256": "fad2442aa92c25b5334c6afa26045630f6492a2caa90b47cd30204f9a6d9d368"
+            }
+          },
+          "reason": "Substantiate rights to the original Zero snapshot and bundled third-party fonts.",
+          "status": "blocked"
+        }
+      }
+    },
+    "Azazel-Knowledge": {
+      "classification": "active",
+      "commit": "ca896c6515e2713a9f5137c3658c22f34602b535",
+      "profiles": {
+        "knowledge-pi-feeds-bundles-arm64": {
+          "architecture": "arm64",
+          "disposition": "distribution",
+          "evidence": {
+            "review": {
+              "path": "evidence/planes/README.md",
+              "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Knowledge.spdx.json.gz",
+              "sha256": "844a5a8b2e6c9f867ecc1dc81082b30d2496f6cbd57dc037d48ab7a9c2b873cb"
+            }
+          },
+          "reason": "Resolve OCI base, feed redistribution, selected data bundles and ARM availability.",
+          "status": "blocked"
+        },
+        "knowledge-pi-feeds-bundles-armhf": {
+          "architecture": "armhf",
+          "disposition": "distribution",
+          "evidence": {
+            "review": {
+              "path": "evidence/planes/README.md",
+              "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Knowledge.spdx.json.gz",
+              "sha256": "844a5a8b2e6c9f867ecc1dc81082b30d2496f6cbd57dc037d48ab7a9c2b873cb"
+            }
+          },
+          "reason": "Resolve OCI base, feed redistribution, selected data bundles and ARM availability.",
+          "status": "blocked"
+        },
+        "knowledge-python": {
+          "architecture": "py3-any",
+          "disposition": "distribution",
+          "evidence": {
+            "review": {
+              "path": "evidence/planes/README.md",
+              "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Knowledge.spdx.json.gz",
+              "sha256": "844a5a8b2e6c9f867ecc1dc81082b30d2496f6cbd57dc037d48ab7a9c2b873cb"
+            }
+          },
+          "reason": "Verify optional and native dependencies and complete the fixed candidate notice review.",
+          "status": "blocked"
+        }
+      }
+    },
+    "Azazel-MIO": {
+      "classification": "active",
+      "commit": "bf1461519de0d2335d559546173667bca3212aef",
+      "profiles": {
+        "mio-guidance-wheel": {
+          "architecture": "py3-any",
+          "disposition": "distribution",
+          "evidence": {
+            "artifacts": {
+              "path": "evidence/planes/consumer-closure/mio-delivery-manifest.json",
+              "sha256": "7126a9231dd88a5c67697098ace9fc809ccd3759ff6c8ab4c6875a40e321a755"
+            },
+            "bundle_receipt": {
+              "path": "evidence/planes/consumer-closure/mio-handoff-receipt.json",
+              "sha256": "6bb84d5078635fa66ef8ab6d2d5e5ac3fa06786e491a83c80c93473b155d2ca2"
+            },
+            "grant_mio_original": {
+              "path": "evidence/planes/consumer-closure/mio-upstream-MIT.txt",
+              "sha256": "d062326d342dbd0c8b87adade05a1b0c79426acf25e853bbfaa72d872de6b369"
+            },
+            "grant_scorer_original": {
+              "path": "evidence/planes/consumer-closure/mio-adapted-scorer-upstream-MIT.txt",
+              "sha256": "d062326d342dbd0c8b87adade05a1b0c79426acf25e853bbfaa72d872de6b369"
+            },
+            "licenses": {
+              "path": "evidence/planes/consumer-closure/mio-license-conclusions.json",
+              "sha256": "1904dcf279c7c7208b42ab8b8497f70d000b1ca9cfceb69e56bac2280912ac93"
+            },
+            "obligations": {
+              "path": "evidence/planes/consumer-closure/mio-fulfilled-obligations.json",
+              "sha256": "6cced71f313d28c0dc34dcd2c6512576ef46d033a53eadb7cafdfea572e0b021"
+            },
+            "proof_regression_and_source": {
+              "path": "evidence/planes/consumer-closure/mio-regression-and-source-receipt.json",
+              "sha256": "783ec57d91c1123c748236a4f46b00d3d37650c94194e57e982a3c62ab9c8c75"
+            },
+            "proof_scorer_notice": {
+              "path": "evidence/planes/consumer-closure/mio-wheel-scorer-attribution.txt",
+              "sha256": "9353c0b60ebfa3474c0ddc908eaf16fd980d00f5e77d87e58758884c3297e505"
+            },
+            "proof_wheel_bytes": {
+              "path": "evidence/planes/consumer-closure/mio-wheel-byte-receipt.json",
+              "sha256": "c263fdad433d9027f4507f723ae5b5743160175598e37b281545113d0eff314f"
+            },
+            "retrieval": {
+              "path": "evidence/planes/consumer-closure/mio-staging-retrieval.json",
+              "sha256": "b45e3a63251ba6f9656edf33b4c29ba8fe408c0762366fbb8c6e6f8a99de9a2d"
+            },
+            "review": {
+              "path": "evidence/planes/consumer-closure/mio-exact-wheel-review-for-integration.json",
+              "sha256": "86009c92c8165a805102971b4404bacacbf8ee1f6bdb87ccf2ac1ac366f0aa26"
+            },
+            "sbom": {
+              "path": "evidence/planes/consumer-closure/mio-consumer-wheel.spdx.json",
+              "sha256": "3ce7b90f1682068ba354a851a9971b19fb5ffa65fa7b9bb13715adad46750ef6"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-MIO.spdx.json.gz",
+              "sha256": "dbbc95da180237d4c87484a52116b36872de467657457aa8a1ad36a50811c437"
+            }
+          },
+          "reason": "Exact pinned MIO consumer wheel, original MIT grants, installed-wheel and source regression, and staged handoff member bytes verified in bounded wheel profile.",
+          "status": "verified"
+        },
+        "mio-standalone-ci": {
+          "architecture": "linux-arm64-amd64",
+          "disposition": "source-only",
+          "evidence": {
+            "review": {
+              "path": "evidence/planes/README.md",
+              "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-MIO.spdx.json.gz",
+              "sha256": "dbbc95da180237d4c87484a52116b36872de467657457aa8a1ad36a50811c437"
+            }
+          },
+          "reason": "Resolve remaining historical standalone candidate and CI inputs.",
+          "status": "blocked"
+        }
+      }
+    },
+    "Azazel-Nexus": {
+      "classification": "active",
+      "commit": "c7d010c50fb3b3eadc992772e5ce5fad29250e74",
+      "profiles": {
+        "nexus-arm64-test": {
+          "architecture": "arm64",
+          "disposition": "source-only",
+          "evidence": {
+            "review": {
+              "path": "evidence/gateway/README.md",
+              "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Nexus.spdx.json.gz",
+              "sha256": "374b74e002c32e0a9ab3e21c5dc17c17c1d5664188c653a7f947227260ce95ce"
+            }
+          },
+          "reason": "Resolve the real-process test image's OS, Python dependencies and builder obligations.",
+          "status": "blocked"
+        },
+        "nexus-debian-live": {
+          "architecture": "amd64",
+          "disposition": "distribution",
+          "evidence": {
+            "review": {
+              "path": "evidence/gateway/README.md",
+              "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Nexus.spdx.json.gz",
+              "sha256": "374b74e002c32e0a9ab3e21c5dc17c17c1d5664188c653a7f947227260ce95ce"
+            }
+          },
+          "reason": "Reconcile the Debian Live installation medium's source, firmware, installer and bootloader obligations.",
+          "status": "blocked"
+        },
+        "nexus-gateway-cp313": {
+          "architecture": "amd64",
+          "disposition": "distribution",
+          "evidence": {
+            "review": {
+              "path": "evidence/gateway/README.md",
+              "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Nexus.spdx.json.gz",
+              "sha256": "374b74e002c32e0a9ab3e21c5dc17c17c1d5664188c653a7f947227260ce95ce"
+            }
+          },
+          "reason": "Reconcile wheel/native libraries and paired notices with the actual signed candidate.",
+          "status": "blocked"
+        },
+        "nexus-offline-cp313-arm64": {
+          "architecture": "arm64",
+          "disposition": "source-only",
+          "evidence": {
+            "review": {
+              "path": "evidence/gateway/README.md",
+              "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Nexus.spdx.json.gz",
+              "sha256": "374b74e002c32e0a9ab3e21c5dc17c17c1d5664188c653a7f947227260ce95ce"
+            }
+          },
+          "reason": "Resolve artifact bytes for the architecture-specific offline lock; test logs identify a different profile.",
+          "status": "blocked"
+        },
+        "nexus-tools-and-optional": {
+          "architecture": "linux",
+          "disposition": "source-only",
+          "evidence": {
+            "review": {
+              "path": "evidence/gateway/README.md",
+              "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Nexus.spdx.json.gz",
+              "sha256": "374b74e002c32e0a9ab3e21c5dc17c17c1d5664188c653a7f947227260ce95ce"
+            }
+          },
+          "reason": "Resolve opt-in tools, external inputs and candidate build environment per selected configuration.",
+          "status": "blocked"
+        },
+        "nexus-uefi-prereqs": {
+          "architecture": "amd64",
+          "disposition": "distribution",
+          "evidence": {
+            "review": {
+              "path": "evidence/gateway/README.md",
+              "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Nexus.spdx.json.gz",
+              "sha256": "374b74e002c32e0a9ab3e21c5dc17c17c1d5664188c653a7f947227260ce95ce"
+            }
+          },
+          "reason": "Signed metadata and verified source-file receipts cover the 248 binary packages. Verify source delivery and retained notices for the admitted distribution.",
+          "status": "blocked"
+        },
+        "nexus-wifi-prereqs": {
+          "architecture": "amd64",
+          "disposition": "distribution",
+          "evidence": {
+            "review": {
+              "path": "evidence/gateway/README.md",
+              "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Nexus.spdx.json.gz",
+              "sha256": "374b74e002c32e0a9ab3e21c5dc17c17c1d5664188c653a7f947227260ce95ce"
+            }
+          },
+          "reason": "Signed metadata and verified source-file receipts cover the 257 binary packages. Verify source delivery and retained notices for the admitted distribution.",
+          "status": "blocked"
+        }
+      }
+    },
+    "Azazel-Pi": {
+      "classification": "archived",
+      "commit": "f1e71caeb1dac267f21b4bf82b53401998a2b6d4",
+      "profiles": {
+        "pi-archive-release-source": {
+          "architecture": "all",
+          "disposition": "distribution",
+          "evidence": {
+            "published-archives": {
+              "path": "evidence/tagged-archives.json",
+              "sha256": "70a08e5c3614422a95181f4100ad559fe4ed1de0c9c2d9564c67fde037ad889c"
+            },
+            "review": {
+              "path": "evidence/platforms/README.md",
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Pi.spdx.json.gz",
+              "sha256": "cdd4e2bc7dcf4154f5f739f4cf97d6bd71053c1662f2d1c89e9bd81d61dee243"
+            }
+          },
+          "reason": "Published archive hashes were checked. Resolve asset origins and any missing notices at each distributed revision.",
+          "status": "blocked"
+        },
+        "pi-archive-source": {
+          "architecture": "all",
+          "disposition": "source-only",
+          "evidence": {
+            "review": {
+              "path": "evidence/platforms/README.md",
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Pi.spdx.json.gz",
+              "sha256": "cdd4e2bc7dcf4154f5f739f4cf97d6bd71053c1662f2d1c89e9bd81d61dee243"
+            }
+          },
+          "reason": "Establish grant for bundled Tamanegi font and historical external content.",
+          "status": "blocked"
+        },
+        "pi-retired-runtime": {
+          "architecture": "Pi-ARM",
+          "disposition": "out-of-scope",
+          "evidence": {
+            "exclusion": {
+              "path": "evidence/platforms/README.md",
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
+            },
+            "review": {
+              "path": "attestations/pi-retired-runtime.json",
+              "sha256": "a68e295d48db377e2a710045df4df0731799925461a534324c744111e65f5739"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Pi.spdx.json.gz",
+              "sha256": "cdd4e2bc7dcf4154f5f739f4cf97d6bd71053c1662f2d1c89e9bd81d61dee243"
+            }
+          },
+          "reason": "Historical deployment superseded by Edge. Surviving assets in current successors remain in scope.",
+          "status": "excluded"
+        }
+      }
+    },
+    "Azazel-Zero": {
+      "classification": "archived",
+      "commit": "51c3739f95e1b56dc1a836e05e2441b957dda507",
+      "profiles": {
+        "zero-archive-source": {
+          "architecture": "all",
+          "disposition": "source-only",
+          "evidence": {
+            "review": {
+              "path": "evidence/platforms/README.md",
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
+            },
+            "source": {
+              "path": "evidence/source/Azazel-Zero.spdx.json.gz",
+              "sha256": "44897936a63406f3692b659dac5cfafe785d42ee9004ee6987752ae7284fb104"
+            }
+          },
+          "reason": "Original tree contains no project license. Verify rights holder and third-party asset origins.",
+          "status": "blocked"
+        }
+      }
+    }
+  },
+  "schema_version": 1
+}

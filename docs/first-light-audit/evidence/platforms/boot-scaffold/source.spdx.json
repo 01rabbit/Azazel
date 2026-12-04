@@ -1,0 +1,164 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "creationInfo": {
+    "created": "2026-12-04T14:16:09Z",
+    "creators": [
+      "Organization: Azazel First Light source audit"
+    ]
+  },
+  "dataLicense": "CC0-1.0",
+  "documentDescribes": [
+    "SPDXRef-BootSource"
+  ],
+  "documentNamespace": "https://github.com/01rabbit/Azazel-Boot/commit/c9055853b2848c4235952b4c8f813ff754f146f9/spdx/boot-scaffold-python-v1",
+  "files": [
+    {
+      "SPDXID": "SPDXRef-File-1",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "18d4f3ff8bc41a8e2bb073a2cdb686c6bd1196df"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1a74a002cb7bd960142ef0c17b8433ba4d48a95eb8cc8a6db8f19d268e5c8033"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "Copyright (c) 2026 Azazel-Boot contributors",
+      "fileName": "./LICENSE",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "MIT"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-2",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "62dac49860774872667a384f30be287051c1bea3"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "7632219174982e4b76090f7de31ef156fdc2e44bd8babf8f680bbc75b41b939e"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./src/azazel_boot/__init__.py",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-3",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "79a3006af66d595bbcc24584ef13ebece581b452"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "862646ee0ce0ee656c75afe93e3c713d70c356dceaf3a89cb311c24eb53bcd2b"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./src/azazel_boot/cli.py",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-4",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "fc2b6624ff32178f6caec716152c9fb013224fc4"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "ba96dded9ebea5e8f8b5e3cf303e314f27b34d7cbaf563160e21c7ac5cb54c93"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./src/azazel_boot/status.py",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-5",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "e0d4b213403f6bcd5d26d1ae0781f81a978ba512"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "7912b8f14d5d5f1ac1847394cb5dabb4b0f918bc0407eb54aaaeee4df79bd5c1"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./src/azazel_boot/version.py",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    }
+  ],
+  "name": "Azazel-Boot boot-scaffold-python c9055853b2848c4235952b4c8f813ff754f146f9",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-BootSource",
+      "comment": "Scope is the tracked Boot source paths represented in this document.",
+      "copyrightText": "Copyright (c) 2026 Azazel-Boot contributors",
+      "downloadLocation": "https://github.com/01rabbit/Azazel-Boot/tree/c9055853b2848c4235952b4c8f813ff754f146f9",
+      "filesAnalyzed": true,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "licenseInfoFromFiles": [
+        "MIT"
+      ],
+      "name": "Azazel-Boot",
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "ecf0e00e0d92fb67879094908ce53830c775a5ce"
+      },
+      "versionInfo": "c9055853b2848c4235952b4c8f813ff754f146f9"
+    }
+  ],
+  "relationships": [
+    {
+      "relatedSpdxElement": "SPDXRef-File-1",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-2",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-3",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-4",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-5",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    }
+  ],
+  "spdxVersion": "SPDX-2.3"
+}

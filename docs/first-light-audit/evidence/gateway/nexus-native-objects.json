@@ -1,0 +1,29 @@
+{
+  "azazel_nexus_runtime/_bootstrap_deadline.cpython-313-x86_64-linux-gnu.so": {
+    "machine": "Advanced Micro Devices X86-64",
+    "needed": [
+      "libc.so.6"
+    ],
+    "sha256": "9284c176e34f9a7cfac0f56505eeffeb4fd4d085b55b62f7cd434c972cb145d5"
+  },
+  "pydantic_core/_pydantic_core.cpython-313-x86_64-linux-gnu.so": {
+    "machine": "Advanced Micro Devices X86-64",
+    "needed": [
+      "libgcc_s.so.1",
+      "librt.so.1",
+      "libpthread.so.0",
+      "libdl.so.2",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "sha256": "c63bccc94fa837683c2bc9f006f3dbe87f0252893135e055e12b7bf8213228ad"
+  },
+  "yaml/_yaml.cpython-313-x86_64-linux-gnu.so": {
+    "machine": "Advanced Micro Devices X86-64",
+    "needed": [
+      "libpthread.so.0",
+      "libc.so.6"
+    ],
+    "sha256": "3f91601d7da50f3d1521e807f04820be198ccaedc2a89094d69031cf8928d8af"
+  }
+}

@@ -1,0 +1,94 @@
+name: First Light audit
+
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+    inputs:
+      review_pr:
+        description: Merged audit PR for this exact main commit
+        required: true
+        type: string
+      audit_commit:
+        description: Full approved merge commit
+        required: true
+        type: string
+      artifact_run:
+        description: Optional run containing archived staged delivery files
+        required: false
+        type: string
+      artifact_id:
+        description: Optional immutable Actions artifact ID for staged delivery files
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  evidence-integrity:
+    name: First Light evidence integrity
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Test the verifier
+        run: python3 -B -m unittest discover -s dev/first-light-83 -v
+      - name: Check evidence integrity
+        run: python3 dev/first-light-83/verify.py integrity
+      - name: Report current readiness
+        shell: bash
+        run: |
+          status=0
+          report=$(python3 dev/first-light-83/verify.py readiness) || status=$?
+          case "$status" in
+            0|1) ;;
+            *) exit "$status" ;;
+          esac
+          {
+            printf '%s\n' '### First Light readiness' '~~~text'
+            printf '%s\n' "$report"
+            printf '%s\n' '~~~'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  audit-readiness:
+    name: First Light release readiness (blocking)
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    permissions:
+      actions: read
+      contents: read
+      pull-requests: read
+    needs: evidence-integrity
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify reviewed release commit on protected main
+        run: python3 dev/first-light-83/release_review.py "$REVIEW_PR" "$AUDIT_COMMIT"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REVIEW_PR: ${{ inputs.review_pr }}
+          AUDIT_COMMIT: ${{ inputs.audit_commit }}
+      - name: Replay source hashes from pinned upstream commits
+        run: python3 -B dev/replay-audit-sources.py
+      - name: Validate optional delivery archive selection
+        shell: bash
+        run: |
+          if [[ -n "$ARTIFACT_RUN$ARTIFACT_ID" ]]; then
+            [[ "$ARTIFACT_RUN" =~ ^[1-9][0-9]*$ && "$ARTIFACT_ID" =~ ^[1-9][0-9]*$ ]]
+          fi
+        env:
+          ARTIFACT_RUN: ${{ inputs.artifact_run }}
+          ARTIFACT_ID: ${{ inputs.artifact_id }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        if: inputs.artifact_id != ''
+        with:
+          artifact-ids: ${{ inputs.artifact_id }}
+          run-id: ${{ inputs.artifact_run }}
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/delivery
+          merge-multiple: true
+      - name: Verify actual delivery bytes and the closed software audit
+        run: python3 dev/first-light-83/verify.py readiness --artifact-dir "$RUNNER_TEMP/delivery"

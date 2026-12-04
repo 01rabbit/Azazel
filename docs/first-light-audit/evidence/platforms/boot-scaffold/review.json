@@ -1,0 +1,89 @@
+{
+  "artifacts": {
+    "grant_boot_mit": {
+      "path": "evidence/platforms/boot-scaffold/original-LICENSE.txt",
+      "sha256": "1a74a002cb7bd960142ef0c17b8433ba4d48a95eb8cc8a6db8f19d268e5c8033"
+    },
+    "licenses": {
+      "path": "evidence/platforms/boot-scaffold/licenses.json",
+      "sha256": "fb1b3c977b76fcc0007afa1baa3fc4d912fd01efd7c04d7fbadb502da741c712"
+    },
+    "method": {
+      "path": "evidence/platforms/boot-scaffold/README.md",
+      "sha256": "78d28c61a66ef44895d7ff3743fc02bf13b4707c236f29e74be0344ef2cbb0a0"
+    },
+    "obligations": {
+      "path": "evidence/platforms/boot-scaffold/obligations.json",
+      "sha256": "47357b7a459daaf2ad7463a6fd829f78f45e20add64b97910b6c2dc5ff60ad11"
+    },
+    "proof_licensed_archive": {
+      "path": "evidence/platforms/boot-scaffold/source-archive-proof.json",
+      "sha256": "aa162c475c3b0732a68288ffedd3c851d01a419deaa56a4f4a46939f941011e2"
+    },
+    "sbom": {
+      "path": "evidence/platforms/boot-scaffold/source.spdx.json",
+      "sha256": "e9d557354dc57a6411f08dc0bf236176720668e984f68c7b858fef1f4cc1c6e4"
+    },
+    "software_replay": {
+      "path": "evidence/platforms/boot-scaffold/runtime-replay.json",
+      "sha256": "5d3eacfa026e205503a44727d6afeade46df0fa9317c0546941944e8bcc75d9b"
+    },
+    "source": {
+      "path": "evidence/source/Azazel-Boot.spdx.json.gz",
+      "sha256": "20f460acce0dd0e1f320cac8c7298c70c254d6a930c91f23678782b9cdde9bfa"
+    }
+  },
+  "checks": {
+    "coverage": {
+      "build": {
+        "reason": "No installer, build or produced package is part of this profile. git archive copies exact tracked bytes.",
+        "status": "not-applicable"
+      },
+      "data": {
+        "reason": "The checked subset consists of four Python modules and the root LICENSE.",
+        "status": "not-applicable"
+      },
+      "development": {
+        "reason": "No development environment is shipped. Manifest and workflow declarations are source files; dependency environment is tracked in boot-dev-ci.",
+        "status": "not-applicable"
+      },
+      "native": {
+        "reason": "The checked source copy contains no native executable or bundled standard library binary.",
+        "status": "not-applicable"
+      },
+      "oci": {
+        "reason": "The checked source copy contains no OCI images or layers.",
+        "status": "not-applicable"
+      },
+      "optional": {
+        "reason": "Source-only scope ships no optional dependency payload. Development extras have separate scope.",
+        "status": "not-applicable"
+      },
+      "os": {
+        "reason": "No OS or interpreter is included. Existing host and CPython runtime are operator supplies.",
+        "status": "not-applicable"
+      },
+      "rules": {
+        "reason": "The checked source copy contains no external rule payload.",
+        "status": "not-applicable"
+      },
+      "runtime": {
+        "reason": "Direct source execution imports four Python standard library modules, one future directive, and local Boot modules. No application third-party requirement is declared.",
+        "status": "audited"
+      }
+    },
+    "license_review": "passed",
+    "obligations": "passed"
+  },
+  "open_items": [],
+  "result": "accepted",
+  "reviewer": "Codex independent normal review (adoption lane)",
+  "scope": {
+    "architecture": "any-python",
+    "commit": "c9055853b2848c4235952b4c8f813ff754f146f9",
+    "disposition": "source-only",
+    "profile": "boot-scaffold-python",
+    "repository": "Azazel-Boot",
+    "status": "verified"
+  }
+}

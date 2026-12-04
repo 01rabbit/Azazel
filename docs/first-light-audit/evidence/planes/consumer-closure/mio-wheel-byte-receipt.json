@@ -1,0 +1,284 @@
+{
+  "bundle": {
+    "filename": "azazel-nexus-gateway-amd64-d6a5633.tar.gz",
+    "manifest_sha256": "bee09887fb2150969c3ad34ea3cac557c87b78b433e1f17a3ce931fcd45fe4d3",
+    "nexus_source_commit": "d6a5633a62f02121118d3fc4f2e7c86c939e797f",
+    "sha256": "eeda835cfc8468d80beb415976912238d97e75a011179569ec48e3b4883ed713",
+    "status": "unsigned local rehearsal handoff, no deployment or publication authorization",
+    "target": "debian-13-x86_64-cp313"
+  },
+  "lock_receipts": {
+    "aarch64": {
+      "member": {
+        "sha256": "9268474f1504d709b489fc3bd697ca62f7d867da7f1cd5bb586459272ff47188",
+        "version": "0.1.0.dev20261108+gitguidance8"
+      },
+      "path": "packaging/offline/requirements-aarch64-cp313.lock",
+      "sha256": "c3c96333c049b050a712f14b4c132930cb5cb527440804c2e0b1272b82902c06"
+    },
+    "x86_64": {
+      "member": {
+        "sha256": "9268474f1504d709b489fc3bd697ca62f7d867da7f1cd5bb586459272ff47188",
+        "version": "0.1.0.dev20261108+gitguidance8"
+      },
+      "path": "packaging/offline/requirements-x86_64-cp313.lock",
+      "sha256": "83bb6ba2cf2d8e58e09cbdf5da2a9927e89e726c432dd5a72cff36b02eb2a5ab"
+    }
+  },
+  "member": {
+    "kind": "wheel",
+    "mode": "0644",
+    "path": "wheels/azazel_mio-0.1.0.dev20261108+gitguidance8-py3-none-any.whl",
+    "requirement": "azazel-mio==0.1.0.dev20261108+gitguidance8",
+    "sha256": "9268474f1504d709b489fc3bd697ca62f7d867da7f1cd5bb586459272ff47188",
+    "size": 184674,
+    "source": "built:https://github.com/01rabbit/Azazel-MIO.git@4511f1fcb4618a9675bc33abceeb606a60349583 (commit 4511f1fcb4618a9675bc33abceeb606a60349583; hash-pinned in packaging/offline/requirements-x86_64-cp313.lock)"
+  },
+  "members": [
+    {
+      "path": "azazel_mio-0.1.0.dev20261108+gitguidance8.dist-info/METADATA",
+      "sha256": "283a528b14fde99a2cecbff5f9d9d4c00fa769544654b06547d6d9ab91d04d34",
+      "size": 284,
+      "source_path": null
+    },
+    {
+      "path": "azazel_mio-0.1.0.dev20261108+gitguidance8.dist-info/RECORD",
+      "sha256": "9f2d3efbee84c16ab549ff5aa77368f25a7f03e5f374ccdf814e8d5191a2bada",
+      "size": 3552,
+      "source_path": null
+    },
+    {
+      "path": "azazel_mio-0.1.0.dev20261108+gitguidance8.dist-info/WHEEL",
+      "sha256": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1",
+      "size": 91,
+      "source_path": null
+    },
+    {
+      "path": "azazel_mio-0.1.0.dev20261108+gitguidance8.dist-info/entry_points.txt",
+      "sha256": "d6779d7ed4468fe16fbdc4cfd9727e9368c4880c7c44e7b390f1a3bef447293b",
+      "size": 47,
+      "source_path": null
+    },
+    {
+      "path": "azazel_mio-0.1.0.dev20261108+gitguidance8.dist-info/licenses/LICENSE",
+      "sha256": "d062326d342dbd0c8b87adade05a1b0c79426acf25e853bbfaa72d872de6b369",
+      "size": 1081,
+      "source_path": "LICENSE"
+    },
+    {
+      "path": "azazel_mio-0.1.0.dev20261108+gitguidance8.dist-info/licenses/LICENSES/edge-tactical-scorer-MIT.txt",
+      "sha256": "9353c0b60ebfa3474c0ddc908eaf16fd980d00f5e77d87e58758884c3297e505",
+      "size": 1287,
+      "source_path": "LICENSES/edge-tactical-scorer-MIT.txt"
+    },
+    {
+      "path": "azazel_mio-0.1.0.dev20261108+gitguidance8.dist-info/top_level.txt",
+      "sha256": "4a3476c1ca16101415adcaed4afd3b64d20e043cbfbd8704223615f7446556bb",
+      "size": 11,
+      "source_path": null
+    },
+    {
+      "path": "azazel_mio/__init__.py",
+      "sha256": "bfa10724451228a09eb849d7242042a8e8359f8af0c71543e55d697ea38af1fb",
+      "size": 1860,
+      "source_path": "src/azazel_mio/__init__.py"
+    },
+    {
+      "path": "azazel_mio/assessment.py",
+      "sha256": "762bcd329930e171b252d1ceace38a01163931096830ebc646957aeda7026a6a",
+      "size": 3395,
+      "source_path": "src/azazel_mio/assessment.py"
+    },
+    {
+      "path": "azazel_mio/assessment_routing.py",
+      "sha256": "9167b64e3583379a3d9e054cf702407e788992b526ececd8de1696d11a6f05a1",
+      "size": 11128,
+      "source_path": "src/azazel_mio/assessment_routing.py"
+    },
+    {
+      "path": "azazel_mio/assistant.py",
+      "sha256": "34ead80dc1bbcfdb359a5f8047aa05b8c8b4ea580c78e7b6b4c1290b080b256c",
+      "size": 75988,
+      "source_path": "src/azazel_mio/assistant.py"
+    },
+    {
+      "path": "azazel_mio/broker.py",
+      "sha256": "96a2a79896246bf3af73f982f1c40efe955d936e6f946befc219ba7984d84bc2",
+      "size": 43865,
+      "source_path": "src/azazel_mio/broker.py"
+    },
+    {
+      "path": "azazel_mio/budget.py",
+      "sha256": "d648ca1808572ca25d43ca767a1fbf967587d58c14d377a9e74bb17d8efc78aa",
+      "size": 1817,
+      "source_path": "src/azazel_mio/budget.py"
+    },
+    {
+      "path": "azazel_mio/claim_audit.py",
+      "sha256": "96500c84d64083d512cbe2e8d8348a32d53e80c174eec9907306a4b6f16afb51",
+      "size": 10676,
+      "source_path": "src/azazel_mio/claim_audit.py"
+    },
+    {
+      "path": "azazel_mio/cli.py",
+      "sha256": "6ca8b5ac80727b768d03d87cf0907399773150c10467284e32a3daeee9b09a72",
+      "size": 32600,
+      "source_path": "src/azazel_mio/cli.py"
+    },
+    {
+      "path": "azazel_mio/contracts.py",
+      "sha256": "beefd42ce3bfdf3605697e7982f2cb889461777eb6db763bb096c6cde28a138f",
+      "size": 45690,
+      "source_path": "src/azazel_mio/contracts.py"
+    },
+    {
+      "path": "azazel_mio/evidence_gap_scoring.py",
+      "sha256": "6ddfa781070580c515bd76a6448f786f1f2219481924e0c8864f255a29a2eea1",
+      "size": 11594,
+      "source_path": "src/azazel_mio/evidence_gap_scoring.py"
+    },
+    {
+      "path": "azazel_mio/fast_assessment.py",
+      "sha256": "8f8636ab863bdcfe24b0e9fd2a3fe9d305afe216b9fa11d3441e076e96f91059",
+      "size": 7351,
+      "source_path": "src/azazel_mio/fast_assessment.py"
+    },
+    {
+      "path": "azazel_mio/frame_builder.py",
+      "sha256": "9c83ce887ad1572c1322c6a47e08bb7d9f7bb4e15d12f9713c6b461eff7e292b",
+      "size": 16252,
+      "source_path": "src/azazel_mio/frame_builder.py"
+    },
+    {
+      "path": "azazel_mio/grounding.py",
+      "sha256": "c877df292bc47cac0d1a651691d13c6a623afb97b1fd8ccb9d0cbb0735ea7e1b",
+      "size": 10904,
+      "source_path": "src/azazel_mio/grounding.py"
+    },
+    {
+      "path": "azazel_mio/guidance.py",
+      "sha256": "115d124a73b6aec1ffdb846e4f8895d6f4bbac92da3422aeade274b25ed90cd6",
+      "size": 24044,
+      "source_path": "src/azazel_mio/guidance.py"
+    },
+    {
+      "path": "azazel_mio/handoff.py",
+      "sha256": "2b67a85acbac533bcaf35c9a4e56f3167ccc8bbbae374aa2b801b5def10fb5fe",
+      "size": 11622,
+      "source_path": "src/azazel_mio/handoff.py"
+    },
+    {
+      "path": "azazel_mio/id_grammar.py",
+      "sha256": "43efec4bc7b48592685f2de4fc9312116594ed02d3835180e3d249b6d78c5d0f",
+      "size": 10691,
+      "source_path": "src/azazel_mio/id_grammar.py"
+    },
+    {
+      "path": "azazel_mio/ir_adapter.py",
+      "sha256": "6285e059336841dd0ac4a3c982752ebaee1d13604cc3ac98628bcfa912fed138",
+      "size": 15206,
+      "source_path": "src/azazel_mio/ir_adapter.py"
+    },
+    {
+      "path": "azazel_mio/learning_data.py",
+      "sha256": "95b8db876e5b1c2e70813d8d3ebe56aab401b977a0fd329116e13c6fea4f18d6",
+      "size": 13014,
+      "source_path": "src/azazel_mio/learning_data.py"
+    },
+    {
+      "path": "azazel_mio/learning_offline.py",
+      "sha256": "656b82de4a9153e23b4ca89ed8e28614c69b91ed371276432489002d28d3298c",
+      "size": 20486,
+      "source_path": "src/azazel_mio/learning_offline.py"
+    },
+    {
+      "path": "azazel_mio/lifecycle.py",
+      "sha256": "5e14ef11a6b77cb6b818965a737b69799d9885b8d67b311e79d21a9b9d114b2c",
+      "size": 34441,
+      "source_path": "src/azazel_mio/lifecycle.py"
+    },
+    {
+      "path": "azazel_mio/model_adapter.py",
+      "sha256": "52b9e09fd98ff0f884f8d09eb252eab0fae91485b803bf0bfb5bc6ac8fbb8b8a",
+      "size": 3834,
+      "source_path": "src/azazel_mio/model_adapter.py"
+    },
+    {
+      "path": "azazel_mio/model_schema.py",
+      "sha256": "bc9aaf6d043c498303709454cdccc8c9bc14f980a207cc724680492564adb64d",
+      "size": 6923,
+      "source_path": "src/azazel_mio/model_schema.py"
+    },
+    {
+      "path": "azazel_mio/observation_objectives.py",
+      "sha256": "d125d0ecb86997cbfd3efa990aa099b429d32f06e3086f7c9d909db484e968a3",
+      "size": 10325,
+      "source_path": "src/azazel_mio/observation_objectives.py"
+    },
+    {
+      "path": "azazel_mio/operator_feedback.py",
+      "sha256": "9ec438263d907be3d782adf22f6987c12e815696e7ddcd634a1b0b014146f099",
+      "size": 8630,
+      "source_path": "src/azazel_mio/operator_feedback.py"
+    },
+    {
+      "path": "azazel_mio/playbook.py",
+      "sha256": "a79890b0d47e0ace7ab68488d84af73245aff84447cbc7cd5ee45fefe47633d6",
+      "size": 52218,
+      "source_path": "src/azazel_mio/playbook.py"
+    },
+    {
+      "path": "azazel_mio/playbook_ranker.py",
+      "sha256": "b38c040418612623f702f905aee703e3886230f355403f93288f5c81be78a59b",
+      "size": 11015,
+      "source_path": "src/azazel_mio/playbook_ranker.py"
+    },
+    {
+      "path": "azazel_mio/ranking_registry.py",
+      "sha256": "118a1250641f6da040e49268a5dd0e8e1422211cb9b592319c1b83bbdd5ded75",
+      "size": 7935,
+      "source_path": "src/azazel_mio/ranking_registry.py"
+    },
+    {
+      "path": "azazel_mio/reasoning.py",
+      "sha256": "76c1177ca0b2d7aa38e2fd8d37a490ba43c9b41311b2b589aea15cdd6692bf1c",
+      "size": 49303,
+      "source_path": "src/azazel_mio/reasoning.py"
+    },
+    {
+      "path": "azazel_mio/redaction.py",
+      "sha256": "5b3dee017f0bbb19846549fcc0b7472e118f00681a31df9b5b45aabe0b287dcd",
+      "size": 19087,
+      "source_path": "src/azazel_mio/redaction.py"
+    },
+    {
+      "path": "azazel_mio/replay.py",
+      "sha256": "5553bada9d00cdd88fba032475cc9375afeb3c488a685ce25fbe69ee858ee76f",
+      "size": 1299,
+      "source_path": "src/azazel_mio/replay.py"
+    },
+    {
+      "path": "azazel_mio/snapshot_input.py",
+      "sha256": "d8be71556af0b03618cb51a97c141fd8b1cd480b2f5a7d1ac5aec79c105127d5",
+      "size": 20586,
+      "source_path": "src/azazel_mio/snapshot_input.py"
+    },
+    {
+      "path": "azazel_mio/tactical_grounding.py",
+      "sha256": "80accdfd59982792736792a670c798d81c83a7331211905717b38b939f08ab6f",
+      "size": 17219,
+      "source_path": "src/azazel_mio/tactical_grounding.py"
+    },
+    {
+      "path": "azazel_mio/trace.py",
+      "sha256": "4cebc905454547ced61bef25c91c175c5abaf4637c91e7e032f9ee01492a0dd0",
+      "size": 1217,
+      "source_path": "src/azazel_mio/trace.py"
+    }
+  ],
+  "record_integrity": "All wheel members and sizes matched RECORD. Only RECORD itself lacks its own checksum.",
+  "runtime_closure": [],
+  "wheel_generator": "setuptools (84.0.0)",
+  "wheel_requires_dist": [],
+  "wheel_source_commit": "4511f1fcb4618a9675bc33abceeb606a60349583"
+}

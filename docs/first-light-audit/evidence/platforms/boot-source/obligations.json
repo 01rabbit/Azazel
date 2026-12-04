@@ -1,0 +1,208 @@
+{
+  "components": {
+    "SPDXRef-BootSource": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-1": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-10": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-11": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-12": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-13": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-14": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-15": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-16": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-17": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-18": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-19": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-2": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-20": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-21": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-22": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-23": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-24": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-25": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-26": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-27": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-3": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-4": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-5": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-6": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-7": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-8": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-9": {
+      "evidence": [
+        "proof_licensed_archive"
+      ],
+      "reason": "The checked source archive includes original LICENSE bytes and the copyright/permission notice with every scoped file. The checked commitment applies to this copy. Copies or substantial portions must carry the same notice on redistribution.",
+      "status": "satisfied"
+    }
+  },
+  "scope": {
+    "architecture": "all",
+    "commit": "c9055853b2848c4235952b4c8f813ff754f146f9",
+    "disposition": "source-only",
+    "profile": "boot-source",
+    "repository": "Azazel-Boot",
+    "status": "verified"
+  }
+}

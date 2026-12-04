@@ -1,0 +1,2428 @@
+{
+  "ahash@0.8.12": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "cfg-if@1.0.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "getrandom@0.3.3"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": "cfg(not(all(target_arch = \"arm\", target_os = \"none\")))"
+          }
+        ],
+        "package": "once_cell@1.21.3"
+      },
+      {
+        "kinds": [
+          {
+            "kind": "build",
+            "target": null
+          }
+        ],
+        "package": "version_check@0.9.5"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "zerocopy@0.8.25"
+      }
+    ],
+    "features": [
+      "default",
+      "getrandom",
+      "runtime-rng",
+      "std"
+    ]
+  },
+  "aho-corasick@1.1.3": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "memchr@2.7.4"
+      }
+    ],
+    "features": [
+      "perf-literal",
+      "std"
+    ]
+  },
+  "allocator-api2@0.2.21": {
+    "dependencies": [],
+    "features": [
+      "alloc"
+    ]
+  },
+  "autocfg@1.3.0": {
+    "dependencies": [],
+    "features": []
+  },
+  "base64@0.22.1": {
+    "dependencies": [],
+    "features": [
+      "alloc",
+      "default",
+      "std"
+    ]
+  },
+  "bitvec@1.0.1": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "funty@2.0.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "radium@0.7.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "tap@1.0.1"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "wyz@0.5.1"
+      }
+    ],
+    "features": [
+      "alloc",
+      "atomic",
+      "default",
+      "std"
+    ]
+  },
+  "cfg-if@1.0.0": {
+    "dependencies": [],
+    "features": []
+  },
+  "displaydoc@0.2.5": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "proc-macro2@1.0.86"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "quote@1.0.44"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "syn@2.0.82"
+      }
+    ],
+    "features": []
+  },
+  "enum_dispatch@0.3.13": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "once_cell@1.21.3"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "proc-macro2@1.0.86"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "quote@1.0.44"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "syn@2.0.82"
+      }
+    ],
+    "features": []
+  },
+  "equivalent@1.0.2": {
+    "dependencies": [],
+    "features": []
+  },
+  "foldhash@0.2.0": {
+    "dependencies": [],
+    "features": []
+  },
+  "form_urlencoded@1.2.2": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "percent-encoding@2.3.2"
+      }
+    ],
+    "features": [
+      "alloc",
+      "std"
+    ]
+  },
+  "funty@2.0.0": {
+    "dependencies": [],
+    "features": []
+  },
+  "getrandom@0.3.3": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "cfg-if@1.0.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": "cfg(all(any(target_os = \"linux\", target_os = \"android\"), not(any(all(target_os = \"linux\", target_env = \"\"), getrandom_backend = \"custom\", getrandom_backend = \"linux_raw\", getrandom_backend = \"rdrand\", getrandom_backend = \"rndr\"))))"
+          },
+          {
+            "kind": null,
+            "target": "cfg(any(target_os = \"dragonfly\", target_os = \"freebsd\", target_os = \"hurd\", target_os = \"illumos\", target_os = \"cygwin\", all(target_os = \"horizon\", target_arch = \"arm\")))"
+          },
+          {
+            "kind": null,
+            "target": "cfg(any(target_os = \"haiku\", target_os = \"redox\", target_os = \"nto\", target_os = \"aix\"))"
+          },
+          {
+            "kind": null,
+            "target": "cfg(any(target_os = \"ios\", target_os = \"visionos\", target_os = \"watchos\", target_os = \"tvos\"))"
+          },
+          {
+            "kind": null,
+            "target": "cfg(any(target_os = \"macos\", target_os = \"openbsd\", target_os = \"vita\", target_os = \"emscripten\"))"
+          },
+          {
+            "kind": null,
+            "target": "cfg(target_os = \"netbsd\")"
+          },
+          {
+            "kind": null,
+            "target": "cfg(target_os = \"solaris\")"
+          },
+          {
+            "kind": null,
+            "target": "cfg(target_os = \"vxworks\")"
+          }
+        ],
+        "package": "libc@0.2.185"
+      }
+    ],
+    "features": []
+  },
+  "hashbrown@0.16.1": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "allocator-api2@0.2.21"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "equivalent@1.0.2"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "foldhash@0.2.0"
+      }
+    ],
+    "features": [
+      "allocator-api2",
+      "default",
+      "default-hasher",
+      "equivalent",
+      "inline-more",
+      "raw-entry"
+    ]
+  },
+  "heck@0.5.0": {
+    "dependencies": [],
+    "features": []
+  },
+  "hex@0.4.3": {
+    "dependencies": [],
+    "features": [
+      "alloc",
+      "default",
+      "std"
+    ]
+  },
+  "icu_collections@1.5.0": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "displaydoc@0.2.5"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "yoke@0.7.4"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "zerofrom@0.1.4"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "zerovec@0.10.4"
+      }
+    ],
+    "features": []
+  },
+  "icu_locid@1.5.0": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "displaydoc@0.2.5"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "litemap@0.7.3"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "tinystr@0.7.6"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "writeable@0.5.5"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "zerovec@0.10.4"
+      }
+    ],
+    "features": [
+      "zerovec"
+    ]
+  },
+  "icu_locid_transform@1.5.0": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "displaydoc@0.2.5"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "icu_locid@1.5.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "icu_locid_transform_data@1.5.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "icu_provider@1.5.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "tinystr@0.7.6"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "zerovec@0.10.4"
+      }
+    ],
+    "features": [
+      "compiled_data"
+    ]
+  },
+  "icu_locid_transform_data@1.5.0": {
+    "dependencies": [],
+    "features": []
+  },
+  "icu_normalizer@1.5.0": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "displaydoc@0.2.5"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "icu_collections@1.5.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "icu_normalizer_data@1.5.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "icu_properties@1.5.1"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "icu_provider@1.5.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "smallvec@1.15.1"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "utf16_iter@1.0.5"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "utf8_iter@1.0.4"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "write16@1.0.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "zerovec@0.10.4"
+      }
+    ],
+    "features": [
+      "compiled_data",
+      "default"
+    ]
+  },
+  "icu_normalizer_data@1.5.0": {
+    "dependencies": [],
+    "features": []
+  },
+  "icu_properties@1.5.1": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "displaydoc@0.2.5"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "icu_collections@1.5.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "icu_locid_transform@1.5.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "icu_properties_data@1.5.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "icu_provider@1.5.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "tinystr@0.7.6"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "zerovec@0.10.4"
+      }
+    ],
+    "features": [
+      "compiled_data",
+      "default"
+    ]
+  },
+  "icu_properties_data@1.5.0": {
+    "dependencies": [],
+    "features": []
+  },
+  "icu_provider@1.5.0": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "displaydoc@0.2.5"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "icu_locid@1.5.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "icu_provider_macros@1.5.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "stable_deref_trait@1.2.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "tinystr@0.7.6"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "writeable@0.5.5"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "yoke@0.7.4"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "zerofrom@0.1.4"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "zerovec@0.10.4"
+      }
+    ],
+    "features": [
+      "macros"
+    ]
+  },
+  "icu_provider_macros@1.5.0": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "proc-macro2@1.0.86"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "quote@1.0.44"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "syn@2.0.82"
+      }
+    ],
+    "features": []
+  },
+  "idna@1.1.0": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "idna_adapter@1.2.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "smallvec@1.15.1"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "utf8_iter@1.0.4"
+      }
+    ],
+    "features": [
+      "alloc",
+      "compiled_data",
+      "default",
+      "std"
+    ]
+  },
+  "idna_adapter@1.2.0": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "icu_normalizer@1.5.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "icu_properties@1.5.1"
+      }
+    ],
+    "features": [
+      "compiled_data"
+    ]
+  },
+  "itoa@1.0.11": {
+    "dependencies": [],
+    "features": []
+  },
+  "jiter@0.14.0": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "ahash@0.8.12"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "bitvec@1.0.1"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "lexical-parse-float@1.0.5"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "num-bigint@0.4.6"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "num-traits@0.2.19"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "pyo3@0.28.3"
+      },
+      {
+        "kinds": [
+          {
+            "kind": "build",
+            "target": null
+          }
+        ],
+        "package": "pyo3-build-config@0.28.3"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "smallvec@1.15.1"
+      }
+    ],
+    "features": [
+      "default",
+      "num-bigint",
+      "python"
+    ]
+  },
+  "lexical-parse-float@1.0.5": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "lexical-parse-integer@1.0.5"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "lexical-util@1.0.6"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "static_assertions@1.1.0"
+      }
+    ],
+    "features": [
+      "default",
+      "format",
+      "std"
+    ]
+  },
+  "lexical-parse-integer@1.0.5": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "lexical-util@1.0.6"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "static_assertions@1.1.0"
+      }
+    ],
+    "features": [
+      "format",
+      "std"
+    ]
+  },
+  "lexical-util@1.0.6": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "static_assertions@1.1.0"
+      }
+    ],
+    "features": [
+      "floats",
+      "format",
+      "integers",
+      "parse",
+      "parse-floats",
+      "parse-integers",
+      "std"
+    ]
+  },
+  "libc@0.2.185": {
+    "dependencies": [],
+    "features": [
+      "default",
+      "std"
+    ]
+  },
+  "litemap@0.7.3": {
+    "dependencies": [],
+    "features": [
+      "alloc"
+    ]
+  },
+  "lru@0.16.3": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "hashbrown@0.16.1"
+      }
+    ],
+    "features": [
+      "default",
+      "hashbrown"
+    ]
+  },
+  "memchr@2.7.4": {
+    "dependencies": [],
+    "features": [
+      "alloc",
+      "std"
+    ]
+  },
+  "num-bigint@0.4.6": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "num-integer@0.1.46"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "num-traits@0.2.19"
+      }
+    ],
+    "features": [
+      "default",
+      "std"
+    ]
+  },
+  "num-integer@0.1.46": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "num-traits@0.2.19"
+      }
+    ],
+    "features": [
+      "i128",
+      "std"
+    ]
+  },
+  "num-traits@0.2.19": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": "build",
+            "target": null
+          }
+        ],
+        "package": "autocfg@1.3.0"
+      }
+    ],
+    "features": [
+      "default",
+      "i128",
+      "std"
+    ]
+  },
+  "once_cell@1.21.3": {
+    "dependencies": [],
+    "features": [
+      "alloc",
+      "default",
+      "race",
+      "std"
+    ]
+  },
+  "percent-encoding@2.3.2": {
+    "dependencies": [],
+    "features": [
+      "alloc",
+      "default",
+      "std"
+    ]
+  },
+  "proc-macro2@1.0.86": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "unicode-ident@1.0.12"
+      }
+    ],
+    "features": [
+      "default",
+      "proc-macro"
+    ]
+  },
+  "pydantic-core@2.46.5": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "ahash@0.8.12"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "base64@0.22.1"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "enum_dispatch@0.3.13"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "hashbrown@0.16.1"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "hex@0.4.3"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "idna@1.1.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "jiter@0.14.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "lru@0.16.3"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "num-bigint@0.4.6"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "num-traits@0.2.19"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "percent-encoding@2.3.2"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          },
+          {
+            "kind": "dev",
+            "target": null
+          }
+        ],
+        "package": "pyo3@0.28.3"
+      },
+      {
+        "kinds": [
+          {
+            "kind": "build",
+            "target": null
+          }
+        ],
+        "package": "pyo3-build-config@0.28.3"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "regex@1.12.3"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "serde@1.0.228"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "serde_json@1.0.149"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "smallvec@1.15.1"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "speedate@0.17.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "strum@0.27.2"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "strum_macros@0.27.2"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "url@2.5.8"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "uuid@1.23.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": "build",
+            "target": null
+          }
+        ],
+        "package": "version_check@0.9.5"
+      }
+    ],
+    "features": []
+  },
+  "pyo3-build-config@0.28.3": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          },
+          {
+            "kind": "build",
+            "target": null
+          }
+        ],
+        "package": "python3-dll-a@0.2.14"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          },
+          {
+            "kind": "build",
+            "target": null
+          }
+        ],
+        "package": "target-lexicon@0.13.4"
+      }
+    ],
+    "features": [
+      "default",
+      "generate-import-lib",
+      "resolve-config"
+    ]
+  },
+  "pyo3-ffi@0.28.3": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "libc@0.2.185"
+      },
+      {
+        "kinds": [
+          {
+            "kind": "build",
+            "target": null
+          }
+        ],
+        "package": "pyo3-build-config@0.28.3"
+      }
+    ],
+    "features": [
+      "default",
+      "generate-import-lib"
+    ]
+  },
+  "pyo3-macros-backend@0.28.3": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "heck@0.5.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "proc-macro2@1.0.86"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          },
+          {
+            "kind": "build",
+            "target": null
+          }
+        ],
+        "package": "pyo3-build-config@0.28.3"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "quote@1.0.44"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "syn@2.0.82"
+      }
+    ],
+    "features": []
+  },
+  "pyo3-macros@0.28.3": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "proc-macro2@1.0.86"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "pyo3-macros-backend@0.28.3"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "quote@1.0.44"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "syn@2.0.82"
+      }
+    ],
+    "features": []
+  },
+  "pyo3@0.28.3": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "libc@0.2.185"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "num-bigint@0.4.6"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "num-traits@0.2.19"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "once_cell@1.21.3"
+      },
+      {
+        "kinds": [
+          {
+            "kind": "build",
+            "target": null
+          }
+        ],
+        "package": "pyo3-build-config@0.28.3"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "pyo3-ffi@0.28.3"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "pyo3-macros@0.28.3"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "smallvec@1.15.1"
+      }
+    ],
+    "features": [
+      "auto-initialize",
+      "default",
+      "generate-import-lib",
+      "macros",
+      "num-bigint",
+      "py-clone",
+      "pyo3-macros",
+      "smallvec"
+    ]
+  },
+  "python3-dll-a@0.2.14": {
+    "dependencies": [],
+    "features": []
+  },
+  "quote@1.0.44": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "proc-macro2@1.0.86"
+      }
+    ],
+    "features": [
+      "default",
+      "proc-macro"
+    ]
+  },
+  "radium@0.7.0": {
+    "dependencies": [],
+    "features": []
+  },
+  "regex-automata@0.4.13": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "aho-corasick@1.1.3"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "memchr@2.7.4"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "regex-syntax@0.8.5"
+      }
+    ],
+    "features": [
+      "alloc",
+      "dfa-onepass",
+      "hybrid",
+      "meta",
+      "nfa-backtrack",
+      "nfa-pikevm",
+      "nfa-thompson",
+      "perf-inline",
+      "perf-literal",
+      "perf-literal-multisubstring",
+      "perf-literal-substring",
+      "std",
+      "syntax",
+      "unicode",
+      "unicode-age",
+      "unicode-bool",
+      "unicode-case",
+      "unicode-gencat",
+      "unicode-perl",
+      "unicode-script",
+      "unicode-segment",
+      "unicode-word-boundary"
+    ]
+  },
+  "regex-syntax@0.8.5": {
+    "dependencies": [],
+    "features": [
+      "default",
+      "std",
+      "unicode",
+      "unicode-age",
+      "unicode-bool",
+      "unicode-case",
+      "unicode-gencat",
+      "unicode-perl",
+      "unicode-script",
+      "unicode-segment"
+    ]
+  },
+  "regex@1.12.3": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "aho-corasick@1.1.3"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "memchr@2.7.4"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "regex-automata@0.4.13"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "regex-syntax@0.8.5"
+      }
+    ],
+    "features": [
+      "default",
+      "perf",
+      "perf-backtrack",
+      "perf-cache",
+      "perf-dfa",
+      "perf-inline",
+      "perf-literal",
+      "perf-onepass",
+      "std",
+      "unicode",
+      "unicode-age",
+      "unicode-bool",
+      "unicode-case",
+      "unicode-gencat",
+      "unicode-perl",
+      "unicode-script",
+      "unicode-segment"
+    ]
+  },
+  "serde@1.0.228": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "serde_core@1.0.228"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "serde_derive@1.0.228"
+      }
+    ],
+    "features": [
+      "alloc",
+      "default",
+      "derive",
+      "serde_derive",
+      "std"
+    ]
+  },
+  "serde_core@1.0.228": {
+    "dependencies": [],
+    "features": [
+      "alloc",
+      "result",
+      "std"
+    ]
+  },
+  "serde_derive@1.0.228": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "proc-macro2@1.0.86"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "quote@1.0.44"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "syn@2.0.82"
+      }
+    ],
+    "features": [
+      "default"
+    ]
+  },
+  "serde_json@1.0.149": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "itoa@1.0.11"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "memchr@2.7.4"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "serde_core@1.0.228"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "zmij@1.0.6"
+      }
+    ],
+    "features": [
+      "arbitrary_precision",
+      "default",
+      "std"
+    ]
+  },
+  "smallvec@1.15.1": {
+    "dependencies": [],
+    "features": [
+      "const_generics"
+    ]
+  },
+  "speedate@0.17.0": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "lexical-parse-float@1.0.5"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "strum@0.27.2"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "strum_macros@0.27.2"
+      }
+    ],
+    "features": []
+  },
+  "stable_deref_trait@1.2.0": {
+    "dependencies": [],
+    "features": [
+      "alloc"
+    ]
+  },
+  "static_assertions@1.1.0": {
+    "dependencies": [],
+    "features": []
+  },
+  "strum@0.27.2": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "strum_macros@0.27.2"
+      }
+    ],
+    "features": [
+      "default",
+      "derive",
+      "std",
+      "strum_macros"
+    ]
+  },
+  "strum_macros@0.27.2": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "heck@0.5.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "proc-macro2@1.0.86"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "quote@1.0.44"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "syn@2.0.82"
+      }
+    ],
+    "features": []
+  },
+  "syn@2.0.82": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "proc-macro2@1.0.86"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "quote@1.0.44"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "unicode-ident@1.0.12"
+      }
+    ],
+    "features": [
+      "clone-impls",
+      "default",
+      "derive",
+      "extra-traits",
+      "fold",
+      "full",
+      "parsing",
+      "printing",
+      "proc-macro",
+      "visit",
+      "visit-mut"
+    ]
+  },
+  "synstructure@0.13.1": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "proc-macro2@1.0.86"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "quote@1.0.44"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "syn@2.0.82"
+      }
+    ],
+    "features": [
+      "default",
+      "proc-macro"
+    ]
+  },
+  "tap@1.0.1": {
+    "dependencies": [],
+    "features": []
+  },
+  "target-lexicon@0.13.4": {
+    "dependencies": [],
+    "features": [
+      "default"
+    ]
+  },
+  "tinystr@0.7.6": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "displaydoc@0.2.5"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "zerovec@0.10.4"
+      }
+    ],
+    "features": [
+      "alloc",
+      "zerovec"
+    ]
+  },
+  "unicode-ident@1.0.12": {
+    "dependencies": [],
+    "features": []
+  },
+  "url@2.5.8": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "form_urlencoded@1.2.2"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "idna@1.1.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "percent-encoding@2.3.2"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "serde@1.0.228"
+      }
+    ],
+    "features": [
+      "default",
+      "std"
+    ]
+  },
+  "utf16_iter@1.0.5": {
+    "dependencies": [],
+    "features": []
+  },
+  "utf8_iter@1.0.4": {
+    "dependencies": [],
+    "features": []
+  },
+  "uuid@1.23.0": {
+    "dependencies": [],
+    "features": [
+      "default",
+      "std"
+    ]
+  },
+  "version_check@0.9.5": {
+    "dependencies": [],
+    "features": []
+  },
+  "write16@1.0.0": {
+    "dependencies": [],
+    "features": [
+      "alloc"
+    ]
+  },
+  "writeable@0.5.5": {
+    "dependencies": [],
+    "features": []
+  },
+  "wyz@0.5.1": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "tap@1.0.1"
+      }
+    ],
+    "features": []
+  },
+  "yoke-derive@0.7.4": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "proc-macro2@1.0.86"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "quote@1.0.44"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "syn@2.0.82"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "synstructure@0.13.1"
+      }
+    ],
+    "features": []
+  },
+  "yoke@0.7.4": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "serde@1.0.228"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "stable_deref_trait@1.2.0"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "yoke-derive@0.7.4"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "zerofrom@0.1.4"
+      }
+    ],
+    "features": [
+      "alloc",
+      "default",
+      "derive",
+      "zerofrom"
+    ]
+  },
+  "zerocopy@0.8.25": {
+    "dependencies": [],
+    "features": [
+      "simd"
+    ]
+  },
+  "zerofrom-derive@0.1.4": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "proc-macro2@1.0.86"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "quote@1.0.44"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "syn@2.0.82"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "synstructure@0.13.1"
+      }
+    ],
+    "features": []
+  },
+  "zerofrom@0.1.4": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "zerofrom-derive@0.1.4"
+      }
+    ],
+    "features": [
+      "alloc",
+      "derive"
+    ]
+  },
+  "zerovec-derive@0.10.3": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "proc-macro2@1.0.86"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "quote@1.0.44"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "syn@2.0.82"
+      }
+    ],
+    "features": []
+  },
+  "zerovec@0.10.4": {
+    "dependencies": [
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "yoke@0.7.4"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "zerofrom@0.1.4"
+      },
+      {
+        "kinds": [
+          {
+            "kind": null,
+            "target": null
+          }
+        ],
+        "package": "zerovec-derive@0.10.3"
+      }
+    ],
+    "features": [
+      "derive",
+      "yoke"
+    ]
+  },
+  "zmij@1.0.6": {
+    "dependencies": [],
+    "features": []
+  }
+}

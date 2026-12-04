@@ -1,0 +1,4 @@
+linux/amd64	pkg:docker/docker/buildkit-syft-scanner@stable-1?platform=linux%2Famd64	79e7b013cbec16bbb436f312819a49a4a57752b2270c1a9332ae1a10fcc82a68
+linux/amd64	pkg:docker/nginx@1.27-alpine?platform=linux%2Famd64	65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10
+linux/arm64	pkg:docker/docker/buildkit-syft-scanner@stable-1?platform=linux%2Famd64	79e7b013cbec16bbb436f312819a49a4a57752b2270c1a9332ae1a10fcc82a68
+linux/arm64	pkg:docker/nginx@1.27-alpine?platform=linux%2Farm64	65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10

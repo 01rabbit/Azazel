@@ -1,0 +1,18 @@
+{
+  "artifacts": {
+    "design": {
+      "path": "adoption.md",
+      "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
+    }
+  },
+  "checks": {
+    "design": "passed"
+  },
+  "open_items": [],
+  "result": "accepted",
+  "reviewer": "Codex series audit, verified owner disposition in Azazel #83",
+  "scope": {
+    "candidate": "Oxylabs",
+    "decision": "rejected"
+  }
+}

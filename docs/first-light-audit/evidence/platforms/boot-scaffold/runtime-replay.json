@@ -1,0 +1,78 @@
+{
+  "direct_imports_by_file": {
+    "src/azazel_boot/__init__.py": [
+      "azazel_boot.version"
+    ],
+    "src/azazel_boot/cli.py": [
+      "__future__",
+      "argparse",
+      "azazel_boot.status",
+      "dataclasses",
+      "json",
+      "sys"
+    ],
+    "src/azazel_boot/status.py": [
+      "__future__",
+      "dataclasses"
+    ],
+    "src/azazel_boot/version.py": []
+  },
+  "entry_point": "azazel_boot.cli:main",
+  "invocation": [
+    "python",
+    "-B",
+    "-P",
+    "-S",
+    "-m",
+    "azazel_boot.cli",
+    "status",
+    "--json"
+  ],
+  "operator_supplied_interpreter_declaration": ">=3.11",
+  "project_runtime_requirements": [],
+  "runs": [
+    {
+      "flags": [
+        "-B",
+        "-P",
+        "-S"
+      ],
+      "help_exit": 0,
+      "human_status_exit": 0,
+      "interpreter": "Python 3.11.18",
+      "json_exit": 0,
+      "json_stdout": {
+        "authority": [],
+        "installer": "not implemented",
+        "operational": false,
+        "product": "Azazel-Boot Responder",
+        "product_code": "AZ-03",
+        "supported_host_environments": []
+      },
+      "site_packages_absent": true,
+      "tree_unchanged": true
+    },
+    {
+      "flags": [
+        "-B",
+        "-P",
+        "-S"
+      ],
+      "help_exit": 0,
+      "human_status_exit": 0,
+      "interpreter": "Python 3.12.14",
+      "json_exit": 0,
+      "json_stdout": {
+        "authority": [],
+        "installer": "not implemented",
+        "operational": false,
+        "product": "Azazel-Boot Responder",
+        "product_code": "AZ-03",
+        "supported_host_environments": []
+      },
+      "site_packages_absent": true,
+      "tree_unchanged": true
+    }
+  ],
+  "target": "Linux x86_64"
+}

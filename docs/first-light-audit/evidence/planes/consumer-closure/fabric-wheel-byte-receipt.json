@@ -1,0 +1,603 @@
+{
+  "bundle": {
+    "filename": "azazel-nexus-gateway-amd64-d6a5633.tar.gz",
+    "manifest_sha256": "bee09887fb2150969c3ad34ea3cac557c87b78b433e1f17a3ce931fcd45fe4d3",
+    "nexus_source_commit": "d6a5633a62f02121118d3fc4f2e7c86c939e797f",
+    "sha256": "eeda835cfc8468d80beb415976912238d97e75a011179569ec48e3b4883ed713",
+    "status": "unsigned local rehearsal handoff, no deployment or publication authorization",
+    "target": "debian-13-x86_64-cp313"
+  },
+  "lock_receipts": {
+    "aarch64": {
+      "member": {
+        "sha256": "b22356fd672cd60471606d3a7b73ccdba99091e680fedd854381a29d76e21424",
+        "version": "0.10.0"
+      },
+      "path": "packaging/offline/requirements-aarch64-cp313.lock",
+      "sha256": "c3c96333c049b050a712f14b4c132930cb5cb527440804c2e0b1272b82902c06"
+    },
+    "x86_64": {
+      "member": {
+        "sha256": "b22356fd672cd60471606d3a7b73ccdba99091e680fedd854381a29d76e21424",
+        "version": "0.10.0"
+      },
+      "path": "packaging/offline/requirements-x86_64-cp313.lock",
+      "sha256": "83bb6ba2cf2d8e58e09cbdf5da2a9927e89e726c432dd5a72cff36b02eb2a5ab"
+    }
+  },
+  "member": {
+    "kind": "wheel",
+    "mode": "0644",
+    "path": "wheels/azazel_fabric-0.10.0-py3-none-any.whl",
+    "requirement": "azazel-fabric==0.10.0",
+    "sha256": "b22356fd672cd60471606d3a7b73ccdba99091e680fedd854381a29d76e21424",
+    "size": 174346,
+    "source": "built:https://github.com/01rabbit/Azazel-Fabric.git@397fcce7a87ca7ab1a5e84bc196c44d70c404907 (tag v0.10.0 = 397fcce7a87ca7ab1a5e84bc196c44d70c404907; hash-pinned in packaging/offline/requirements-x86_64-cp313.lock)"
+  },
+  "members": [
+    {
+      "path": "azazel_fabric-0.10.0.dist-info/METADATA",
+      "sha256": "09b69e2bb675d598f6599152c0ecafe08c240917752a3d77d246aeabf3bf7d33",
+      "size": 10792,
+      "source_path": null
+    },
+    {
+      "path": "azazel_fabric-0.10.0.dist-info/RECORD",
+      "sha256": "9f07a996e13d89ecd1bcb2ff201214ff25de3143cf29297e197351a0630af2cb",
+      "size": 7241,
+      "source_path": null
+    },
+    {
+      "path": "azazel_fabric-0.10.0.dist-info/WHEEL",
+      "sha256": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1",
+      "size": 91,
+      "source_path": null
+    },
+    {
+      "path": "azazel_fabric-0.10.0.dist-info/licenses/LICENSE",
+      "sha256": "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b",
+      "size": 1083,
+      "source_path": "LICENSE"
+    },
+    {
+      "path": "azazel_fabric-0.10.0.dist-info/top_level.txt",
+      "sha256": "c2b733b9084f86c6aa2eab2f1838a36a74de0ed0b61c3f20e0b5ae56fb401004",
+      "size": 14,
+      "source_path": null
+    },
+    {
+      "path": "azazel_fabric/__init__.py",
+      "sha256": "c8ac4d40e973afa2c8352600711e3b4db9f37233f1d9fa7df7df45b086ab0483",
+      "size": 2312,
+      "source_path": "src/azazel_fabric/__init__.py"
+    },
+    {
+      "path": "azazel_fabric/api/__init__.py",
+      "sha256": "816b1854650634f4a828e13a05960c66e8184be3a3b8f4376ee43451ef50e862",
+      "size": 1379,
+      "source_path": "src/azazel_fabric/api/__init__.py"
+    },
+    {
+      "path": "azazel_fabric/api/auth.py",
+      "sha256": "bf9e41bb862799271425dbf4306d5fd66357599c74afab48d6224fb187d0648e",
+      "size": 2027,
+      "source_path": "src/azazel_fabric/api/auth.py"
+    },
+    {
+      "path": "azazel_fabric/api/errors.py",
+      "sha256": "fd8fcc41a9e4356e825ca99ac71e18753fd9e417b586e0f51d82182da06fd0e9",
+      "size": 2756,
+      "source_path": "src/azazel_fabric/api/errors.py"
+    },
+    {
+      "path": "azazel_fabric/api/roles.py",
+      "sha256": "d34744859f6a53924be63719e0cfd24f62ac4497c859c558669a02f98641a5d7",
+      "size": 1593,
+      "source_path": "src/azazel_fabric/api/roles.py"
+    },
+    {
+      "path": "azazel_fabric/audit/__init__.py",
+      "sha256": "a97806947136e8f2236b34878a85f454428e3fe0003795b52a20fa16c8b9fae1",
+      "size": 1085,
+      "source_path": "src/azazel_fabric/audit/__init__.py"
+    },
+    {
+      "path": "azazel_fabric/audit/events.py",
+      "sha256": "a1eb1663205e1104e4545a290eba0bf3279e420205dea73f4cd492ca92460bb9",
+      "size": 2813,
+      "source_path": "src/azazel_fabric/audit/events.py"
+    },
+    {
+      "path": "azazel_fabric/audit/jsonl.py",
+      "sha256": "86c1f21da61b10cbb00ecbf78336b0e7cbf1b639fcfa3b0ae0a1fce0c43fbe69",
+      "size": 2412,
+      "source_path": "src/azazel_fabric/audit/jsonl.py"
+    },
+    {
+      "path": "azazel_fabric/cti_contracts/__init__.py",
+      "sha256": "70d2eb160b810e5b4273dff20eaab08588fad5e5f8aeaef553142c945359c9aa",
+      "size": 1038,
+      "source_path": "src/azazel_fabric/cti_contracts/__init__.py"
+    },
+    {
+      "path": "azazel_fabric/cti_contracts/advisory.py",
+      "sha256": "87467c59d5de87b99207e6be05616050a75422484d04e0763d9d7f376f70b301",
+      "size": 2703,
+      "source_path": "src/azazel_fabric/cti_contracts/advisory.py"
+    },
+    {
+      "path": "azazel_fabric/cti_contracts/context.py",
+      "sha256": "2c566e0b0b01f4ad2d029d1cb76472a749b87bfe15df3669fd80b5385862b863",
+      "size": 4895,
+      "source_path": "src/azazel_fabric/cti_contracts/context.py"
+    },
+    {
+      "path": "azazel_fabric/cti_contracts/ingest.py",
+      "sha256": "c9b1a395fa8cfa06121e8d5cf842763ecd82f87b4855e94e0de8906fa8714cd4",
+      "size": 1373,
+      "source_path": "src/azazel_fabric/cti_contracts/ingest.py"
+    },
+    {
+      "path": "azazel_fabric/cti_contracts/reactions.py",
+      "sha256": "a03f5f0a6f5c1fdf822dfe8a8da3c027dc9d1771b243bca3b0dd794024ebad75",
+      "size": 552,
+      "source_path": "src/azazel_fabric/cti_contracts/reactions.py"
+    },
+    {
+      "path": "azazel_fabric/deception_contracts/__init__.py",
+      "sha256": "04689a7b92774c5d37c1338b2e75344291bb1b5feee7d296c0ae39dd3326bfe8",
+      "size": 3103,
+      "source_path": "src/azazel_fabric/deception_contracts/__init__.py"
+    },
+    {
+      "path": "azazel_fabric/deception_contracts/decision_signing.py",
+      "sha256": "be208ff242667b3c626818457ccbf6242f78a458894c7058b9ac596e6f7dc4fe",
+      "size": 4084,
+      "source_path": "src/azazel_fabric/deception_contracts/decision_signing.py"
+    },
+    {
+      "path": "azazel_fabric/deception_contracts/models.py",
+      "sha256": "ec4f9324a6562eb4124d2e604761a034c1cfd0ddf8ebc646df3707e34a9a7c21",
+      "size": 15412,
+      "source_path": "src/azazel_fabric/deception_contracts/models.py"
+    },
+    {
+      "path": "azazel_fabric/deception_contracts/observation.py",
+      "sha256": "d0ebb847a1351095c62367aba47cb322aa28a36d8acebbc36674988b3841d6c1",
+      "size": 6601,
+      "source_path": "src/azazel_fabric/deception_contracts/observation.py"
+    },
+    {
+      "path": "azazel_fabric/deception_contracts/transitions.py",
+      "sha256": "1da8dfff29b8676127e092fb6d6494c4c1fa71513ebb93306e6884e9bc90af1f",
+      "size": 5164,
+      "source_path": "src/azazel_fabric/deception_contracts/transitions.py"
+    },
+    {
+      "path": "azazel_fabric/deception_contracts/validation.py",
+      "sha256": "788a7e75aa378454e3baab4a41b59dfc9a23c9df0b9e91a0c5946b3a56341934",
+      "size": 5416,
+      "source_path": "src/azazel_fabric/deception_contracts/validation.py"
+    },
+    {
+      "path": "azazel_fabric/deception_integrity.py",
+      "sha256": "7a7b4a64c01ff0e2b0e8accd56f0587ef2ae9233b07e669ecdcaec908185a203",
+      "size": 4251,
+      "source_path": "src/azazel_fabric/deception_integrity.py"
+    },
+    {
+      "path": "azazel_fabric/effect_contracts/__init__.py",
+      "sha256": "a1ca1c516c97d0ef1599e66b84af478da47fe234b56835f6638e99730f90ea6c",
+      "size": 2911,
+      "source_path": "src/azazel_fabric/effect_contracts/__init__.py"
+    },
+    {
+      "path": "azazel_fabric/effect_contracts/authority.py",
+      "sha256": "7aea162cfb652612760469cdaf35b1050301fae9a1295d5993094ebcbc9d4841",
+      "size": 3649,
+      "source_path": "src/azazel_fabric/effect_contracts/authority.py"
+    },
+    {
+      "path": "azazel_fabric/effect_contracts/models.py",
+      "sha256": "b468ff275b323483e3b419181ce708d49ec781d7a9d8218071182fd3ce4ef8f1",
+      "size": 29089,
+      "source_path": "src/azazel_fabric/effect_contracts/models.py"
+    },
+    {
+      "path": "azazel_fabric/effect_contracts/refs.py",
+      "sha256": "382f8260d80095a763b0c5f14397eaf6e223527e05b56ebee9547a7f1076a3ac",
+      "size": 6892,
+      "source_path": "src/azazel_fabric/effect_contracts/refs.py"
+    },
+    {
+      "path": "azazel_fabric/effect_contracts/validation.py",
+      "sha256": "62280ab315367d8529ae045d5785f9d7efa6dffd2bc9c9d24684a772d6c03fca",
+      "size": 14388,
+      "source_path": "src/azazel_fabric/effect_contracts/validation.py"
+    },
+    {
+      "path": "azazel_fabric/engagement_contracts/__init__.py",
+      "sha256": "3b680bb93d8a940c5ca3a1fb5b57a19b6474f010f867175c7fb3073b9773aba4",
+      "size": 1371,
+      "source_path": "src/azazel_fabric/engagement_contracts/__init__.py"
+    },
+    {
+      "path": "azazel_fabric/engagement_contracts/models.py",
+      "sha256": "ea8ceb35c78af0bac71fbfa13f81160ec6287ef585ebe1f5e5c0188960b93908",
+      "size": 7554,
+      "source_path": "src/azazel_fabric/engagement_contracts/models.py"
+    },
+    {
+      "path": "azazel_fabric/engagement_contracts/validation.py",
+      "sha256": "7a11f5d58e4cf911513a2318597f874d686af6dd2b2301d32c2ec82293ddb573",
+      "size": 4719,
+      "source_path": "src/azazel_fabric/engagement_contracts/validation.py"
+    },
+    {
+      "path": "azazel_fabric/external_security_contracts/__init__.py",
+      "sha256": "42ad38c8380fa2763118cc071495f66b4498ea2e07da03f1f91762e9e5927e88",
+      "size": 4774,
+      "source_path": "src/azazel_fabric/external_security_contracts/__init__.py"
+    },
+    {
+      "path": "azazel_fabric/external_security_contracts/models.py",
+      "sha256": "92c3a01f47211da53f6a36865d3e44044243566758897915b16ddb93d4658554",
+      "size": 41613,
+      "source_path": "src/azazel_fabric/external_security_contracts/models.py"
+    },
+    {
+      "path": "azazel_fabric/external_security_contracts/validation.py",
+      "sha256": "8dce6a9a4bbccb30668f47203af237bb2c31616b9b9e4ac2fb26b5f9ca920070",
+      "size": 45149,
+      "source_path": "src/azazel_fabric/external_security_contracts/validation.py"
+    },
+    {
+      "path": "azazel_fabric/knowledge_context.py",
+      "sha256": "5ed0cad89f3701ceea9cfa9048c3107afbf790d3cc362041fb6f8853e8f52fde",
+      "size": 15552,
+      "source_path": "src/azazel_fabric/knowledge_context.py"
+    },
+    {
+      "path": "azazel_fabric/mio_contracts/__init__.py",
+      "sha256": "a26f4ebae909e93f50ccd9bed586c12773c991469d3e7c87348caa54e5a8f521",
+      "size": 1606,
+      "source_path": "src/azazel_fabric/mio_contracts/__init__.py"
+    },
+    {
+      "path": "azazel_fabric/mio_contracts/models.py",
+      "sha256": "2708f1c35e0166d2f0d5118bd41f814ec8dd515ee9e20d0c845a08a81672568e",
+      "size": 13145,
+      "source_path": "src/azazel_fabric/mio_contracts/models.py"
+    },
+    {
+      "path": "azazel_fabric/mio_contracts/validation.py",
+      "sha256": "2fd9d549ec1be4f23fb507a78b4e5ba9f0a9d3c62a3d387629a844bb87b0a433",
+      "size": 9357,
+      "source_path": "src/azazel_fabric/mio_contracts/validation.py"
+    },
+    {
+      "path": "azazel_fabric/notify/__init__.py",
+      "sha256": "fb1b555b767914d5e4cea5c0f84c1783edc13d99b6001b3fa38699411a2352e3",
+      "size": 712,
+      "source_path": "src/azazel_fabric/notify/__init__.py"
+    },
+    {
+      "path": "azazel_fabric/notify/model.py",
+      "sha256": "3323446739bcdb53a5047ce14ca0aab4e38b1944cc7a101e025e8ae2ae7a0b5a",
+      "size": 1531,
+      "source_path": "src/azazel_fabric/notify/model.py"
+    },
+    {
+      "path": "azazel_fabric/notify/transports.py",
+      "sha256": "77a861c488c5c317b991acf270e6e2164b2ed28fd5180d810876d0056009d560",
+      "size": 2185,
+      "source_path": "src/azazel_fabric/notify/transports.py"
+    },
+    {
+      "path": "azazel_fabric/outcome_contracts/__init__.py",
+      "sha256": "3d653d5acde1e9e31fe34e3e168734eec9a764665df48068b266e966a8a84f99",
+      "size": 696,
+      "source_path": "src/azazel_fabric/outcome_contracts/__init__.py"
+    },
+    {
+      "path": "azazel_fabric/outcome_contracts/models.py",
+      "sha256": "5e9a450f7c2150496988971c428234bf803b315cbde34aed77aa98e3d19e288e",
+      "size": 6626,
+      "source_path": "src/azazel_fabric/outcome_contracts/models.py"
+    },
+    {
+      "path": "azazel_fabric/outcome_contracts/validation.py",
+      "sha256": "df13b8995e0ba66d9285cff1d4d1b23019c89cc46cffc540f2130c9eb3485efd",
+      "size": 6060,
+      "source_path": "src/azazel_fabric/outcome_contracts/validation.py"
+    },
+    {
+      "path": "azazel_fabric/paths/__init__.py",
+      "sha256": "2baef53ed9aef2f246230d28f8b32c945531c203dca975ba6cbc2bba611cf44f",
+      "size": 1098,
+      "source_path": "src/azazel_fabric/paths/__init__.py"
+    },
+    {
+      "path": "azazel_fabric/paths/migration.py",
+      "sha256": "092e4b71313fc484b0ace4f6ae95f17b085ec0705a772669aae4ca02d93d2d50",
+      "size": 3241,
+      "source_path": "src/azazel_fabric/paths/migration.py"
+    },
+    {
+      "path": "azazel_fabric/paths/schema.py",
+      "sha256": "474efc121926f5ca62cffd10f15439b2080113ebbd4ba265d40034bad1f8ba2a",
+      "size": 4764,
+      "source_path": "src/azazel_fabric/paths/schema.py"
+    },
+    {
+      "path": "azazel_fabric/provisioning_contracts/__init__.py",
+      "sha256": "7cb491daf42f1e93d81d61b304691207d4a2a69b135f3a485cad2915a10c7bbb",
+      "size": 3698,
+      "source_path": "src/azazel_fabric/provisioning_contracts/__init__.py"
+    },
+    {
+      "path": "azazel_fabric/provisioning_contracts/integrity.py",
+      "sha256": "9fc0e26b20a6f731ff3fb889f32759fe5ff01a2490c36b652df2b4efae56abe1",
+      "size": 4169,
+      "source_path": "src/azazel_fabric/provisioning_contracts/integrity.py"
+    },
+    {
+      "path": "azazel_fabric/provisioning_contracts/models.py",
+      "sha256": "7853a15e6dd93953f773cbe6bb9afa4c02f2b1184d7049d0cafca8ba69476e27",
+      "size": 37533,
+      "source_path": "src/azazel_fabric/provisioning_contracts/models.py"
+    },
+    {
+      "path": "azazel_fabric/provisioning_contracts/registry.py",
+      "sha256": "4791aebb79e12f9edcd114ef284fe7c0f62e5b4338f881838c01284df7fdef22",
+      "size": 2991,
+      "source_path": "src/azazel_fabric/provisioning_contracts/registry.py"
+    },
+    {
+      "path": "azazel_fabric/provisioning_contracts/validation.py",
+      "sha256": "21b7ce76c70c32e3f50f83d144fce7edf0630719c120e3fdad3e9ada7daf68b0",
+      "size": 18483,
+      "source_path": "src/azazel_fabric/provisioning_contracts/validation.py"
+    },
+    {
+      "path": "azazel_fabric/schema/__init__.py",
+      "sha256": "7efc946701cc79453be407e5b88108da5b0c14ef86b67befe3f68d8fa31abc9e",
+      "size": 1665,
+      "source_path": "src/azazel_fabric/schema/__init__.py"
+    },
+    {
+      "path": "azazel_fabric/schema/action.py",
+      "sha256": "9746ee7cd48e403a7f81c7066032a170d755576a206d18043eb4e68808040945",
+      "size": 2206,
+      "source_path": "src/azazel_fabric/schema/action.py"
+    },
+    {
+      "path": "azazel_fabric/schema/audit.py",
+      "sha256": "d8e7bdefa020a6034460b3790378545da77c1bb58896591150a15206ad873206",
+      "size": 1035,
+      "source_path": "src/azazel_fabric/schema/audit.py"
+    },
+    {
+      "path": "azazel_fabric/schema/decision.py",
+      "sha256": "e57b5a128bceeef8ec678d690d6e32e697116078eaf473ae322f4c62e9ba915a",
+      "size": 1160,
+      "source_path": "src/azazel_fabric/schema/decision.py"
+    },
+    {
+      "path": "azazel_fabric/schema/defensive_state.py",
+      "sha256": "6f8e88b0a0423a380fdfe8ebf098472bc9eb1d6d1af6503db9d456b002631db1",
+      "size": 9419,
+      "source_path": "src/azazel_fabric/schema/defensive_state.py"
+    },
+    {
+      "path": "azazel_fabric/schema/evidence.py",
+      "sha256": "2acf1ccedcb5cf23f8f5db0b7260fa2d4a4d3f50282e1c0020709549d3b6753a",
+      "size": 604,
+      "source_path": "src/azazel_fabric/schema/evidence.py"
+    },
+    {
+      "path": "azazel_fabric/schema/mode.py",
+      "sha256": "6f0eafbe6284ed67c57b72175ce5cdd71ee5c500b6c6cf175d641762fef47584",
+      "size": 915,
+      "source_path": "src/azazel_fabric/schema/mode.py"
+    },
+    {
+      "path": "azazel_fabric/schema/state.py",
+      "sha256": "a39161e252b39a71242267ff1f6e6c5e57f94b1fd479c8b0fc5f2302a550878e",
+      "size": 1131,
+      "source_path": "src/azazel_fabric/schema/state.py"
+    },
+    {
+      "path": "azazel_fabric/schema/trust.py",
+      "sha256": "256cacc34e4b573c775285e8471a527451b7ffa41335c0875316044adbbdbb7f",
+      "size": 533,
+      "source_path": "src/azazel_fabric/schema/trust.py"
+    },
+    {
+      "path": "azazel_fabric/testing/__init__.py",
+      "sha256": "b81692b2fe5745708da4af5f14c02c4f5163d1f0cc01b46e206ae7e4bb5a78b6",
+      "size": 2543,
+      "source_path": "src/azazel_fabric/testing/__init__.py"
+    },
+    {
+      "path": "azazel_fabric/testing/_producer_capture_data.py",
+      "sha256": "91cdf15b784c43fe5c2bbe14db64ae82c69b19d6397fde2d294d1d311dea1285",
+      "size": 43626,
+      "source_path": "src/azazel_fabric/testing/_producer_capture_data.py"
+    },
+    {
+      "path": "azazel_fabric/testing/deception.py",
+      "sha256": "652c3213694330bfcc1705c1efc9048ca9a9afcc958c9017cb9c7da68e3ec057",
+      "size": 8944,
+      "source_path": "src/azazel_fabric/testing/deception.py"
+    },
+    {
+      "path": "azazel_fabric/testing/effect.py",
+      "sha256": "ab04303c80f8a39fc9f317266f233ddd933f90108bdc2edd091659ae403a1f7f",
+      "size": 12701,
+      "source_path": "src/azazel_fabric/testing/effect.py"
+    },
+    {
+      "path": "azazel_fabric/testing/external_security.py",
+      "sha256": "b960aef04d23d18d6ef29eff196caec618d9dd172addb59ead4903d0041aa1a6",
+      "size": 11481,
+      "source_path": "src/azazel_fabric/testing/external_security.py"
+    },
+    {
+      "path": "azazel_fabric/testing/factories.py",
+      "sha256": "8e871f12c414e258e85e70e12e5f4e30c8ceaa55f18cecde41fb95e77680c1d7",
+      "size": 6904,
+      "source_path": "src/azazel_fabric/testing/factories.py"
+    },
+    {
+      "path": "azazel_fabric/testing/golden.py",
+      "sha256": "06d81d3aea8c85fc41c25f0d884f1f52baa27ca1dd79598fc1b677af29602460",
+      "size": 4977,
+      "source_path": "src/azazel_fabric/testing/golden.py"
+    },
+    {
+      "path": "azazel_fabric/testing/invariants.py",
+      "sha256": "acf8927247cd4769d9071c7008ada4568e36ecb14e32fd73e88cea6d673ef3ff",
+      "size": 2223,
+      "source_path": "src/azazel_fabric/testing/invariants.py"
+    },
+    {
+      "path": "azazel_fabric/testing/producer_captures.py",
+      "sha256": "6cc2e4341b1fa9be638ffbf9a24d524bc229315e93c031876de5ec08ed98c97e",
+      "size": 4693,
+      "source_path": "src/azazel_fabric/testing/producer_captures.py"
+    },
+    {
+      "path": "azazel_fabric/testing/provisioning.py",
+      "sha256": "737b2a57dfcf2f53c1b5f5ebe52fd7124fe2e3ca88536ae937d721e41e334ca3",
+      "size": 29339,
+      "source_path": "src/azazel_fabric/testing/provisioning.py"
+    },
+    {
+      "path": "azazel_fabric/version.py",
+      "sha256": "65944d83dee06f75afb2c1f34cea65a011c9e1b2bffe20678c095eac00932532",
+      "size": 3925,
+      "source_path": "src/azazel_fabric/version.py"
+    },
+    {
+      "path": "azazel_fabric/view/__init__.py",
+      "sha256": "19868528292eeb96cafdda280dc7e60e86bc74c00f8bce39776d8890bb6a489b",
+      "size": 816,
+      "source_path": "src/azazel_fabric/view/__init__.py"
+    },
+    {
+      "path": "azazel_fabric/view/build.py",
+      "sha256": "cc9d81561694a07bbd80976512f5ce7504ce048ff66d6670628f3b72a76b0faa",
+      "size": 5139,
+      "source_path": "src/azazel_fabric/view/build.py"
+    },
+    {
+      "path": "azazel_fabric/view/status.py",
+      "sha256": "15ca129889e6891e893685990bd5f371fd581b2857bc76ee48abe5733b0af6ef",
+      "size": 4382,
+      "source_path": "src/azazel_fabric/view/status.py"
+    }
+  ],
+  "record_integrity": "All wheel members and sizes matched RECORD. Only RECORD itself lacks its own checksum.",
+  "runtime_closure": {
+    "annotated-types": {
+      "arm64_lock": {
+        "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+        "version": "0.8.0"
+      },
+      "manifest": {
+        "kind": "wheel",
+        "mode": "0644",
+        "path": "wheels/annotated_types-0.8.0-py3-none-any.whl",
+        "requirement": "annotated-types==0.8.0",
+        "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+        "size": 13427,
+        "source": "pypi:annotated-types==0.8.0 (hash-pinned in packaging/offline/requirements-x86_64-cp313.lock)"
+      },
+      "metadata_requires_dist": []
+    },
+    "pydantic": {
+      "arm64_lock": {
+        "sha256": "346a034f080da3755d8e9cb5e00e8b07de1d39e4f6e2c87d8ab7cafa0b269a73",
+        "version": "2.13.5"
+      },
+      "manifest": {
+        "kind": "wheel",
+        "mode": "0644",
+        "path": "wheels/pydantic-2.13.5-py3-none-any.whl",
+        "requirement": "pydantic==2.13.5",
+        "sha256": "346a034f080da3755d8e9cb5e00e8b07de1d39e4f6e2c87d8ab7cafa0b269a73",
+        "size": 472589,
+        "source": "pypi:pydantic==2.13.5 (hash-pinned in packaging/offline/requirements-x86_64-cp313.lock)"
+      },
+      "metadata_requires_dist": [
+        "annotated-types>=0.6.0",
+        "pydantic-core==2.46.5",
+        "typing-extensions>=4.14.1",
+        "typing-inspection>=0.4.2",
+        "email-validator>=2.0.0; extra == 'email'",
+        "tzdata; (python_version >= '3.9' and platform_system == 'Windows') and extra == 'timezone'"
+      ]
+    },
+    "pydantic-core": {
+      "arm64_lock": {
+        "sha256": "193375f3548919d3f0b60936ca113ada3e38f264f91b9b8e0508efaad57be931",
+        "version": "2.46.5"
+      },
+      "manifest": {
+        "kind": "wheel",
+        "mode": "0644",
+        "path": "wheels/pydantic_core-2.46.5-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "requirement": "pydantic-core==2.46.5",
+        "sha256": "6f7b393a8b3da82f5c1fc0751e6d01ac6c55b93c18226a60bdfba4a724efafd1",
+        "size": 2066633,
+        "source": "pypi:pydantic-core==2.46.5 (hash-pinned in packaging/offline/requirements-x86_64-cp313.lock)"
+      },
+      "metadata_requires_dist": [
+        "typing-extensions>=4.14.1"
+      ]
+    },
+    "typing-extensions": {
+      "arm64_lock": {
+        "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+        "version": "4.16.0"
+      },
+      "manifest": {
+        "kind": "wheel",
+        "mode": "0644",
+        "path": "wheels/typing_extensions-4.16.0-py3-none-any.whl",
+        "requirement": "typing-extensions==4.16.0",
+        "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+        "size": 45571,
+        "source": "pypi:typing-extensions==4.16.0 (hash-pinned in packaging/offline/requirements-x86_64-cp313.lock)"
+      },
+      "metadata_requires_dist": []
+    },
+    "typing-inspection": {
+      "arm64_lock": {
+        "sha256": "65b8397ba37ccbce054456aaccddfc91e6e3083c92824df348d96ca832f3f147",
+        "version": "0.4.4"
+      },
+      "manifest": {
+        "kind": "wheel",
+        "mode": "0644",
+        "path": "wheels/typing_inspection-0.4.4-py3-none-any.whl",
+        "requirement": "typing-inspection==0.4.4",
+        "sha256": "65b8397ba37ccbce054456aaccddfc91e6e3083c92824df348d96ca832f3f147",
+        "size": 14750,
+        "source": "pypi:typing-inspection==0.4.4 (hash-pinned in packaging/offline/requirements-x86_64-cp313.lock)"
+      },
+      "metadata_requires_dist": [
+        "typing-extensions>=4.15.0"
+      ]
+    }
+  },
+  "wheel_generator": "setuptools (84.0.0)",
+  "wheel_requires_dist": [
+    "pydantic<3,>=2",
+    "flask>=2; extra == \"flask\"",
+    "fastapi>=0.100; extra == \"fastapi\"",
+    "pytest>=7; extra == \"test\""
+  ],
+  "wheel_source_commit": "397fcce7a87ca7ab1a5e84bc196c44d70c404907"
+}

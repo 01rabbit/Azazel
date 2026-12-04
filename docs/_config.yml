@@ -1,6 +1,6 @@
 title: Azazel
 description: Cyber Scapegoat Gateway — delaying action for sustainable active cyber defense.
-remote_theme: just-the-docs/just-the-docs
+remote_theme: just-the-docs/just-the-docs@d999bae839ff1db571557dcd6330c788ddace9b3
 color_scheme: dark
 search_enabled: true
 aux_links:
@@ -9,6 +9,10 @@ aux_links:
 logo: /assets/images/Azazel_logo.PNG
 lang: en
 plugins: []
+exclude:
+  - first-light-audit/evidence
+  - first-light-audit/attestations
+  - first-light-audit/index.json
 markdown: kramdown
 kramdown:
   input: GFM
@@ -28,3 +32,4 @@ nav:
   - Benefit Evaluation: /specs/comparative-benefit-v1
   - Naming: /specs/naming
   - Credits: /about/credits
+  - First Light audit: /first-light-audit/

@@ -1,0 +1,261 @@
+{
+  "components": {
+    "SPDXRef-MIO-Guidance-Wheel": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original",
+        "grant_scorer_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-001": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-002": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-003": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-004": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-005": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-006": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original",
+        "grant_scorer_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-007": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-008": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-009": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-010": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-011": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-012": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-013": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-014": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-015": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-016": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-017": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-018": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original",
+        "grant_scorer_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-019": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-020": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-021": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-022": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-023": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-024": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-025": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-026": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-027": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-028": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-029": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-030": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-031": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-032": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-033": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-034": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-035": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-036": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-037": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-038": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-039": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    },
+    "SPDXRef-MIO-Wheel-File-040": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_mio_original"
+      ]
+    }
+  },
+  "scope": {
+    "architecture": "py3-any",
+    "commit": "bf1461519de0d2335d559546173667bca3212aef",
+    "disposition": "distribution",
+    "profile": "mio-guidance-wheel",
+    "repository": "Azazel-MIO",
+    "status": "verified"
+  }
+}

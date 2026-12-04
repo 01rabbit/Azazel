@@ -1,0 +1,714 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "creationInfo": {
+    "created": "2026-12-04T14:16:08Z",
+    "creators": [
+      "Organization: Azazel First Light source audit"
+    ]
+  },
+  "dataLicense": "CC0-1.0",
+  "documentDescribes": [
+    "SPDXRef-BootSource"
+  ],
+  "documentNamespace": "https://github.com/01rabbit/Azazel-Boot/commit/c9055853b2848c4235952b4c8f813ff754f146f9/spdx/boot-source-v1",
+  "files": [
+    {
+      "SPDXID": "SPDXRef-File-1",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "1fdb62ce085aed1af47e37b54cbaac0de87c5b64"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "2932a521579bacdd10155afc722fea942be45e0c66d0f32d1403b9803323cf26"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./.github/workflows/docs.yml",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-2",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "9702e4c48be5d9e9034402113b94790336d43762"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "96dcec4d8f38c4da0158f550768e0098857cfa678c92d88097723d742bff9190"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./.gitignore",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-3",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "754932cd54c4550057fe7346ec7e68b6748d1857"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "887ce429b71fd9480251a268e646470c36d95ac29d68d76a330be2ef9ed9aa5c"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./CONTRIBUTING.md",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-4",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "18d4f3ff8bc41a8e2bb073a2cdb686c6bd1196df"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1a74a002cb7bd960142ef0c17b8433ba4d48a95eb8cc8a6db8f19d268e5c8033"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "Copyright (c) 2026 Azazel-Boot contributors",
+      "fileName": "./LICENSE",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "MIT"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-5",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "f7cf1584f3bbd5dea1b6484177780bf419d97b1f"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "4cf86489f8cf6377373f11c996341e8616574fff1480b280936c9e93ff8bdce7"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./README.md",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-6",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "6f5b9adc7e5f35a2e000dbe549eb41e36113f552"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "508df3711e00944b8f8b3b9fcd0633f3dd9eb9c559f2872f0d7f83a293855d10"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./SECURITY.md",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-7",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "59526098981e99ab8b2ba2b9b7da5c7d640fa88a"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "9c6e26525a2f9a92ba4bdc40f20ee33af51e0ee2f4535bd1a159836b1fcaa9e7"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./constraints-dev.txt",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-8",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "6c1ff1f3cf320f3619cd702eab1606e3fa15dad0"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "5eee9128d6f31dbccb91e5124eb0ecbfcac7b92b5a8fa57b76da1b9c1d0e87e2"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./docs/adr/0012-existing-environment-tooling.md",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-9",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "02cd084dbfd7e2bdc07e09874723d7a893d6c9fb"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "8586cfeed9fc473e1735f77d66e1469c23f799db6ed0d1a3a9cc8d1b19d53275"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./docs/adr/README.md",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-10",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "dd45a2a686f5ca55695dfa75d16882cb7dbb0ec0"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "3cd8c84798d600e5af5e861ddc54551454ed46270d91a04ea723f8596d4e1da6"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./docs/architecture.md",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-11",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "af7d48722622ed5b07f587766c70ac2c7e4edbf9"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "0b95ad5ddd388e42858cba91299bebfe357310d771112a304717d4d450108a89"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./docs/compatibility.md",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-12",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "7ec4571e515b70ca1c6ba37abb17da5d63024023"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "8ebe401b58be5a7427d844d34fe3aa2f619e43912eedfcf7776e93fd6cddf023"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./docs/issue-map.md",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-13",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "d1c28e0669424fe271ff233bb555482147da8834"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "aacc6a915858e527e545a0541ea12acf07d7ff87bc7fc4c73c066bbaf6c94f3f"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./docs/prototype-readiness.md",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-14",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "cd75e19f968ba980c2d913da4de22e85ad5f2655"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "aa0b26ec54136b63a2547119cdb48ad853243c345ba653b9b25d0af120f4fe6a"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./docs/release-policy.md",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-15",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "51a0083106fa12692330763d67fd59ae9d9ad90c"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "4079e4b21c01c8a3d16070b026beb2df623b5e2494b158c03a22fefc0ec33a65"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./docs/support-matrix.md",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-16",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "ffb55b47e994b654b825998293ab099f65d31372"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "b81c95816383916f3d6c5cc4c1e6f04ede9ffc8026572cfc571aab4d1f8c9233"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./docs/threat-model.md",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-17",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "06050552764b9c752776ffecfce02d3141d90c34"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "99365b8cf31c63facbf681d1dcf8846547be816ad14f0e646dbf7154851292f0"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./docs/tool-proposal-template.md",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-18",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "66955799884292964633fcdae45158203a4aa363"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "f0529efd61b9b7de49a156506a76b70d2ffeb4c4b7e50500e5db147504f0af5e"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./docs/user-prepared-live.md",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-19",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "0c731cf7610cd78cf1e0d7caa6abadeea7ec84e2"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "2cb62d156c19d6e40ce82f1bb39dbc332355cbc0596c6776a20260fa5ae0db25"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./pyproject.toml",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-20",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "62dac49860774872667a384f30be287051c1bea3"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "7632219174982e4b76090f7de31ef156fdc2e44bd8babf8f680bbc75b41b939e"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./src/azazel_boot/__init__.py",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-21",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "79a3006af66d595bbcc24584ef13ebece581b452"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "862646ee0ce0ee656c75afe93e3c713d70c356dceaf3a89cb311c24eb53bcd2b"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./src/azazel_boot/cli.py",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-22",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "fc2b6624ff32178f6caec716152c9fb013224fc4"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "ba96dded9ebea5e8f8b5e3cf303e314f27b34d7cbaf563160e21c7ac5cb54c93"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./src/azazel_boot/status.py",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-23",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "e0d4b213403f6bcd5d26d1ae0781f81a978ba512"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "7912b8f14d5d5f1ac1847394cb5dabb4b0f918bc0407eb54aaaeee4df79bd5c1"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./src/azazel_boot/version.py",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-24",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "f21c067cdbba192d4939797f8d4322437beaf816"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "833d42ad284a7e340b0519fd65467f0abc2b7049acc9d691446df1f40910aae0"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./tests/unit/test_guidance_contract.py",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-25",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "99332e4691bc76c6a0c5d84acff35d09aca6d473"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "35fe28aa6281105329530a47b88395a5167b4abc8d73242a6d561db72e6b1990"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./tests/unit/test_status.py",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-26",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "fe134be79005863c654768ce472d33707f961701"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "c8bccbd4c23599b83498aa38aeb3f7e969e1861f10b0fd72bedb8c0d3c100e7e"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./tools/check_docs_links.py",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-27",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "9cae42b93785fcd5519e6b58518a9a7131619046"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "41fe62330d6a3e0149432d0a838b4bd8359ada83ff85126341757bd7ae6082ef"
+        }
+      ],
+      "comment": "MIT conclusion derives from the original repository grant at the audited commit.",
+      "copyrightText": "NOASSERTION",
+      "fileName": "./uv.lock",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    }
+  ],
+  "name": "Azazel-Boot boot-source c9055853b2848c4235952b4c8f813ff754f146f9",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-BootSource",
+      "comment": "Scope is the tracked Boot source paths represented in this document.",
+      "copyrightText": "Copyright (c) 2026 Azazel-Boot contributors",
+      "downloadLocation": "https://github.com/01rabbit/Azazel-Boot/archive/c9055853b2848c4235952b4c8f813ff754f146f9.tar.gz",
+      "filesAnalyzed": true,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "licenseInfoFromFiles": [
+        "MIT"
+      ],
+      "name": "Azazel-Boot",
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "bcf16eae460f9bf0df36822cd2ffa3b98fd2cb69"
+      },
+      "versionInfo": "c9055853b2848c4235952b4c8f813ff754f146f9"
+    }
+  ],
+  "relationships": [
+    {
+      "relatedSpdxElement": "SPDXRef-File-1",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-2",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-3",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-4",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-5",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-6",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-7",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-8",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-9",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-10",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-11",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-12",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-13",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-14",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-15",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-16",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-17",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-18",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-19",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-20",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-21",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-22",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-23",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-24",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-25",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-26",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-27",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-BootSource"
+    }
+  ],
+  "spdxVersion": "SPDX-2.3"
+}
