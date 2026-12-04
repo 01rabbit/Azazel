@@ -1,0 +1,48 @@
+{
+  "components": {
+    "SPDXRef-BootSource": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-1": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-2": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-3": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-4": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-5": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    }
+  },
+  "scope": {
+    "architecture": "any-python",
+    "commit": "c9055853b2848c4235952b4c8f813ff754f146f9",
+    "disposition": "source-only",
+    "profile": "boot-scaffold-python",
+    "repository": "Azazel-Boot",
+    "status": "verified"
+  }
+}

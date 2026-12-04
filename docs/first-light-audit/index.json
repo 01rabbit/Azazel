@@ -116,7 +116,7 @@
           "evidence": {
             "review": {
               "path": "evidence/platforms/README.md",
-              "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
             },
             "source": {
               "path": "evidence/source/Azazel.spdx.json.gz",
@@ -132,7 +132,7 @@
           "evidence": {
             "review": {
               "path": "evidence/platforms/README.md",
-              "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
             },
             "source": {
               "path": "evidence/source/Azazel.spdx.json.gz",
@@ -154,14 +154,14 @@
           "evidence": {
             "review": {
               "path": "evidence/platforms/README.md",
-              "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
             },
             "source": {
               "path": "evidence/source/Azazel-Boot.spdx.json.gz",
               "sha256": "20f460acce0dd0e1f320cac8c7298c70c254d6a930c91f23678782b9cdde9bfa"
             }
           },
-          "reason": "Resolve the hosted builder and development environment including transitive source notices.",
+          "reason": "Resolve the hosted builder, dev dependency notices and the selected PEP 517 setuptools backend for wheel/sdist builds, if such a Boot artifact is produced. Neither Boot source closure qualifies a packaged installation.",
           "status": "blocked"
         },
         "boot-retired-media": {
@@ -170,11 +170,11 @@
           "evidence": {
             "exclusion": {
               "path": "evidence/platforms/README.md",
-              "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
             },
             "review": {
               "path": "attestations/boot-retired-media.json",
-              "sha256": "b053ec67d4592dd1c20949b37b8b494f84a4b47f7107a329659b823931f314f6"
+              "sha256": "75d89ac62352ba551bf0b9026b4cdf02c253dd31fb4c474abd343ef26af54a71"
             },
             "source": {
               "path": "evidence/source/Azazel-Boot.spdx.json.gz",
@@ -188,33 +188,85 @@
           "architecture": "any-python",
           "disposition": "source-only",
           "evidence": {
+            "grant_boot_mit": {
+              "path": "evidence/platforms/boot-scaffold/original-LICENSE.txt",
+              "sha256": "1a74a002cb7bd960142ef0c17b8433ba4d48a95eb8cc8a6db8f19d268e5c8033"
+            },
+            "licenses": {
+              "path": "evidence/platforms/boot-scaffold/licenses.json",
+              "sha256": "fb1b3c977b76fcc0007afa1baa3fc4d912fd01efd7c04d7fbadb502da741c712"
+            },
+            "method": {
+              "path": "evidence/platforms/boot-scaffold/README.md",
+              "sha256": "78d28c61a66ef44895d7ff3743fc02bf13b4707c236f29e74be0344ef2cbb0a0"
+            },
+            "obligations": {
+              "path": "evidence/platforms/boot-scaffold/obligations.json",
+              "sha256": "47357b7a459daaf2ad7463a6fd829f78f45e20add64b97910b6c2dc5ff60ad11"
+            },
+            "proof_licensed_archive": {
+              "path": "evidence/platforms/boot-scaffold/source-archive-proof.json",
+              "sha256": "aa162c475c3b0732a68288ffedd3c851d01a419deaa56a4f4a46939f941011e2"
+            },
             "review": {
-              "path": "evidence/platforms/README.md",
-              "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
+              "path": "evidence/platforms/boot-scaffold/review.json",
+              "sha256": "3a2261367296f298d812612c809ba638ba54ffc8f6056b3b5e6749e78bf603c7"
+            },
+            "sbom": {
+              "path": "evidence/platforms/boot-scaffold/source.spdx.json",
+              "sha256": "e9d557354dc57a6411f08dc0bf236176720668e984f68c7b858fef1f4cc1c6e4"
+            },
+            "software_replay": {
+              "path": "evidence/platforms/boot-scaffold/runtime-replay.json",
+              "sha256": "5d3eacfa026e205503a44727d6afeade46df0fa9317c0546941944e8bcc75d9b"
             },
             "source": {
               "path": "evidence/source/Azazel-Boot.spdx.json.gz",
               "sha256": "20f460acce0dd0e1f320cac8c7298c70c254d6a930c91f23678782b9cdde9bfa"
             }
           },
-          "reason": "Inventory the local scaffold's dependencies against the exact installation profile.",
-          "status": "blocked"
+          "reason": "Pinned source-only CLI scope verified. The four-module copy retains the original MIT notice and ran directly on operator-provided CPython 3.11 and 3.12 without site packages. Package installation and build environment are outside this closure.",
+          "status": "verified"
         },
         "boot-source": {
           "architecture": "all",
           "disposition": "source-only",
           "evidence": {
+            "grant_boot_mit": {
+              "path": "evidence/platforms/boot-source/original-LICENSE.txt",
+              "sha256": "1a74a002cb7bd960142ef0c17b8433ba4d48a95eb8cc8a6db8f19d268e5c8033"
+            },
+            "licenses": {
+              "path": "evidence/platforms/boot-source/licenses.json",
+              "sha256": "cd5aa34ec7314d7896e1ae8c8b1ea265d5a2cc5d382e6f56e44c3643745b8522"
+            },
+            "method": {
+              "path": "evidence/platforms/boot-source/README.md",
+              "sha256": "358e4867d5842091c3caa8bd97e55a342d05422f59b43fd288d0e32e9200724d"
+            },
+            "obligations": {
+              "path": "evidence/platforms/boot-source/obligations.json",
+              "sha256": "b3ab3f860c20d07cd7e01176c951cd2c0398e8e7424a6a4a16037f3c19380cc6"
+            },
+            "proof_licensed_archive": {
+              "path": "evidence/platforms/boot-source/source-archive-proof.json",
+              "sha256": "6ff6d4db596662f3388badf155dd0bf6dfd4fbe7aee49f6ac082974767b648d8"
+            },
             "review": {
-              "path": "evidence/platforms/README.md",
-              "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
+              "path": "evidence/platforms/boot-source/review.json",
+              "sha256": "91ec3dd0a4bce76640f22ec6c6d5b95ec559ca35cd536dbf9c01becb0fde92a4"
+            },
+            "sbom": {
+              "path": "evidence/platforms/boot-source/source.spdx.json",
+              "sha256": "9836cbbe439d1630573a2ee36b673eda6c6698c0732da27a748473e85b14024e"
             },
             "source": {
               "path": "evidence/source/Azazel-Boot.spdx.json.gz",
               "sha256": "20f460acce0dd0e1f320cac8c7298c70c254d6a930c91f23678782b9cdde9bfa"
             }
           },
-          "reason": "Original asset and development dependency obligations require final review.",
-          "status": "blocked"
+          "reason": "Inspected all 27 UTF-8 files at the pinned commit and verified that a complete source-only archive carries the original MIT grant. CI dependencies, generated packages and user-supplied Live media are separate profiles.",
+          "status": "verified"
         },
         "boot-user-supplied-live": {
           "architecture": "amd64",
@@ -222,11 +274,11 @@
           "evidence": {
             "exclusion": {
               "path": "evidence/platforms/README.md",
-              "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
             },
             "review": {
               "path": "attestations/boot-user-supplied-live.json",
-              "sha256": "309c5a664cc88da98439e0b9568e2b5db080d07f61975f4cadc0c30d1bf04a6c"
+              "sha256": "b1680dd2063ae159b1825bc51d180f9eaf339e858ba6fa4acc215ba3e93018f3"
             },
             "source": {
               "path": "evidence/source/Azazel-Boot.spdx.json.gz",
@@ -450,7 +502,7 @@
           "evidence": {
             "review": {
               "path": "evidence/platforms/README.md",
-              "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
             },
             "source": {
               "path": "evidence/source/Azazel-Gadget.spdx.json.gz",
@@ -466,7 +518,7 @@
           "evidence": {
             "review": {
               "path": "evidence/platforms/README.md",
-              "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
             },
             "source": {
               "path": "evidence/source/Azazel-Gadget.spdx.json.gz",
@@ -482,7 +534,7 @@
           "evidence": {
             "review": {
               "path": "evidence/platforms/README.md",
-              "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
             },
             "source": {
               "path": "evidence/source/Azazel-Gadget.spdx.json.gz",
@@ -498,7 +550,7 @@
           "evidence": {
             "review": {
               "path": "evidence/platforms/README.md",
-              "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
             },
             "source": {
               "path": "evidence/source/Azazel-Gadget.spdx.json.gz",
@@ -514,7 +566,7 @@
           "evidence": {
             "review": {
               "path": "evidence/platforms/README.md",
-              "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
             },
             "source": {
               "path": "evidence/source/Azazel-Gadget.spdx.json.gz",
@@ -530,7 +582,7 @@
           "evidence": {
             "review": {
               "path": "evidence/platforms/README.md",
-              "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
             },
             "source": {
               "path": "evidence/source/Azazel-Gadget.spdx.json.gz",
@@ -550,7 +602,7 @@
             },
             "review": {
               "path": "evidence/platforms/README.md",
-              "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
             },
             "source": {
               "path": "evidence/source/Azazel-Gadget.spdx.json.gz",
@@ -566,7 +618,7 @@
           "evidence": {
             "review": {
               "path": "evidence/platforms/README.md",
-              "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
             },
             "source": {
               "path": "evidence/source/Azazel-Gadget.spdx.json.gz",
@@ -640,17 +692,61 @@
           "architecture": "py3-any",
           "disposition": "distribution",
           "evidence": {
+            "artifacts": {
+              "path": "evidence/planes/consumer-closure/mio-delivery-manifest.json",
+              "sha256": "1ce0a62dcb86cde42f5d69a35b0643ba6d2a04adb9225cba9ec4c1564e7fe615"
+            },
+            "bundle_receipt": {
+              "path": "evidence/planes/consumer-closure/mio-handoff-receipt.json",
+              "sha256": "6bb84d5078635fa66ef8ab6d2d5e5ac3fa06786e491a83c80c93473b155d2ca2"
+            },
+            "grant_mio_original": {
+              "path": "evidence/planes/consumer-closure/mio-upstream-MIT.txt",
+              "sha256": "d062326d342dbd0c8b87adade05a1b0c79426acf25e853bbfaa72d872de6b369"
+            },
+            "grant_scorer_original": {
+              "path": "evidence/planes/consumer-closure/mio-adapted-scorer-upstream-MIT.txt",
+              "sha256": "d062326d342dbd0c8b87adade05a1b0c79426acf25e853bbfaa72d872de6b369"
+            },
+            "licenses": {
+              "path": "evidence/planes/consumer-closure/mio-license-conclusions.json",
+              "sha256": "1904dcf279c7c7208b42ab8b8497f70d000b1ca9cfceb69e56bac2280912ac93"
+            },
+            "obligations": {
+              "path": "evidence/planes/consumer-closure/mio-fulfilled-obligations.json",
+              "sha256": "6cced71f313d28c0dc34dcd2c6512576ef46d033a53eadb7cafdfea572e0b021"
+            },
+            "proof_regression_and_source": {
+              "path": "evidence/planes/consumer-closure/mio-regression-and-source-receipt.json",
+              "sha256": "783ec57d91c1123c748236a4f46b00d3d37650c94194e57e982a3c62ab9c8c75"
+            },
+            "proof_scorer_notice": {
+              "path": "evidence/planes/consumer-closure/mio-wheel-scorer-attribution.txt",
+              "sha256": "9353c0b60ebfa3474c0ddc908eaf16fd980d00f5e77d87e58758884c3297e505"
+            },
+            "proof_wheel_bytes": {
+              "path": "evidence/planes/consumer-closure/mio-wheel-byte-receipt.json",
+              "sha256": "c263fdad433d9027f4507f723ae5b5743160175598e37b281545113d0eff314f"
+            },
+            "retrieval": {
+              "path": "evidence/planes/consumer-closure/mio-staging-retrieval.json",
+              "sha256": "b45e3a63251ba6f9656edf33b4c29ba8fe408c0762366fbb8c6e6f8a99de9a2d"
+            },
             "review": {
-              "path": "evidence/planes/README.md",
-              "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
+              "path": "evidence/planes/consumer-closure/mio-exact-wheel-review-for-integration.json",
+              "sha256": "96d32616949fbf3a636204fea9325443b638fffa54c40874e8bbdc66a9a8b25d"
+            },
+            "sbom": {
+              "path": "evidence/planes/consumer-closure/mio-consumer-wheel.spdx.json",
+              "sha256": "3ce7b90f1682068ba354a851a9971b19fb5ffa65fa7b9bb13715adad46750ef6"
             },
             "source": {
               "path": "evidence/source/Azazel-MIO.spdx.json.gz",
               "sha256": "dbbc95da180237d4c87484a52116b36872de467657457aa8a1ad36a50811c437"
             }
           },
-          "reason": "Review Nexus guidance wheel plus build and runtime dependencies and obligations.",
-          "status": "blocked"
+          "reason": "Exact pinned MIO consumer wheel, original MIT grants, installed-wheel and source regression, and staged handoff member bytes verified in bounded wheel profile.",
+          "status": "verified"
         },
         "mio-standalone-ci": {
           "architecture": "linux-arm64-amd64",
@@ -802,7 +898,7 @@
             },
             "review": {
               "path": "evidence/platforms/README.md",
-              "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
             },
             "source": {
               "path": "evidence/source/Azazel-Pi.spdx.json.gz",
@@ -818,7 +914,7 @@
           "evidence": {
             "review": {
               "path": "evidence/platforms/README.md",
-              "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
             },
             "source": {
               "path": "evidence/source/Azazel-Pi.spdx.json.gz",
@@ -834,11 +930,11 @@
           "evidence": {
             "exclusion": {
               "path": "evidence/platforms/README.md",
-              "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
             },
             "review": {
               "path": "attestations/pi-retired-runtime.json",
-              "sha256": "72ff4d9d8f598dfee321114fb35c8b9a2332943b9804157fa4d263bed438e75e"
+              "sha256": "a68e295d48db377e2a710045df4df0731799925461a534324c744111e65f5739"
             },
             "source": {
               "path": "evidence/source/Azazel-Pi.spdx.json.gz",
@@ -860,7 +956,7 @@
           "evidence": {
             "review": {
               "path": "evidence/platforms/README.md",
-              "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
+              "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
             },
             "source": {
               "path": "evidence/source/Azazel-Zero.spdx.json.gz",

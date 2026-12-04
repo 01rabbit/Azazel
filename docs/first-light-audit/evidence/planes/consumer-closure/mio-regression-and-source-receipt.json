@@ -1,0 +1,25 @@
+{
+  "build": "Wheel WHEEL metadata identifies setuptools 84.0.0, published Nexus review receipt classic zlib and commit timestamp; packaging/build tooling and standalone VM/CI closure remain open outside this exact binary profile.",
+  "installed_distribution_only": "azazel-mio",
+  "interpreter": "CPython 3.13.5",
+  "regression": {
+    "command": "PYTHONPATH=<fresh-venv-site-packages> python3.13 -m pytest -q -rs -p no:cacheprovider",
+    "failed": 0,
+    "passed": 1517,
+    "scope_note": "Most tests import installed wheel; source-specific utility tests deliberately launch pinned original src in child processes.",
+    "skip_reason": "filesystem treats path case as significant",
+    "skipped": 1,
+    "subtests_passed": 278
+  },
+  "runtime_checks": [
+    "offline pip install --no-index --no-deps",
+    "import from fresh venv, no ambient distributions",
+    "mio-ir --help"
+  ],
+  "runtime_dependencies": [],
+  "source_archive_sha256": "5f4d1530202651718eb2e3b4c18075ce30a27b5424de8feff78846af022985cb",
+  "source_commit": "4511f1fcb4618a9675bc33abceeb606a60349583",
+  "upstream_pyproject_sha256": "1caef4c36993f198810b9b5662f4191b7c1dc87774dd73fb4c49a1246f3ae8ce",
+  "upstream_scorer_commit": "47c880b2503d7f771bbdacba9b6205dafe03c4c7",
+  "upstream_scorer_sha256": "05879f3b15ec1be0dfa00b31b386446923aaebb01aba067012fdb1c883231f67"
+}

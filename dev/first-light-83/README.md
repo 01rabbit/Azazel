@@ -96,12 +96,25 @@ positive byte `size`, lowercase `sha256`, package `spdx_id`, and
 - `delivery.kind` of `indexed` uses `delivery.path` relative to the index
   directory. A separate `shipped_` evidence reference names that exact file.
 - `delivery.kind` of `staged` uses `delivery.path` relative to a clean staging
-  directory and `delivery.origin` as a public HTTPS URL without credentials,
-  query or fragment. The separate `retrieval` evidence JSON contains the
+  directory. Set `delivery.origin` to either a public HTTPS URL without
+  credentials, query or fragment, or an object with `bundle_sha256` and
+  `member` for a private handoff bundle. `bundle_sha256` records the
+  nonzero lowercase SHA-256 of the complete bundle. `member` is the
+  normalized relative POSIX path within the bundle.
+- The separate `retrieval` evidence JSON contains the
   same `scope`, the staged `artifacts` keyed by path with exact `name`,
   `sha256`, `size` and `origin`, and a `verification` string documenting
-  how the upstream release and digest were authenticated. Retain its supporting
-  evidence in the indexed review.
+  how the upstream release or private bundle and digest were authenticated.
+  Retain its supporting evidence in the indexed review.
+- For private origins, add a separate `bundle_receipt` evidence JSON with
+  the profile `scope` and `bundles` keyed by each exact outer digest. Each
+  bundle entry has `provenance` explaining acquisition and verification and
+  `members` keyed by every private origin's exact member path, each with
+  the member's `sha256` and byte `size`. Verify the original outer bundle
+  digest before extraction during handoff. The release verifier checks the
+  receipt against the indexed delivery plan and independently hashes the
+  actual staged member. The private bundle itself can stay in its existing
+  handoff channel.
 
 For staging, use `python3 dev/first-light-83/verify.py stage-plan` to produce
 the checked path-to-record JSON map. Stage the exact bytes from an owner-approved

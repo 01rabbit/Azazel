@@ -424,11 +424,10 @@ class VerifierTests(unittest.TestCase):
         with self.assertRaisesRegex(verify.InvalidEvidence, "shipped size mismatch"):
             self.verify()
 
-    def stage_fixture(self):
+    def stage_fixture(self, origin="https://example.org/releases/fixture.tar.gz"):
         self.accept_profile()
         document = json.loads((self.root / "distribution.json").read_text())
         artifact = document["artifacts"][0]
-        origin = "https://example.org/releases/fixture.tar.gz"
         artifact["delivery"] = {"kind": "staged", "path": "fixture.tar.gz", "origin": origin}
         self.replace_verified_artifact("artifacts", "distribution.json", document)
         record = {key: artifact[key] for key in ("name", "size", "sha256")}
@@ -437,6 +436,66 @@ class VerifierTests(unittest.TestCase):
         self.replace_verified_artifact("retrieval", "retrieval.json", {
             "scope": self.scope, "verification": "Fixture proof", "artifacts": self.plan,
         })
+
+    def stage_bundle_member(self, *, member="wheels/fixture.tar.gz", with_receipt=True):
+        origin = {"bundle_sha256": "a" * 64, "member": member}
+        self.stage_fixture(origin)
+        artifact = self.plan["fixture.tar.gz"]
+        receipt = {
+            "scope": self.scope,
+            "bundles": {"a" * 64: {
+                "provenance": "Fixture audit of a private immutable handoff bundle",
+                "members": {member: {"size": artifact["size"], "sha256": artifact["sha256"]}},
+            }},
+        }
+        if with_receipt:
+            self.replace_verified_artifact("bundle_receipt", "bundle.json", receipt)
+        return receipt
+
+    def test_private_bundle_member_requires_matching_locally_staged_bytes(self):
+        self.stage_bundle_member()
+        self.save()
+        plan = {}
+        blockers = verify.verify(self.index_path, staging_plan=plan)
+        self.assertEqual(plan, self.plan)
+        self.assertTrue(any("stage and verify" in blocker for blocker in blockers))
+        stage = self.root / "staged"
+        stage.mkdir()
+        target = stage / "fixture.tar.gz"
+        target.write_text(self.shipped, encoding="utf-8")
+        blockers = verify.verify(self.index_path, artifact_dir=stage)
+        self.assertFalse(any(blocker.startswith("Azazel-Edge/") for blocker in blockers))
+        target.write_text("x" * len(self.shipped), encoding="utf-8")
+        with self.assertRaisesRegex(verify.InvalidEvidence, "staged shipped digest mismatch"):
+            verify.verify(self.index_path, artifact_dir=stage)
+
+    def test_private_bundle_origin_rejects_unsafe_member_paths(self):
+        for member in ("../wheel.whl", "/wheel.whl", "some//wheel.whl", "C:/wheel.whl", "demo\nwheel.whl"):
+            with self.subTest(member=member):
+                self.stage_bundle_member(member=member)
+                with self.assertRaisesRegex(verify.InvalidEvidence, "bundle member.*relative path"):
+                    self.verify()
+
+    def test_private_bundle_origin_requires_receipt(self):
+        self.stage_bundle_member(with_receipt=False)
+        with self.assertRaisesRegex(verify.InvalidEvidence, "missing keys.*bundle_receipt"):
+            self.verify()
+
+    def test_private_bundle_receipt_rejects_outer_digest_mismatch(self):
+        receipt = self.stage_bundle_member()
+        receipt["bundles"]["b" * 64] = receipt["bundles"].pop("a" * 64)
+        self.replace_verified_artifact("bundle_receipt", "bundle.json", receipt)
+        with self.assertRaisesRegex(verify.InvalidEvidence, "bundle receipt outer digests"):
+            self.verify()
+
+    def test_private_bundle_receipt_rejects_member_digest_or_size_mismatch(self):
+        for change in ({"sha256": "b" * 64}, {"size": 1}):
+            with self.subTest(change=change):
+                receipt = self.stage_bundle_member()
+                receipt["bundles"]["a" * 64]["members"]["wheels/fixture.tar.gz"].update(change)
+                self.replace_verified_artifact("bundle_receipt", "bundle.json", receipt)
+                with self.assertRaisesRegex(verify.InvalidEvidence, "size or digest mismatch"):
+                    self.verify()
 
     def test_staged_artifact_requires_local_release_bytes(self):
         self.stage_fixture()

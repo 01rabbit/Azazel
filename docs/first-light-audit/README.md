@@ -16,6 +16,12 @@ permalink: /first-light-audit/
 
 The release survey retrieved 30 source archives listed on GitHub Releases across the eleven repositories. For each, it checked the archive commit against the tag, hashed the archive and inventoried files named LICENSE or NOTICE. Image registries, private handoffs and CI artifacts have independent coverage in the profile reports. [Tagged archive receipts](https://github.com/01rabbit/Azazel/blob/main/docs/first-light-audit/evidence/tagged-archives.json)
 
+### Verified bounded profiles
+
+Boot's complete pinned source tree and its directly executed Python scaffold have separate original-license and notice records. The build backend, development environment and any future installable artifact are tracked separately. The MIO guidance wheel used by the existing gateway candidate has an exact bundle-member receipt, a software replay and the two original MIT attributions. Its wheel can be validated from the retained internal candidate bundle. [Boot source](https://github.com/01rabbit/Azazel/tree/main/docs/first-light-audit/evidence/platforms/boot-source) · [Boot scaffold](https://github.com/01rabbit/Azazel/tree/main/docs/first-light-audit/evidence/platforms/boot-scaffold) · [MIO consumer-wheel evidence](https://github.com/01rabbit/Azazel/tree/main/docs/first-light-audit/evidence/planes/consumer-closure)
+
+Both Debian prerequisite source sets were also preserved as an internal 504-file companion. An offline replay rebuilt the 151 UEFI and 157 Wi-Fi source-package sets and verified every included file. The companion checksum list has SHA-256 `f80d8c75b72ef492fa70db18e2469b8f2c05bba3b47efab31dc8062167d6401b`. Recipient delivery, per-package obligations and the separate Debian Live ISO still require evidence before distribution.
+
 ## Reproduce the decision
 
 From the root of this repository, run the following with Python 3. The first command checks required profiles, pinned source identities and evidence bytes. The second returns 1 for unresolved work, 2 for invalid evidence, or 0 when the nominated software evidence and required distribution bytes validate. The release workflow separately authenticates the protected-main review, verifies the upstream commit trees, and reruns the source inventory from independently fetched commits. Run the same byte-level comparison with `python3 -B dev/replay-audit-sources.py`.

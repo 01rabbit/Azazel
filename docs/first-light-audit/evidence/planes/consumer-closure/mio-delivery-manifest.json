@@ -1,0 +1,27 @@
+{
+  "artifacts": [
+    {
+      "architecture": "py3-any",
+      "delivery": {
+        "kind": "staged",
+        "origin": {
+          "bundle_sha256": "eeda835cfc8468d80beb415976912238d97e75a011179569ec48e3b4883ed713",
+          "member": "wheels/azazel_mio-0.1.0.dev20261108+gitguidance8-py3-none-any.whl"
+        },
+        "path": "wheels/azazel_mio-0.1.0.dev20261108+gitguidance8-py3-none-any.whl"
+      },
+      "name": "azazel_mio-0.1.0.dev20261108+gitguidance8-py3-none-any.whl",
+      "sha256": "9268474f1504d709b489fc3bd697ca62f7d867da7f1cd5bb586459272ff47188",
+      "size": 184674,
+      "spdx_id": "SPDXRef-MIO-Guidance-Wheel"
+    }
+  ],
+  "scope": {
+    "architecture": "py3-any",
+    "commit": "bf1461519de0d2335d559546173667bca3212aef",
+    "disposition": "distribution",
+    "profile": "mio-guidance-wheel",
+    "repository": "Azazel-MIO",
+    "status": "verified"
+  }
+}

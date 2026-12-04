@@ -1,0 +1,180 @@
+{
+  "components": {
+    "SPDXRef-BootSource": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-1": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-10": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-11": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-12": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-13": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-14": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-15": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-16": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-17": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-18": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-19": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-2": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-20": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-21": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-22": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-23": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-24": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-25": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-26": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-27": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-3": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-4": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-5": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-6": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-7": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-8": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    },
+    "SPDXRef-File-9": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_boot_mit"
+      ]
+    }
+  },
+  "scope": {
+    "architecture": "all",
+    "commit": "c9055853b2848c4235952b4c8f813ff754f146f9",
+    "disposition": "source-only",
+    "profile": "boot-source",
+    "repository": "Azazel-Boot",
+    "status": "verified"
+  }
+}

@@ -1,0 +1,882 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "creationInfo": {
+    "created": "2026-12-04T00:00:00Z",
+    "creators": [
+      "Tool: Azazel #83 exact wheel inventory"
+    ]
+  },
+  "dataLicense": "CC0-1.0",
+  "documentDescribes": [
+    "SPDXRef-MIO-Guidance-Wheel"
+  ],
+  "documentNamespace": "https://github.com/01rabbit/Azazel-MIO/spdx/9268474f1504d709b489fc3bd697ca62f7d867da7f1cd5bb586459272ff47188",
+  "files": [
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-001",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "dcd69cd68af0069c0c65469366329a7094b8d299"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "283a528b14fde99a2cecbff5f9d9d4c00fa769544654b06547d6d9ab91d04d34"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio-0.1.0.dev20261108+gitguidance8.dist-info/METADATA",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-002",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "6e1371bb755f27cf4f8fcae9303d54d39f2b31c8"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "9f2d3efbee84c16ab549ff5aa77368f25a7f03e5f374ccdf814e8d5191a2bada"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio-0.1.0.dev20261108+gitguidance8.dist-info/RECORD",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-003",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "9f30bc7c343b776aec520cfac119dcf122761a3f"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio-0.1.0.dev20261108+gitguidance8.dist-info/WHEEL",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-004",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "4d64d65bc0abae13116e94553feba1258ab30f6c"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "d6779d7ed4468fe16fbdc4cfd9727e9368c4880c7c44e7b390f1a3bef447293b"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio-0.1.0.dev20261108+gitguidance8.dist-info/entry_points.txt",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-005",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "663972626a9f2a2b16833129901df0ac30a866cd"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "d062326d342dbd0c8b87adade05a1b0c79426acf25e853bbfaa72d872de6b369"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio-0.1.0.dev20261108+gitguidance8.dist-info/licenses/LICENSE",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-006",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "c042c36ca3d1d6d60a8a4127f922c11f63d144ad"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "9353c0b60ebfa3474c0ddc908eaf16fd980d00f5e77d87e58758884c3297e505"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio-0.1.0.dev20261108+gitguidance8.dist-info/licenses/LICENSES/edge-tactical-scorer-MIT.txt",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-007",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "4eb1e029ffae583413a970ea35806fcdfb5744e7"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "4a3476c1ca16101415adcaed4afd3b64d20e043cbfbd8704223615f7446556bb"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio-0.1.0.dev20261108+gitguidance8.dist-info/top_level.txt",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-008",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "65dd5335b37bb5b1e525ccc62d6e1cfba7894ed1"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "bfa10724451228a09eb849d7242042a8e8359f8af0c71543e55d697ea38af1fb"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/__init__.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-009",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "b4197da1a9398f60b2cb1cd955e39310e9c88bad"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "762bcd329930e171b252d1ceace38a01163931096830ebc646957aeda7026a6a"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/assessment.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-010",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "374c134420e62a948deac0f5075078fc233d4b2f"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "9167b64e3583379a3d9e054cf702407e788992b526ececd8de1696d11a6f05a1"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/assessment_routing.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-011",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "1936ae394d57799ccecf0e1e0572a55d54437620"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "34ead80dc1bbcfdb359a5f8047aa05b8c8b4ea580c78e7b6b4c1290b080b256c"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/assistant.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-012",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "a8df318d2212517b8029b4df6ef3bec13f6478c1"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "96a2a79896246bf3af73f982f1c40efe955d936e6f946befc219ba7984d84bc2"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/broker.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-013",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "e230ff8c6a2d8331e4a225fd97e742c9edf5774e"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "d648ca1808572ca25d43ca767a1fbf967587d58c14d377a9e74bb17d8efc78aa"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/budget.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-014",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "5d0b8bf2de799fdcda1c13745010aa276588faca"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "96500c84d64083d512cbe2e8d8348a32d53e80c174eec9907306a4b6f16afb51"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/claim_audit.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-015",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "d70954b286e7b14e3b29d99301652f6ec04bac07"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "6ca8b5ac80727b768d03d87cf0907399773150c10467284e32a3daeee9b09a72"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/cli.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-016",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "9bff2072059e1fec8cfbf40cfec7bf9ab2ef393c"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "beefd42ce3bfdf3605697e7982f2cb889461777eb6db763bb096c6cde28a138f"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/contracts.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-017",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "7a0b4c6fb2eac0fa26847170b1c61b805c6af99c"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "6ddfa781070580c515bd76a6448f786f1f2219481924e0c8864f255a29a2eea1"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/evidence_gap_scoring.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-018",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "8ad1a280c055187f749ff90f7f1d5fb15e67be93"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "8f8636ab863bdcfe24b0e9fd2a3fe9d305afe216b9fa11d3441e076e96f91059"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/fast_assessment.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-019",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "c79882bf62c59bdeb116bba8181a7445a9721dfe"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "9c83ce887ad1572c1322c6a47e08bb7d9f7bb4e15d12f9713c6b461eff7e292b"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/frame_builder.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-020",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "436b38e3f38c5cf97fddd7df51c8a131fa4bd9db"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "c877df292bc47cac0d1a651691d13c6a623afb97b1fd8ccb9d0cbb0735ea7e1b"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/grounding.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-021",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "4499f08f3123d9118eb240aea9422cf3f71986b7"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "115d124a73b6aec1ffdb846e4f8895d6f4bbac92da3422aeade274b25ed90cd6"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/guidance.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-022",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "57f2f703f4c0b487909ba49d51e66a7276519803"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "2b67a85acbac533bcaf35c9a4e56f3167ccc8bbbae374aa2b801b5def10fb5fe"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/handoff.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-023",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "b72013f83fb693c5cefee28159ba343b91985b25"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "43efec4bc7b48592685f2de4fc9312116594ed02d3835180e3d249b6d78c5d0f"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/id_grammar.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-024",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "04fc87fcad400ab1160f44bf9852773bb95bba9d"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "6285e059336841dd0ac4a3c982752ebaee1d13604cc3ac98628bcfa912fed138"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/ir_adapter.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-025",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "3cfc9acc938cf2ebb2c5a05b8387b696fc5ca6de"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "95b8db876e5b1c2e70813d8d3ebe56aab401b977a0fd329116e13c6fea4f18d6"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/learning_data.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-026",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "816a776d9bfa1e8e8018caacb789220c55b899c7"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "656b82de4a9153e23b4ca89ed8e28614c69b91ed371276432489002d28d3298c"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/learning_offline.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-027",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "d15c8d53475325240eaf371419d9d57acbc315dc"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "5e14ef11a6b77cb6b818965a737b69799d9885b8d67b311e79d21a9b9d114b2c"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/lifecycle.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-028",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "a5103728f11e221cd7b6d8746838cc09553bc41d"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "52b9e09fd98ff0f884f8d09eb252eab0fae91485b803bf0bfb5bc6ac8fbb8b8a"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/model_adapter.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-029",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "8ece07cd6d8e17a894d9eff955ca8b20ed5674f9"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "bc9aaf6d043c498303709454cdccc8c9bc14f980a207cc724680492564adb64d"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/model_schema.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-030",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "86432a1382a6da8cfbe4e69e4c3d8fe2137d3f75"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "d125d0ecb86997cbfd3efa990aa099b429d32f06e3086f7c9d909db484e968a3"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/observation_objectives.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-031",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "9d33250c23dcf075e95afdf28ff15e29ac1cd64a"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "9ec438263d907be3d782adf22f6987c12e815696e7ddcd634a1b0b014146f099"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/operator_feedback.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-032",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "9834b355c5b744e7ac5812df74714d3b74e99af1"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "a79890b0d47e0ace7ab68488d84af73245aff84447cbc7cd5ee45fefe47633d6"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/playbook.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-033",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "7c8f567f8f92bab39dacc3d1dcb3894339d3a2c6"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "b38c040418612623f702f905aee703e3886230f355403f93288f5c81be78a59b"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/playbook_ranker.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-034",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "f45c319d60dd0d3a78bdfb79ac4c34a9304cf4c2"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "118a1250641f6da040e49268a5dd0e8e1422211cb9b592319c1b83bbdd5ded75"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/ranking_registry.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-035",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "048b855be6ab9284c92fbfa84afe771c8527be0e"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "76c1177ca0b2d7aa38e2fd8d37a490ba43c9b41311b2b589aea15cdd6692bf1c"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/reasoning.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-036",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "3134b1c452d5b90283edd5f3189b173821054da1"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "5b3dee017f0bbb19846549fcc0b7472e118f00681a31df9b5b45aabe0b287dcd"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/redaction.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-037",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "e568694268ed5dd3522936c5b541d6931d1053a1"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "5553bada9d00cdd88fba032475cc9375afeb3c488a685ce25fbe69ee858ee76f"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/replay.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-038",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "030ace769e70794be0da5bb8057bc9d0a00f9e7c"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "d8be71556af0b03618cb51a97c141fd8b1cd480b2f5a7d1ac5aec79c105127d5"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/snapshot_input.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-039",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "bd4ea36789d6ed940441b6cf16fa29ea3643a3c7"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "80accdfd59982792736792a670c798d81c83a7331211905717b38b939f08ab6f"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/tactical_grounding.py",
+      "licenseConcluded": "MIT"
+    },
+    {
+      "SPDXID": "SPDXRef-MIO-Wheel-File-040",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "06319cdb0661ccb5ee1d844c1504e5afd951c9a9"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "4cebc905454547ced61bef25c91c175c5abaf4637c91e7e032f9ee01492a0dd0"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "fileName": "./azazel_mio/trace.py",
+      "licenseConcluded": "MIT"
+    }
+  ],
+  "name": "Azazel MIO pinned Nexus consumer wheel",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-MIO-Guidance-Wheel",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "9268474f1504d709b489fc3bd697ca62f7d867da7f1cd5bb586459272ff47188"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 Azazel-Edge contributors",
+      "downloadLocation": "https://github.com/01rabbit/Azazel-MIO/tree/4511f1fcb4618a9675bc33abceeb606a60349583",
+      "filesAnalyzed": true,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "name": "azazel_mio-0.1.0.dev20261108+gitguidance8-py3-none-any.whl",
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "c3625668e7811b17670c484f1663337628e1c52b"
+      },
+      "sourceInfo": "Built from 4511f1fcb4618a9675bc33abceeb606a60349583; bytes acquired from unsigned Nexus rehearsal handoff eeda835cfc8468d80beb415976912238d97e75a011179569ec48e3b4883ed713 member wheels/azazel_mio-0.1.0.dev20261108+gitguidance8-py3-none-any.whl. Download location identifies upstream source.",
+      "versionInfo": "0.1.0.dev20261108+gitguidance8"
+    }
+  ],
+  "relationships": [
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-001",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-002",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-003",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-004",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-005",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-006",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-007",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-008",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-009",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-010",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-011",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-012",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-013",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-014",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-015",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-016",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-017",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-018",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-019",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-020",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-021",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-022",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-023",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-024",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-025",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-026",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-027",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-028",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-029",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-030",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-031",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-032",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-033",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-034",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-035",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-036",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-037",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-038",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-039",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-MIO-Wheel-File-040",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-MIO-Guidance-Wheel"
+    }
+  ],
+  "spdxVersion": "SPDX-2.3"
+}

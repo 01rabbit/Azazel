@@ -1,0 +1,85 @@
+{
+  "artifacts": {
+    "grant_boot_mit": {
+      "path": "evidence/platforms/boot-source/original-LICENSE.txt",
+      "sha256": "1a74a002cb7bd960142ef0c17b8433ba4d48a95eb8cc8a6db8f19d268e5c8033"
+    },
+    "licenses": {
+      "path": "evidence/platforms/boot-source/licenses.json",
+      "sha256": "cd5aa34ec7314d7896e1ae8c8b1ea265d5a2cc5d382e6f56e44c3643745b8522"
+    },
+    "method": {
+      "path": "evidence/platforms/boot-source/README.md",
+      "sha256": "358e4867d5842091c3caa8bd97e55a342d05422f59b43fd288d0e32e9200724d"
+    },
+    "obligations": {
+      "path": "evidence/platforms/boot-source/obligations.json",
+      "sha256": "b3ab3f860c20d07cd7e01176c951cd2c0398e8e7424a6a4a16037f3c19380cc6"
+    },
+    "proof_licensed_archive": {
+      "path": "evidence/platforms/boot-source/source-archive-proof.json",
+      "sha256": "6ff6d4db596662f3388badf155dd0bf6dfd4fbe7aee49f6ac082974767b648d8"
+    },
+    "sbom": {
+      "path": "evidence/platforms/boot-source/source.spdx.json",
+      "sha256": "9836cbbe439d1630573a2ee36b673eda6c6698c0732da27a748473e85b14024e"
+    },
+    "source": {
+      "path": "evidence/source/Azazel-Boot.spdx.json.gz",
+      "sha256": "20f460acce0dd0e1f320cac8c7298c70c254d6a930c91f23678782b9cdde9bfa"
+    }
+  },
+  "checks": {
+    "coverage": {
+      "build": {
+        "reason": "No installer, build or produced package is part of this profile. git archive copies exact tracked bytes.",
+        "status": "not-applicable"
+      },
+      "data": {
+        "reason": "The 27 tree files are UTF-8 project source, docs and configuration. No binary, vendored dataset or downloaded dependency is present.",
+        "status": "audited"
+      },
+      "development": {
+        "reason": "No development environment is shipped. Manifest and workflow declarations are source files; dependency environment is tracked in boot-dev-ci.",
+        "status": "not-applicable"
+      },
+      "native": {
+        "reason": "The checked source copy contains no native executable or bundled standard library binary.",
+        "status": "not-applicable"
+      },
+      "oci": {
+        "reason": "The checked source copy contains no OCI images or layers.",
+        "status": "not-applicable"
+      },
+      "optional": {
+        "reason": "Source-only scope ships no optional dependency payload. Development extras have separate scope.",
+        "status": "not-applicable"
+      },
+      "os": {
+        "reason": "No OS or interpreter is included. Existing host and CPython runtime are operator supplies.",
+        "status": "not-applicable"
+      },
+      "rules": {
+        "reason": "The checked source copy contains no external rule payload.",
+        "status": "not-applicable"
+      },
+      "runtime": {
+        "reason": "This profile includes pinned repository source and metadata. Direct CLI execution has its own boot-scaffold-python profile.",
+        "status": "not-applicable"
+      }
+    },
+    "license_review": "passed",
+    "obligations": "passed"
+  },
+  "open_items": [],
+  "result": "accepted",
+  "reviewer": "Codex independent normal review (adoption lane)",
+  "scope": {
+    "architecture": "all",
+    "commit": "c9055853b2848c4235952b4c8f813ff754f146f9",
+    "disposition": "source-only",
+    "profile": "boot-source",
+    "repository": "Azazel-Boot",
+    "status": "verified"
+  }
+}

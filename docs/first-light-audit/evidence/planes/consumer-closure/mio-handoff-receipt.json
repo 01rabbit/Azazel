@@ -1,0 +1,21 @@
+{
+  "bundles": {
+    "eeda835cfc8468d80beb415976912238d97e75a011179569ec48e3b4883ed713": {
+      "members": {
+        "wheels/azazel_mio-0.1.0.dev20261108+gitguidance8-py3-none-any.whl": {
+          "sha256": "9268474f1504d709b489fc3bd697ca62f7d867da7f1cd5bb586459272ff47188",
+          "size": 184674
+        }
+      },
+      "provenance": "Existing azazel-nexus-gateway-amd64-d6a5633.tar.gz in the Nexus gateway-512 local handoff. Outer bytes match reviewed-artifacts SHA-256, manifest binds member to reviewed Nexus source commit and artifact size/digest; both exact consumer locks match. Local rehearsal handoff is unsigned; no release approval implied."
+    }
+  },
+  "scope": {
+    "architecture": "py3-any",
+    "commit": "bf1461519de0d2335d559546173667bca3212aef",
+    "disposition": "distribution",
+    "profile": "mio-guidance-wheel",
+    "repository": "Azazel-MIO",
+    "status": "verified"
+  }
+}

@@ -337,6 +337,46 @@ def verify_staging_directory(root, plan):
     )
 
 
+def record_staged_origin(origin, artifact, bundle_members, label):
+    if isinstance(origin, dict):
+        object_keys(origin, {"bundle_sha256", "member"}, f"{label}/bundle origin")
+        digest = origin["bundle_sha256"]
+        match(digest, r"[0-9a-f]{64}", f"{label}/bundle SHA-256")
+        require(digest != "0" * 64, f"{label}/bundle origin: zero digest")
+        member = origin["member"]
+        normalized_path(member, f"{label}/bundle member")
+        require(not re.search(r"[\x00-\x1f\x7f]|^[A-Za-z]:", member),
+                f"{label}/bundle member: unsafe relative path")
+        members = bundle_members.setdefault(digest, {})
+        require(member not in members, f"{label}/bundle origin: duplicate member path")
+        members[member] = {key: artifact[key] for key in ("sha256", "size")}
+        return
+
+    nonempty(origin, f"{label}/delivery origin")
+    url = urlsplit(origin)
+    require(url.scheme == "https" and url.hostname and url.username is None
+            and url.password is None and not url.fragment and not url.query
+            and not any(character.isspace() for character in origin),
+            f"{label}: staged artifact origin must be an HTTPS URL or bundle member")
+
+
+def verify_bundle_receipt(path, scope, bundle_members, label):
+    receipt = read_json(path)
+    object_keys(receipt, {"scope", "bundles"}, f"{label}/bundle receipt")
+    require(receipt["scope"] == scope, f"{label}/bundle receipt: scope mismatch")
+    bundles = receipt["bundles"]
+    object_keys(bundles, set(bundle_members), f"{label}/bundle receipt outer digests")
+    for digest, bundle in bundles.items():
+        object_keys(bundle, {"provenance", "members"}, f"{label}/bundle receipt entry")
+        nonempty(bundle["provenance"], f"{label}/bundle receipt provenance")
+        expected = bundle_members[digest]
+        object_keys(bundle["members"], set(expected), f"{label}/bundle receipt members")
+        for name, member in bundle["members"].items():
+            object_keys(member, {"size", "sha256"}, f"{label}/bundle receipt member")
+            require(type(member["size"]) is int and member == expected[name],
+                    f"{label}/bundle receipt: size or digest mismatch for {name}")
+
+
 def verify_artifact_manifest(paths, evidence, scope, label, artifact_dir, staging_plan):
     manifest = read_json(paths["artifacts"])
     object_keys(manifest, {"scope", "artifacts"}, f"{label}/artifact manifest")
@@ -347,6 +387,7 @@ def verify_artifact_manifest(paths, evidence, scope, label, artifact_dir, stagin
     names = set()
     roots = {}
     staged = {}
+    bundle_members = {}
     for artifact in artifacts:
         object_keys(artifact, {"name", "sha256", "size", "architecture", "spdx_id", "delivery"},
                     f"{label}/shipped artifact")
@@ -379,12 +420,7 @@ def verify_artifact_manifest(paths, evidence, scope, label, artifact_dir, stagin
         else:
             require(delivery["kind"] == "staged", f"{label}: invalid delivery kind")
             object_keys(delivery, {"kind", "path", "origin"}, f"{label}/delivery")
-            nonempty(delivery["origin"], f"{label}/delivery origin")
-            origin = urlsplit(delivery["origin"])
-            require(origin.scheme == "https" and origin.hostname and origin.username is None
-                    and origin.password is None and not origin.fragment and not origin.query
-                    and not any(character.isspace() for character in delivery["origin"]),
-                    f"{label}: staged artifact origin must be an HTTPS URL")
+            record_staged_origin(delivery["origin"], artifact, bundle_members, label)
             require(str(relative) not in staged, f"{label}: duplicate staged artifact path")
             staged[str(relative)] = {key: artifact[key] for key in ("name", "sha256", "size")}
             staged[str(relative)]["origin"] = delivery["origin"]
@@ -396,6 +432,9 @@ def verify_artifact_manifest(paths, evidence, scope, label, artifact_dir, stagin
         if delivery["kind"] == "staged":
             require(sha256(file) == artifact["sha256"],
                     f"{label}: staged shipped digest mismatch for {name}")
+    if bundle_members:
+        object_keys(paths, {"bundle_receipt"}, f"{label}/evidence", exact=False)
+        verify_bundle_receipt(paths["bundle_receipt"], scope, bundle_members, label)
     if staged:
         object_keys(paths, {"retrieval"}, f"{label}/evidence", exact=False)
         retrieval = read_json(paths["retrieval"])

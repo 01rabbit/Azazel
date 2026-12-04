@@ -1,0 +1,105 @@
+{
+  "artifacts": {
+    "artifacts": {
+      "path": "evidence/planes/consumer-closure/mio-delivery-manifest.json",
+      "sha256": "1ce0a62dcb86cde42f5d69a35b0643ba6d2a04adb9225cba9ec4c1564e7fe615"
+    },
+    "bundle_receipt": {
+      "path": "evidence/planes/consumer-closure/mio-handoff-receipt.json",
+      "sha256": "6bb84d5078635fa66ef8ab6d2d5e5ac3fa06786e491a83c80c93473b155d2ca2"
+    },
+    "grant_mio_original": {
+      "path": "evidence/planes/consumer-closure/mio-upstream-MIT.txt",
+      "sha256": "d062326d342dbd0c8b87adade05a1b0c79426acf25e853bbfaa72d872de6b369"
+    },
+    "grant_scorer_original": {
+      "path": "evidence/planes/consumer-closure/mio-adapted-scorer-upstream-MIT.txt",
+      "sha256": "d062326d342dbd0c8b87adade05a1b0c79426acf25e853bbfaa72d872de6b369"
+    },
+    "licenses": {
+      "path": "evidence/planes/consumer-closure/mio-license-conclusions.json",
+      "sha256": "1904dcf279c7c7208b42ab8b8497f70d000b1ca9cfceb69e56bac2280912ac93"
+    },
+    "obligations": {
+      "path": "evidence/planes/consumer-closure/mio-fulfilled-obligations.json",
+      "sha256": "6cced71f313d28c0dc34dcd2c6512576ef46d033a53eadb7cafdfea572e0b021"
+    },
+    "proof_regression_and_source": {
+      "path": "evidence/planes/consumer-closure/mio-regression-and-source-receipt.json",
+      "sha256": "783ec57d91c1123c748236a4f46b00d3d37650c94194e57e982a3c62ab9c8c75"
+    },
+    "proof_scorer_notice": {
+      "path": "evidence/planes/consumer-closure/mio-wheel-scorer-attribution.txt",
+      "sha256": "9353c0b60ebfa3474c0ddc908eaf16fd980d00f5e77d87e58758884c3297e505"
+    },
+    "proof_wheel_bytes": {
+      "path": "evidence/planes/consumer-closure/mio-wheel-byte-receipt.json",
+      "sha256": "c263fdad433d9027f4507f723ae5b5743160175598e37b281545113d0eff314f"
+    },
+    "retrieval": {
+      "path": "evidence/planes/consumer-closure/mio-staging-retrieval.json",
+      "sha256": "b45e3a63251ba6f9656edf33b4c29ba8fe408c0762366fbb8c6e6f8a99de9a2d"
+    },
+    "sbom": {
+      "path": "evidence/planes/consumer-closure/mio-consumer-wheel.spdx.json",
+      "sha256": "3ce7b90f1682068ba354a851a9971b19fb5ffa65fa7b9bb13715adad46750ef6"
+    },
+    "source": {
+      "path": "evidence/source/Azazel-MIO.spdx.json.gz",
+      "sha256": "dbbc95da180237d4c87484a52116b36872de467657457aa8a1ad36a50811c437"
+    }
+  },
+  "checks": {
+    "coverage": {
+      "build": {
+        "reason": "Standalone consumer wheel does not carry build tooling. Pinned recipe and actual generator recorded independently; remaining build/CI and standalone environment audit stays open under mio-standalone-ci.",
+        "status": "not-applicable"
+      },
+      "data": {
+        "reason": "No separately bundled datasets or model files in this wheel.",
+        "status": "not-applicable"
+      },
+      "development": {
+        "reason": "No development dependency code delivered in this wheel. Open developer profile tracks those inputs.",
+        "status": "not-applicable"
+      },
+      "native": {
+        "reason": "All members are source, metadata or notices and the wheel tag is py3-none-any.",
+        "status": "not-applicable"
+      },
+      "oci": {
+        "reason": "No container image or layer is shipped in this wheel.",
+        "status": "not-applicable"
+      },
+      "optional": {
+        "reason": "No extra or optional requirements in this wheel METADATA.",
+        "status": "not-applicable"
+      },
+      "os": {
+        "reason": "No operating system or Python interpreter is shipped in this wheel. Consumer delivery vehicle and OS remain separately blocked.",
+        "status": "not-applicable"
+      },
+      "rules": {
+        "reason": "Embedded Python rule logic checked byte-for-byte against pinned MIO source. No external rule files in wheel.",
+        "status": "audited"
+      },
+      "runtime": {
+        "reason": "Exact py3-none-any wheel declares zero requirements; clean CPython 3.13 install/import and CLI verified.",
+        "status": "audited"
+      }
+    },
+    "license_review": "passed",
+    "obligations": "passed"
+  },
+  "open_items": [],
+  "result": "accepted",
+  "reviewer": "Codex independent normal review (adoption lane)",
+  "scope": {
+    "architecture": "py3-any",
+    "commit": "bf1461519de0d2335d559546173667bca3212aef",
+    "disposition": "distribution",
+    "profile": "mio-guidance-wheel",
+    "repository": "Azazel-MIO",
+    "status": "verified"
+  }
+}

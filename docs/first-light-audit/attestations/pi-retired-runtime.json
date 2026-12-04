@@ -2,7 +2,7 @@
   "artifacts": {
     "exclusion": {
       "path": "evidence/platforms/README.md",
-      "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
+      "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
     },
     "source": {
       "path": "evidence/source/Azazel-Pi.spdx.json.gz",

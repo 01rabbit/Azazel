@@ -1,0 +1,50 @@
+{
+  "archive_sha256": "dc1158c7702b6638c2724c6ce5107b5e710771345f7f3df80955802f3458e6eb",
+  "archive_size": 20480,
+  "commit": "c9055853b2848c4235952b4c8f813ff754f146f9",
+  "files": {
+    "LICENSE": {
+      "first_recorded_commit": "32e16a132de64a02b9185bf92a60c81461e2716e",
+      "git_blob": "c0684cde6d4729e064174cd852450cbea4a8e401",
+      "latest_recorded_change": "32e16a132de64a02b9185bf92a60c81461e2716e",
+      "sha256": "1a74a002cb7bd960142ef0c17b8433ba4d48a95eb8cc8a6db8f19d268e5c8033",
+      "size": 1081
+    },
+    "src/azazel_boot/__init__.py": {
+      "first_recorded_commit": "a413f5190aab3c2e5c7d164fb74cde135f8c02dd",
+      "git_blob": "d9290ccd370524547c8b0bcf8368f939c9b5e631",
+      "latest_recorded_change": "9bd852fea58378effd461eee230c4920b9c04d77",
+      "sha256": "7632219174982e4b76090f7de31ef156fdc2e44bd8babf8f680bbc75b41b939e",
+      "size": 149
+    },
+    "src/azazel_boot/cli.py": {
+      "first_recorded_commit": "a413f5190aab3c2e5c7d164fb74cde135f8c02dd",
+      "git_blob": "5d770a36fbcfd5df68360ac38f82af315efa5333",
+      "latest_recorded_change": "9bd852fea58378effd461eee230c4920b9c04d77",
+      "sha256": "862646ee0ce0ee656c75afe93e3c713d70c356dceaf3a89cb311c24eb53bcd2b",
+      "size": 1196
+    },
+    "src/azazel_boot/status.py": {
+      "first_recorded_commit": "a413f5190aab3c2e5c7d164fb74cde135f8c02dd",
+      "git_blob": "a59732ad6ead0c6dfeb2d801d0a7248e2e72aa74",
+      "latest_recorded_change": "9bd852fea58378effd461eee230c4920b9c04d77",
+      "sha256": "ba96dded9ebea5e8f8b5e3cf303e314f27b34d7cbaf563160e21c7ac5cb54c93",
+      "size": 558
+    },
+    "src/azazel_boot/version.py": {
+      "first_recorded_commit": "a413f5190aab3c2e5c7d164fb74cde135f8c02dd",
+      "git_blob": "36e38cdca119a195ba45258fc9ae5c399089b8da",
+      "latest_recorded_change": "a413f5190aab3c2e5c7d164fb74cde135f8c02dd",
+      "sha256": "7912b8f14d5d5f1ac1847394cb5dabb4b0f918bc0407eb54aaaeee4df79bd5c1",
+      "size": 67
+    }
+  },
+  "format": "git archive --format=tar",
+  "git_version": "git version 2.56.1",
+  "license_in_same_archive": "LICENSE",
+  "path_arguments": [
+    "LICENSE",
+    "src/azazel_boot"
+  ],
+  "tree": "7c2f1f0890f04cf18bb08e92b96d96dbc0cad822"
+}
