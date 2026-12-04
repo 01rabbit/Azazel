@@ -1,0 +1,461 @@
+[
+  {
+    "repository": "Azazel-Edge",
+    "tag": "v0.1.2",
+    "tag_commit": "ccd76cea18fe5625053a01f78b41ef61992051f9",
+    "url": "https://github.com/01rabbit/Azazel-Edge/releases/tag/v0.1.2",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "fa68b9c7d817acc7a110531f09114cf4415cfcf2dd0ea7714755f1e747f7c2c6",
+    "source_tar_bytes": 7018399,
+    "regular_files": 400,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "d062326d342dbd0c8b87adade05a1b0c79426acf25e853bbfaa72d872de6b369"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Edge",
+    "tag": "v0.1.1",
+    "tag_commit": "8d15b3d4d9c71c1c9427232d1401138a6b035633",
+    "url": "https://github.com/01rabbit/Azazel-Edge/releases/tag/v0.1.1",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "499a7bf9268ba22def3727fd24dc6d3c05afed32749d7fe3fed487ba6c5a28e1",
+    "source_tar_bytes": 7004059,
+    "regular_files": 371,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "d062326d342dbd0c8b87adade05a1b0c79426acf25e853bbfaa72d872de6b369"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Edge",
+    "tag": "v0.1.0",
+    "tag_commit": "48d1a147e5dd6c78423231a8634d6593e2f517b0",
+    "url": "https://github.com/01rabbit/Azazel-Edge/releases/tag/v0.1.0",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "86262c2774997e8285e5fdce172f7b385c439e6da9bb89abf46c1bb2d0f7529f",
+    "source_tar_bytes": 6997914,
+    "regular_files": 366,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "d062326d342dbd0c8b87adade05a1b0c79426acf25e853bbfaa72d872de6b369"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Fabric",
+    "tag": "v0.10.0",
+    "tag_commit": "397fcce7a87ca7ab1a5e84bc196c44d70c404907",
+    "url": "https://github.com/01rabbit/Azazel-Fabric/releases/tag/v0.10.0",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "a3f62a9f4349291103aea4b0e50a4b64d1a28488804afa44ff3d0eaa0ebe6f2f",
+    "source_tar_bytes": 1373639,
+    "regular_files": 269,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Fabric",
+    "tag": "v0.10.0rc1",
+    "tag_commit": "36db04412679e2694d697595cbf913d0bfc72019",
+    "url": "https://github.com/01rabbit/Azazel-Fabric/releases/tag/v0.10.0rc1",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "c2ac45b5e12956fb6407936a3cc71cf9b83b6ba0562e6b3658ebc6dc69cd4b68",
+    "source_tar_bytes": 1371310,
+    "regular_files": 267,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Fabric",
+    "tag": "v0.9.0",
+    "tag_commit": "ee2ab8cf5173b5967481d2452dfd5fd8cf76ade6",
+    "url": "https://github.com/01rabbit/Azazel-Fabric/releases/tag/v0.9.0",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "cd5dc7910dfbc3e965b7ee6da644cf148cab77bbd7fac4e30400538ec20648c8",
+    "source_tar_bytes": 1321557,
+    "regular_files": 214,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Fabric",
+    "tag": "v0.9.0rc6",
+    "tag_commit": "023381371b56b3883a89a28a69625ddb87742f2e",
+    "url": "https://github.com/01rabbit/Azazel-Fabric/releases/tag/v0.9.0rc6",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "03116da9a7f4aae24db0a2bcce4503d7027c7dd6b6f1d1f3a26c8210a91c5d77",
+    "source_tar_bytes": 1318816,
+    "regular_files": 211,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Fabric",
+    "tag": "v0.9.0rc5",
+    "tag_commit": "450d9502884ba533653210056a6fb85012b96b84",
+    "url": "https://github.com/01rabbit/Azazel-Fabric/releases/tag/v0.9.0rc5",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "af16e9471c8b17bf246a4d7efda2e333eb704932dd264bc65801749d4ecd388c",
+    "source_tar_bytes": 1235873,
+    "regular_files": 193,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Fabric",
+    "tag": "v0.9.0rc4",
+    "tag_commit": "0c85091d4e2d854fc19e0c855ebe42c88e54b864",
+    "url": "https://github.com/01rabbit/Azazel-Fabric/releases/tag/v0.9.0rc4",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "3c3bee8849f41256bd40af805ac94597e163dda6f5c6c1f4ce3fdcf20a0155f7",
+    "source_tar_bytes": 1224734,
+    "regular_files": 189,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Fabric",
+    "tag": "v0.9.0rc3",
+    "tag_commit": "973b93749bb43730f44c504fe8e31efc2debfa49",
+    "url": "https://github.com/01rabbit/Azazel-Fabric/releases/tag/v0.9.0rc3",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "fdb24208ceae52ea374d278d8b702fa488ea2e0ea49e8a74194632c41c041952",
+    "source_tar_bytes": 1217987,
+    "regular_files": 187,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Fabric",
+    "tag": "v0.9.0rc2",
+    "tag_commit": "59a546acc3f0cbec8b9510e8bc57f937ec7205f0",
+    "url": "https://github.com/01rabbit/Azazel-Fabric/releases/tag/v0.9.0rc2",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "84032478ac1e69ab9624f284ca0b35e0c9994963940c02edb2ebffc8b288d28e",
+    "source_tar_bytes": 1167508,
+    "regular_files": 173,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Fabric",
+    "tag": "v0.9.0rc1",
+    "tag_commit": "d4b3f378a4a05afa7d80caaeb467461ec22150bd",
+    "url": "https://github.com/01rabbit/Azazel-Fabric/releases/tag/v0.9.0rc1",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "f18ba4a7f03a5a43e2b68fdf3b92d57e18acd8b787e02144e44548589528888c",
+    "source_tar_bytes": 1133976,
+    "regular_files": 154,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Fabric",
+    "tag": "v0.8.0",
+    "tag_commit": "b2fd983d411489457e719d018f06172846f115e1",
+    "url": "https://github.com/01rabbit/Azazel-Fabric/releases/tag/v0.8.0",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "05f682f2d6182fa7b17bcdbe993f3f8a2538a87a906d0138b2d9c8d0f6aa68d9",
+    "source_tar_bytes": 1058834,
+    "regular_files": 94,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Fabric",
+    "tag": "v0.6.0",
+    "tag_commit": "41f8d27724f7ab80324c6b2b504aa3806c37e838",
+    "url": "https://github.com/01rabbit/Azazel-Fabric/releases/tag/v0.6.0",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "8540afd18dbbfcfc4f081180f9ad93ac9549fae7d744a1d2e13318815ba80ef2",
+    "source_tar_bytes": 1039793,
+    "regular_files": 76,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Fabric",
+    "tag": "v0.5.0",
+    "tag_commit": "68301c9be41d817cf4f9384d49b7909c46620f63",
+    "url": "https://github.com/01rabbit/Azazel-Fabric/releases/tag/v0.5.0",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "55c47c37f22965a00c94522ff0637be86232a2a163363f590379803f0ef041d1",
+    "source_tar_bytes": 1031890,
+    "regular_files": 72,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Fabric",
+    "tag": "v0.4.0",
+    "tag_commit": "f89fd91008a78b809638dedda1b428c2fd275c56",
+    "url": "https://github.com/01rabbit/Azazel-Fabric/releases/tag/v0.4.0",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "7bc151e27d25917436b072ec2f9c9bc004f1b5e8533577ad11985ea17609733f",
+    "source_tar_bytes": 58331,
+    "regular_files": 57,
+    "license_named_files": []
+  },
+  {
+    "repository": "Azazel-Fabric",
+    "tag": "v0.3.0",
+    "tag_commit": "48edce5011ce8d7198c23fe47bb5018309394dfe",
+    "url": "https://github.com/01rabbit/Azazel-Fabric/releases/tag/v0.3.0",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "34d319bd9574a093f6cbe2d456322ea877b75a55dd9624b30f18b1b9327193f7",
+    "source_tar_bytes": 35093,
+    "regular_files": 35,
+    "license_named_files": []
+  },
+  {
+    "repository": "Azazel-Fabric",
+    "tag": "v0.2.0",
+    "tag_commit": "d08f512464d8994fcbabdd56f31967eb55c70672",
+    "url": "https://github.com/01rabbit/Azazel-Fabric/releases/tag/v0.2.0",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "6863eb23b32c5429d387138356da72fdf002373d19c756346fac23e497a9c6d6",
+    "source_tar_bytes": 29690,
+    "regular_files": 35,
+    "license_named_files": []
+  },
+  {
+    "repository": "Azazel-Fabric",
+    "tag": "v0.1.0",
+    "tag_commit": "2ea6cbea720b57556b7ac55e048e74dfaeacf735",
+    "url": "https://github.com/01rabbit/Azazel-Fabric/releases/tag/v0.1.0",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "094ee8e9c1be82d1900f71e1ef0bba65c67d4b2819fc0adcf11581b10b915749",
+    "source_tar_bytes": 24293,
+    "regular_files": 31,
+    "license_named_files": []
+  },
+  {
+    "repository": "Azazel-Gadget",
+    "tag": "v0.2.0",
+    "tag_commit": "aba48ddb94859b73785091b42bdb83aeaeaaf300",
+    "url": "https://github.com/01rabbit/Azazel-Gadget/releases/tag/v0.2.0",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "8327d7e2c741e388a1c40c7988a77a366671b05a11baf52456e9e2bb8d8d8a49",
+    "source_tar_bytes": 26252771,
+    "regular_files": 236,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "ca184a24d1c1717ebf4e3af24c9c9c844a567ae969f3801209e09b2202fee23b"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Gadget",
+    "tag": "v0.1.0",
+    "tag_commit": "2f161c4044afa8479e6ccee5a0b3857efacf523b",
+    "url": "https://github.com/01rabbit/Azazel-Gadget/releases/tag/v0.1.0",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "4b64b70af20ce097083d21fb6ec581fb0f041d6587cd74db154a69eb7665c545",
+    "source_tar_bytes": 13627568,
+    "regular_files": 201,
+    "license_named_files": []
+  },
+  {
+    "repository": "Azazel-Pi",
+    "tag": "azazel-pi-eol-2026-05-16",
+    "tag_commit": "f1e71caeb1dac267f21b4bf82b53401998a2b6d4",
+    "url": "https://github.com/01rabbit/Azazel-Pi/releases/tag/azazel-pi-eol-2026-05-16",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "4fa5604ee88341f4435e549df2d4ba2035c0e30b2ef930fd840b77726e3f5d54",
+    "source_tar_bytes": 4875968,
+    "regular_files": 251,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "492af205012c03356fdf017a6e13fc15e0a12dfd9a685966e4c087532f3a82d4"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Pi",
+    "tag": "v3.2.0",
+    "tag_commit": "78540efe99188d12ac3a79078cd17176f599d705",
+    "url": "https://github.com/01rabbit/Azazel-Pi/releases/tag/v3.2.0",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "a46f69f4a7ec7bf7f13de5e287c1d88a4264892053c20f3459fe8db146dd3cc3",
+    "source_tar_bytes": 3511771,
+    "regular_files": 238,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "492af205012c03356fdf017a6e13fc15e0a12dfd9a685966e4c087532f3a82d4"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Pi",
+    "tag": "v3.1.0",
+    "tag_commit": "a7a737bdb4dc11ce82e803c55f27881c1e42d7e6",
+    "url": "https://github.com/01rabbit/Azazel-Pi/releases/tag/v3.1.0",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "a803be59668a19c84a6001359dfe1b1e0fd6864a39b4076c11a9c377aa26782e",
+    "source_tar_bytes": 3449511,
+    "regular_files": 211,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "492af205012c03356fdf017a6e13fc15e0a12dfd9a685966e4c087532f3a82d4"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Pi",
+    "tag": "v3.0.0",
+    "tag_commit": "a2c4ee227e351e36124b7d82df4ab927140124e6",
+    "url": "https://github.com/01rabbit/Azazel-Pi/releases/tag/v3.0.0",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "d83704f0ff73c5e9d72874b1db6fe9623a006ba5ca3e4dc6aa5920abc43219df",
+    "source_tar_bytes": 3431534,
+    "regular_files": 202,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "492af205012c03356fdf017a6e13fc15e0a12dfd9a685966e4c087532f3a82d4"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Pi",
+    "tag": "v2.2.0",
+    "tag_commit": "f843c4e5baf45aa6f38d01811570215767e3dcf4",
+    "url": "https://github.com/01rabbit/Azazel-Pi/releases/tag/v2.2.0",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "9dacfe8ae78dca3457346509c91107d05967534eaa07ed3d424de9c47a73d96e",
+    "source_tar_bytes": 3423538,
+    "regular_files": 201,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "492af205012c03356fdf017a6e13fc15e0a12dfd9a685966e4c087532f3a82d4"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Pi",
+    "tag": "v2.1.0",
+    "tag_commit": "49218b414316565a784c821015119aa424cfd335",
+    "url": "https://github.com/01rabbit/Azazel-Pi/releases/tag/v2.1.0",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "401f44913bfaa8c22888c04119b6cde6c2ba13d3ca6cddadb19b4250156ea423",
+    "source_tar_bytes": 3414274,
+    "regular_files": 189,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "492af205012c03356fdf017a6e13fc15e0a12dfd9a685966e4c087532f3a82d4"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Pi",
+    "tag": "v2.0.0",
+    "tag_commit": "0a633bc74e2ae1463472d1b37e85ffb2e45caf68",
+    "url": "https://github.com/01rabbit/Azazel-Pi/releases/tag/v2.0.0",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "8c1b386d18636566c075174cbf4cf30679bcb5b496bb090275e7f62cd6b15d3a",
+    "source_tar_bytes": 3383179,
+    "regular_files": 174,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "492af205012c03356fdf017a6e13fc15e0a12dfd9a685966e4c087532f3a82d4"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Pi",
+    "tag": "v1.5.0",
+    "tag_commit": "c00625d837c99daf5c3b0ecec45da3cf14bff3c1",
+    "url": "https://github.com/01rabbit/Azazel-Pi/releases/tag/v1.5.0",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "62f2967e55adde3a8e424fafa3820c31f927ba2deb0c211964490e9568e6b020",
+    "source_tar_bytes": 3322737,
+    "regular_files": 145,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "492af205012c03356fdf017a6e13fc15e0a12dfd9a685966e4c087532f3a82d4"
+      ]
+    ]
+  },
+  {
+    "repository": "Azazel-Pi",
+    "tag": "v1.0.0",
+    "tag_commit": "088eb9bdc22125e29ebc26d43347e791f8241690",
+    "url": "https://github.com/01rabbit/Azazel-Pi/releases/tag/v1.0.0",
+    "github_uploaded_assets": [],
+    "source_tar_sha256": "c37dc54ce0ad5f2c09841b3912da7b97257bef71b2c0398463adb8be48e36a6a",
+    "source_tar_bytes": 3621019,
+    "regular_files": 45,
+    "license_named_files": [
+      [
+        "LICENSE",
+        "492af205012c03356fdf017a6e13fc15e0a12dfd9a685966e4c087532f3a82d4"
+      ],
+      [
+        "mattermost_notifier/config/notice.py",
+        "0471afa56d52abccf2551a775071fe5151cfc241a89af597a854371582e8efcb"
+      ]
+    ]
+  }
+]

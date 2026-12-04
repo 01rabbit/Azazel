@@ -1,0 +1,6 @@
+# Hash-bound evidence preserves original license bytes and empty TSV columns.
+docs/assets/licenses/** -text -whitespace
+docs/first-light-audit/evidence/** -text
+docs/first-light-audit/evidence/gateway/license-sidecar/** -whitespace
+docs/first-light-audit/evidence/gateway/suricata-debian-copyright.txt -whitespace
+docs/first-light-audit/evidence/planes/*.tsv -whitespace

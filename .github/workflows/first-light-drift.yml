@@ -1,0 +1,16 @@
+name: First Light upstream source drift
+on:
+  schedule:
+    - cron: '17 3 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: python3 dev/first-light-83/verify.py integrity
+      - run: python3 dev/audit-source-drift.py
+        env:
+          GH_TOKEN: ${{ github.token }}

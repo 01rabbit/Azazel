@@ -1,0 +1,225 @@
+{
+  "Azazel": {
+    "classification": "active",
+    "profiles": {
+      "azazel-pages": {
+        "architecture": "web",
+        "disposition": "distribution"
+      },
+      "azazel-source": {
+        "architecture": "all",
+        "disposition": "source-only"
+      }
+    }
+  },
+  "Azazel-Boot": {
+    "classification": "active",
+    "profiles": {
+      "boot-dev-ci": {
+        "architecture": "linux-amd64",
+        "disposition": "source-only"
+      },
+      "boot-retired-media": {
+        "architecture": "historical",
+        "disposition": "out-of-scope"
+      },
+      "boot-scaffold-python": {
+        "architecture": "any-python",
+        "disposition": "source-only"
+      },
+      "boot-source": {
+        "architecture": "all",
+        "disposition": "source-only"
+      },
+      "boot-user-supplied-live": {
+        "architecture": "amd64",
+        "disposition": "out-of-scope"
+      }
+    }
+  },
+  "Azazel-Deception": {
+    "classification": "active",
+    "profiles": {
+      "deception-python": {
+        "architecture": "py3-any",
+        "disposition": "distribution"
+      },
+      "deception-reference-oci-amd64": {
+        "architecture": "amd64",
+        "disposition": "distribution"
+      },
+      "deception-reference-oci-arm64": {
+        "architecture": "arm64",
+        "disposition": "distribution"
+      },
+      "deception-sealed-reference": {
+        "architecture": "all",
+        "disposition": "source-only"
+      }
+    }
+  },
+  "Azazel-Edge": {
+    "classification": "active",
+    "profiles": {
+      "edge-core-amd64": {
+        "architecture": "amd64",
+        "disposition": "distribution"
+      },
+      "edge-core-arm64": {
+        "architecture": "arm64",
+        "disposition": "source-only"
+      },
+      "edge-raspberry-pi-standalone": {
+        "architecture": "Pi-arm64",
+        "disposition": "distribution"
+      },
+      "edge-tagged-source": {
+        "architecture": "all",
+        "disposition": "source-only"
+      }
+    }
+  },
+  "Azazel-Fabric": {
+    "classification": "active",
+    "profiles": {
+      "fabric-main-dev": {
+        "architecture": "linux-amd64-arm64",
+        "disposition": "source-only"
+      },
+      "fabric-nexus-wheel": {
+        "architecture": "py3-any",
+        "disposition": "distribution"
+      },
+      "fabric-release": {
+        "architecture": "source",
+        "disposition": "distribution"
+      }
+    }
+  },
+  "Azazel-Gadget": {
+    "classification": "active",
+    "profiles": {
+      "gadget-pages": {
+        "architecture": "web",
+        "disposition": "distribution"
+      },
+      "gadget-pi-default-arm64": {
+        "architecture": "arm64",
+        "disposition": "distribution"
+      },
+      "gadget-pi-default-armhf": {
+        "architecture": "armhf",
+        "disposition": "distribution"
+      },
+      "gadget-pi-optional-arm64": {
+        "architecture": "arm64",
+        "disposition": "distribution"
+      },
+      "gadget-pi-optional-armhf": {
+        "architecture": "armhf",
+        "disposition": "distribution"
+      },
+      "gadget-python-dev-ci": {
+        "architecture": "linux-amd64",
+        "disposition": "source-only"
+      },
+      "gadget-release-source": {
+        "architecture": "all",
+        "disposition": "distribution"
+      },
+      "gadget-source": {
+        "architecture": "all",
+        "disposition": "source-only"
+      }
+    }
+  },
+  "Azazel-Knowledge": {
+    "classification": "active",
+    "profiles": {
+      "knowledge-pi-feeds-bundles-arm64": {
+        "architecture": "arm64",
+        "disposition": "distribution"
+      },
+      "knowledge-pi-feeds-bundles-armhf": {
+        "architecture": "armhf",
+        "disposition": "distribution"
+      },
+      "knowledge-python": {
+        "architecture": "py3-any",
+        "disposition": "distribution"
+      }
+    }
+  },
+  "Azazel-MIO": {
+    "classification": "active",
+    "profiles": {
+      "mio-guidance-wheel": {
+        "architecture": "py3-any",
+        "disposition": "distribution"
+      },
+      "mio-standalone-ci": {
+        "architecture": "linux-arm64-amd64",
+        "disposition": "source-only"
+      }
+    }
+  },
+  "Azazel-Nexus": {
+    "classification": "active",
+    "profiles": {
+      "nexus-arm64-test": {
+        "architecture": "arm64",
+        "disposition": "source-only"
+      },
+      "nexus-debian-live": {
+        "architecture": "amd64",
+        "disposition": "distribution"
+      },
+      "nexus-gateway-cp313": {
+        "architecture": "amd64",
+        "disposition": "distribution"
+      },
+      "nexus-offline-cp313-arm64": {
+        "architecture": "arm64",
+        "disposition": "source-only"
+      },
+      "nexus-tools-and-optional": {
+        "architecture": "linux",
+        "disposition": "source-only"
+      },
+      "nexus-uefi-prereqs": {
+        "architecture": "amd64",
+        "disposition": "distribution"
+      },
+      "nexus-wifi-prereqs": {
+        "architecture": "amd64",
+        "disposition": "distribution"
+      }
+    }
+  },
+  "Azazel-Pi": {
+    "classification": "archived",
+    "profiles": {
+      "pi-archive-release-source": {
+        "architecture": "all",
+        "disposition": "distribution"
+      },
+      "pi-archive-source": {
+        "architecture": "all",
+        "disposition": "source-only"
+      },
+      "pi-retired-runtime": {
+        "architecture": "Pi-ARM",
+        "disposition": "out-of-scope"
+      }
+    }
+  },
+  "Azazel-Zero": {
+    "classification": "archived",
+    "profiles": {
+      "zero-archive-source": {
+        "architecture": "all",
+        "disposition": "source-only"
+      }
+    }
+  }
+}

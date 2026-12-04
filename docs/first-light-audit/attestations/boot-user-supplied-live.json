@@ -1,0 +1,26 @@
+{
+  "artifacts": {
+    "exclusion": {
+      "path": "evidence/platforms/README.md",
+      "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
+    },
+    "source": {
+      "path": "evidence/source/Azazel-Boot.spdx.json.gz",
+      "sha256": "20f460acce0dd0e1f320cac8c7298c70c254d6a930c91f23678782b9cdde9bfa"
+    }
+  },
+  "checks": {
+    "distribution_excluded": true
+  },
+  "open_items": [],
+  "result": "accepted",
+  "reviewer": "Codex series audit, based on the product scope and pinned profile evidence",
+  "scope": {
+    "architecture": "amd64",
+    "commit": "c9055853b2848c4235952b4c8f813ff754f146f9",
+    "disposition": "out-of-scope",
+    "profile": "boot-user-supplied-live",
+    "repository": "Azazel-Boot",
+    "status": "excluded"
+  }
+}

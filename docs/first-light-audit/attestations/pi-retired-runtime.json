@@ -1,0 +1,26 @@
+{
+  "artifacts": {
+    "exclusion": {
+      "path": "evidence/platforms/README.md",
+      "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
+    },
+    "source": {
+      "path": "evidence/source/Azazel-Pi.spdx.json.gz",
+      "sha256": "cdd4e2bc7dcf4154f5f739f4cf97d6bd71053c1662f2d1c89e9bd81d61dee243"
+    }
+  },
+  "checks": {
+    "distribution_excluded": true
+  },
+  "open_items": [],
+  "result": "accepted",
+  "reviewer": "Codex series audit, based on the product scope and pinned profile evidence",
+  "scope": {
+    "architecture": "Pi-ARM",
+    "commit": "f1e71caeb1dac267f21b4bf82b53401998a2b6d4",
+    "disposition": "out-of-scope",
+    "profile": "pi-retired-runtime",
+    "repository": "Azazel-Pi",
+    "status": "excluded"
+  }
+}
