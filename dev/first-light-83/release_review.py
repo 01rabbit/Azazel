@@ -9,6 +9,8 @@ import sys
 from datetime import datetime
 from urllib.parse import quote
 
+from verify import DEFAULT_INDEX, POLICY, REPOSITORIES, read_json
+
 
 REPOSITORY = "01rabbit/Azazel"
 BASE = f"repos/{REPOSITORY}"
@@ -136,6 +138,31 @@ def trusted_release(pr_number, expected_sha, environment, api=github):
     require(approved, "no effective approval on the exact PR head from an authorized independent human")
 
 
+def verify_upstream_pins(index, policy, api=github):
+    pins = index["repositories"]
+    require(
+        isinstance(pins, dict) and isinstance(policy, dict)
+        and pins.keys() == policy.keys() == REPOSITORIES,
+        "source pins must cover the canonical Azazel repositories",
+    )
+    for repo in sorted(REPOSITORIES):
+        commit = pins[repo]["commit"]
+        tree = policy[repo]["tree"]
+        require(
+            isinstance(commit, str) and SHA.fullmatch(commit) is not None
+            and isinstance(tree, str) and SHA.fullmatch(tree) is not None,
+            f"{repo}: invalid source commit or Git tree pin",
+        )
+        endpoint = f"repos/01rabbit/{repo}/git/commits/{commit}"
+        upstream = api(endpoint)
+        require(
+            upstream["url"] == f"https://api.github.com/{endpoint}"
+            and upstream["sha"] == commit
+            and upstream["tree"]["sha"] == tree,
+            f"{repo}: canonical upstream commit or Git tree differs from audit pin",
+        )
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("pr_number")
@@ -143,13 +170,14 @@ def main(argv=None):
     args = parser.parse_args(argv)
     try:
         trusted_release(args.pr_number, args.expected_sha, os.environ)
+        verify_upstream_pins(read_json(DEFAULT_INDEX), read_json(POLICY))
     except ReviewRefused as error:
         print(f"Release review refused: {error}", file=sys.stderr)
         return 1
     except (KeyError, TypeError, ValueError, OSError, subprocess.SubprocessError):
         print("Release review refused: GitHub review evidence unavailable or malformed", file=sys.stderr)
         return 1
-    print("Verified exact merged candidate and authorized PR review.")
+    print("Verified exact merged candidate, authorized PR review, and upstream source pins.")
     return 0
 
 

@@ -77,6 +77,15 @@ recognized [SPDX 3.26.0 identifiers](spdx-identifiers.json) or local
 `licenses` artifact records original terms and conclusions. SPDX identifiers
 alone cannot establish an upstream grant.
 
+For every verified profile, the
+`licenses` and `obligations` JSON records each contain the profile `scope`
+and `components` keyed by every SPDX package and file ID. A license finding
+has the SPDX `conclusion` and a nonempty `grants` list of indexed `grant_`
+evidence roles naming the original license text. An obligations finding
+contains a `status` of `satisfied` or `not-applicable`, a `reason`, and
+an `evidence` array of indexed `proof_` roles. A satisfied finding requires
+at least one fulfillment artifact.
+
 A `distribution` profile additionally needs an `artifacts` JSON manifest.
 Its `scope` matches the profile review and its nonempty `artifacts` array
 lists each shipped artifact's distinct `name`, exact `architecture`,
@@ -105,14 +114,7 @@ are missing. The verifier performs no network retrieval.
 The distribution SBOM's `documentDescribes` must contain exactly the
 artifact package IDs. Each root package `name` and `SHA256` checksum match
 the delivery manifest. Every SPDX package and file must be reachable from
-these roots through containment or dependency relationships. The distribution
-`licenses` and `obligations` JSON records each contain the profile `scope`
-and `components` keyed by every SPDX package and file ID. A license finding
-has the SPDX `conclusion` and a nonempty `grants` list of indexed `grant_`
-evidence roles naming the original license text. An obligations finding
-contains a `status` of `satisfied` or `not-applicable`, a `reason`, and
-an `evidence` array of indexed `proof_` roles. A satisfied finding requires
-at least one fulfillment artifact.
+these roots through containment or dependency relationships.
 
 The review's `checks` has `license_review` and `obligations` set to `passed`.
 Its `coverage` records findings for `runtime`, `development`, `build`,

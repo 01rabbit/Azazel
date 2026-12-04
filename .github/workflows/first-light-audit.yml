@@ -71,6 +71,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REVIEW_PR: ${{ inputs.review_pr }}
           AUDIT_COMMIT: ${{ inputs.audit_commit }}
+      - name: Replay source hashes from pinned upstream commits
+        run: python3 -B dev/replay-audit-sources.py
       - name: Validate optional delivery archive selection
         shell: bash
         run: |

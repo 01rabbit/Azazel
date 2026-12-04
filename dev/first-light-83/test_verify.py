@@ -311,11 +311,12 @@ class VerifierTests(unittest.TestCase):
         with self.assertRaisesRegex(verify.InvalidEvidence, "implementation commit does not match"):
             self.verify()
 
-    def accept_profile(self):
-        self.profile["status"] = "verified"
+    def accept_profile(self, disposition="distribution"):
+        self.profile.update(status="verified", disposition=disposition)
+        self.policy["Azazel-Edge"]["profiles"]["amd64"] = dict(self.profile_spec, disposition=disposition)
         self.scope = {
             "repository": "Azazel-Edge", "commit": self.commit, "profile": "amd64",
-            "architecture": "amd64", "disposition": "distribution", "status": "verified",
+            "architecture": "amd64", "disposition": disposition, "status": "verified",
         }
         self.shipped = "Fixture-only delivered bytes"
         artifacts = {
@@ -344,12 +345,15 @@ class VerifierTests(unittest.TestCase):
                           "downloadLocation": "NOASSERTION", "licenseConcluded": "MIT",
                           "checksums": [{"algorithm": "SHA256", "checksumValue": digest}]}],
         })
-        artifacts["artifacts"] = self.write("distribution.json", {
-            "scope": self.scope,
-            "artifacts": [{"name": "fixture.tar.gz", "sha256": digest, "size": len(self.shipped),
-                           "architecture": "amd64", "spdx_id": "SPDXRef-fixture",
-                           "delivery": {"kind": "indexed", "path": "fixture.tar.gz"}}],
-        })
+        if disposition == "source-only":
+            del artifacts["shipped_fixture"]
+        else:
+            artifacts["artifacts"] = self.write("distribution.json", {
+                "scope": self.scope,
+                "artifacts": [{"name": "fixture.tar.gz", "sha256": digest, "size": len(self.shipped),
+                               "architecture": "amd64", "spdx_id": "SPDXRef-fixture",
+                               "delivery": {"kind": "indexed", "path": "fixture.tar.gz"}}],
+            })
         self.accepted = {
             "scope": self.scope, "reviewer": "Fixture reviewer", "result": "accepted",
             "open_items": [], "artifacts": artifacts,
@@ -635,6 +639,19 @@ class VerifierTests(unittest.TestCase):
         grants["components"]["SPDXRef-fixture"]["conclusion"] = document["packages"][0]["licenseConcluded"]
         self.replace_verified_artifact("licenses", "licenses.json", grants)
         self.assertFalse(any(item.startswith("Azazel-Edge/") for item in self.verify()))
+
+    def test_source_only_closure_binds_license_and_obligation_records(self):
+        self.accept_profile("source-only")
+        self.assertNotIn("artifacts", self.profile["evidence"])
+        self.assertFalse(any(item.startswith("Azazel-Edge/") for item in self.verify()))
+        for role in ("licenses", "obligations"):
+            with self.subTest(role=role):
+                path = self.root / f"{role}.json"
+                original = json.loads(path.read_text())
+                self.replace_verified_artifact(role, path.name, dict(original, components={}))
+                with self.assertRaisesRegex(verify.InvalidEvidence, f"{role}/components.*SPDXRef-fixture"):
+                    self.verify()
+                self.replace_verified_artifact(role, path.name, original)
 
     def test_scope_bound_profile_can_close(self):
         self.accept_profile()

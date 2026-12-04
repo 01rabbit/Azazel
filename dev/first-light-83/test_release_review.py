@@ -142,3 +142,64 @@ class ReleaseReviewTests(TestCase):
             release.subprocess, "check_output", return_value="not json",
         ):
             self.assertEqual(release.main(["42", MERGE]), 1)
+
+
+class UpstreamPinTests(TestCase):
+    def setUp(self):
+        self.index = {"repositories": {}}
+        self.policy = {}
+        self.data = {}
+        self.endpoints = {}
+        for number, repo in enumerate(sorted(release.REPOSITORIES), 1):
+            commit, tree = f"{number:040x}", f"{number + 20:040x}"
+            self.index["repositories"][repo] = {"commit": commit}
+            self.policy[repo] = {"tree": tree}
+            endpoint = f"repos/01rabbit/{repo}/git/commits/{commit}"
+            self.endpoints[repo] = endpoint
+            self.data[endpoint] = {"sha": commit, "tree": {"sha": tree},
+                                   "url": f"https://api.github.com/{endpoint}"}
+        self.calls = []
+
+    def api(self, endpoint):
+        self.calls.append(endpoint)
+        return self.data[endpoint]
+
+    def verify(self):
+        release.verify_upstream_pins(self.index, self.policy, self.api)
+
+    def test_all_historical_audit_pins_are_checked_including_umbrella(self):
+        self.verify()
+        self.assertIn(self.endpoints["Azazel"], self.calls)
+        self.assertEqual(set(self.calls), set(self.endpoints.values()))
+        self.assertEqual(len(self.calls), 11)
+
+    def test_missing_or_wrong_repository_is_refused_before_api_calls(self):
+        self.index["repositories"]["Unrelated"] = self.index["repositories"].pop("Azazel-Zero")
+        with self.assertRaisesRegex(release.ReviewRefused, "canonical Azazel repositories"):
+            self.verify()
+        self.assertEqual(self.calls, [])
+
+    def test_wrong_policy_repository_is_refused_before_api_calls(self):
+        self.policy.pop("Azazel")
+        with self.assertRaisesRegex(release.ReviewRefused, "canonical Azazel repositories"):
+            self.verify()
+        self.assertEqual(self.calls, [])
+
+    def test_returned_commit_tree_and_repository_must_match(self):
+        for update in (
+            {"sha": "e" * 40},
+            {"tree": {"sha": "e" * 40}},
+            {"url": f"https://api.github.com/{self.endpoints['Azazel-Pi']}"},
+        ):
+            with self.subTest(update=update), patch.dict(self.data[self.endpoints["Azazel-Zero"]], update):
+                with self.assertRaisesRegex(release.ReviewRefused, "Azazel-Zero: canonical upstream"):
+                    self.verify()
+
+    def test_review_precedes_upstream_pin_verification(self):
+        with patch.object(release, "trusted_release") as review, patch.object(
+            release, "read_json", side_effect=[self.index, self.policy],
+        ) as read, patch.object(release, "verify_upstream_pins") as check:
+            review.side_effect = lambda *_: self.assertFalse(read.called)
+            check.side_effect = lambda *_: self.assertTrue(review.called)
+            self.assertEqual(release.main(["42", MERGE]), 0)
+            check.assert_called_once_with(self.index, self.policy)

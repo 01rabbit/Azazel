@@ -661,7 +661,7 @@ def verify_profile(root, repo, commit, profile, entry, policy, tree, artifact_di
     sbom = verify_sbom(paths["sbom"], label)
     if roots:
         verify_spdx_artifacts(sbom, roots, label)
-        verify_license_records(paths, scope, sbom, label)
+    verify_license_records(paths, scope, sbom, label)
     if needs_staging:
         return f"{label}: stage and verify the shipped artifacts for release readiness"
     return None

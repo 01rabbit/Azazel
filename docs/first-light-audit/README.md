@@ -18,7 +18,7 @@ The release survey retrieved 30 source archives listed on GitHub Releases across
 
 ## Reproduce the decision
 
-From the root of this repository, run the following with Python 3. The first command checks required profiles, pinned source identities and evidence bytes. The second returns 1 for unresolved work, 2 for invalid evidence, or 0 when the nominated software evidence and required distribution bytes validate. The release workflow separately authenticates the protected-main review.
+From the root of this repository, run the following with Python 3. The first command checks required profiles, pinned source identities and evidence bytes. The second returns 1 for unresolved work, 2 for invalid evidence, or 0 when the nominated software evidence and required distribution bytes validate. The release workflow separately authenticates the protected-main review, verifies the upstream commit trees, and reruns the source inventory from independently fetched commits. Run the same byte-level comparison with `python3 -B dev/replay-audit-sources.py`.
 
 ```sh
 python3 dev/first-light-83/verify.py integrity
