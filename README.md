@@ -27,6 +27,8 @@ Azazel translates this into network defense: detect hostile behavior, decide loc
 
 See also: [Delaying Action](docs/philosophy/delaying-action.md) | [Go no Sen](docs/philosophy/go-no-sen.md)
 
+**Temporal Advantage:** slow the adversary, accelerate the defender, preserve the mission. The goal is measured defensive benefit under safety and legitimate-service constraints; immediate containment is preferred where it is better. See the [development handoff](docs/roadmaps/third-party-development-handoff.md) for the design and evidence rules.
+
 ## Why "Scapegoat Gateway"
 
 Azazel can absorb hostile interaction, draw attacker attention away from valuable assets, and redirect suspicious behavior into controlled decoys or coherent deception environments.
