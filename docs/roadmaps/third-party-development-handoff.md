@@ -6,7 +6,7 @@ nav_exclude: true
 # Azazel Series: Third-Party Development Handoff
 
 Status: active development handoff baseline  
-Last reviewed: 2026-09-28
+Last updated: 2026-12-04
 Audience: an external engineering team taking responsibility for one or more Azazel repositories.
 
 This is the entry point for continuing the series without relying on private
@@ -42,6 +42,18 @@ roadmap, or a demonstration artifact as current product authority.
 | Commissioning | Interface roles are based on inventory plus explicit operator confirmation. Never infer internal/external roles from names, link state, or a default route alone. |
 | Failure behavior | Optional-component failure degrades `FULL -> LITE -> CORE`; it never grants a new authority or blocks the deterministic control path. |
 | Evidence claims | Command success is not proof of network or tactical effect. Facts, inferences, and unknowns remain distinct. |
+
+## Temporal Advantage Doctrine (2026-12-04)
+
+**Slow the adversary. Accelerate the defender. Preserve the mission.**
+The objective is measured defensive advantage, not a larger feature inventory.
+The owner-directed issue contracts are [Azazel #62](https://github.com/01rabbit/Azazel/issues/62) and [#67](https://github.com/01rabbit/Azazel/issues/67). Prefer immediate containment where it is safer or more effective; never force delay or deception. Safety, legitimate-service continuity, bounded authority, audit, recovery and resource limits are hard gates, not trade-offs for additional dwell time.
+
+Every proposed change must name its contribution to adversary progress suppression, correct defender response time, legitimate-service continuity, or indispensable safety/reliability, and its falsifiable acceptance evidence. Defer unrelated features; choose the simpler design when it wins. A useful AI answer is not proof of faster correct operator response.
+
+Nexus's standalone target is Edge + M.I.O. (including admitted on-premises AI) + Knowledge Lite + Deception Lite. External full nodes are optional extensions, not prerequisites. Edge alone decides and enforces; M.I.O./Knowledge advise operators only in Nexus; Deception materializes only bounded Edge-approved environments. Model failure never transfers authority or stops basic defense. This is a target, not an implemented or verified claim.
+
+Reuse the comparison contract in #67 (including Edge #393); do not invent a parallel metric framework. Measure time to simulated protected-objective arrival and independently scored correct response completion from the same origin; report their difference only where both are observed, distinguish prevention, censoring, failures and missing data. Compare immediate containment, fixed delay, simpler equivalent defenses and delivered integrated capabilities under matching workloads, with preregistered margins, legitimate-service and resource gates, component ablations and honest negative results. Human response claims require independent operator evidence.
 
 ## 3. Product map and ownership
 
@@ -82,7 +94,11 @@ The detailed successor rule and the required inheritance ledger are tracked in
 
 ## 5. Active starting points
 
-### Nexus R0 integration
+### Current Nexus pilot (supersedes historical R0 starting points)
+
+Follow [Nexus AGENTS](https://github.com/01rabbit/Azazel-Nexus/blob/main/AGENTS.md) and the active [#511](https://github.com/01rabbit/Azazel-Nexus/issues/511) gateway correction, then [#478](https://github.com/01rabbit/Azazel-Nexus/issues/478) First Light. [#513](https://github.com/01rabbit/Azazel-Nexus/issues/513) First Defense and [#190](https://github.com/01rabbit/Azazel-Nexus/issues/190) linked-loop design follow; #4, #115 and #93 own validation. Read their current dependencies before starting. Historical R0 entries below are background, not authorization to revive closed or retired work.
+
+### Historical Nexus R0 integration
 
 - [#2](https://github.com/01rabbit/Azazel-Nexus/issues/2): align specification, Fabric source of truth, and product-local provisioning.
 - [#3](https://github.com/01rabbit/Azazel-Nexus/issues/3): signed offline M.I.O. Mission Pack lifecycle.
@@ -127,6 +143,12 @@ authority.
 For a change that affects a protected network, an installation path, a service
 unit, enforcement, storage, trust, or recovery procedure, require a reviewed
 implementation plan and a safe test environment before rollout.
+
+## Work selection and handoff for humans and coding agents
+
+Before editing, read the current default branch, applicable AGENTS/CONTRIBUTING, accepted ADRs, active issue and its comments, dependencies and overlapping open PRs. Record the base SHA, issue, owner, scoped files, intended outcome, prerequisites, tests, stop conditions and expected evidence in the issue or PR. Claim a distinct work slice; coordinate if another worker already owns overlapping files. Do not treat an issue as blanket permission to bypass an accepted ADR or deploy on hardware. Where contracts disagree, record the conflict and seek the owning decision; do not silently choose a weaker interpretation.
+
+Implement one bounded purpose per branch/PR. Read neighboring tests and preserve compatibility. Run applicable focused and regression tests, compare failures to baseline, and record exact commands, results, skipped/not-run cases, evidence paths and remaining blockers. Report changed files and dependency state, and give a next worker the next actionable step. A draft or green CI is not proof of hardware or efficacy. Never fabricate measurements, skip gates, disclose hardware identifiers, modify protected branch settings, merge without the required approval, or perform physical/production actions without explicit authorization.
 
 ## 7. Status language
 
