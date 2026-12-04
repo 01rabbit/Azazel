@@ -34,7 +34,8 @@ object. Each candidate has a decision, reason, and evidence object. Use
 specific reason and the available evidence in the index even while blocked.
 
 Every entry includes a `review` evidence reference. Each profile also
-includes a `source` reference to the source SPDX 2.3 inventory, with scope
+includes a `source` reference to the source SPDX 2.3 inventory at
+`evidence/source/<repository>.spdx.json.gz`, with scope
 bound to the repository and commit recorded in the index. The verifier checks
 that file path, mode and Git blob ID entries reconstruct the audited repository
 tree pinned in policy. It also checks the package verification code against

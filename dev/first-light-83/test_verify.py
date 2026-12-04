@@ -70,7 +70,7 @@ class VerifierTests(unittest.TestCase):
         return {"path": name, "sha256": hashlib.sha256(data).hexdigest()}
 
     def source(self, repo, commit):
-        name = f"{repo}.spdx.json.gz"
+        name = f"evidence/source/{repo}.spdx.json.gz"
         data = gzip.compress(json.dumps({
             "spdxVersion": "SPDX-2.3",
             "documentDescribes": ["SPDXRef-Source"],
@@ -91,8 +91,18 @@ class VerifierTests(unittest.TestCase):
             "relationships": [{"spdxElementId": "SPDXRef-Source", "relationshipType": "CONTAINS",
                                "relatedSpdxElement": "SPDXRef-File"}],
         }).encode())
-        (self.root / name).write_bytes(data)
+        path = self.root / name
+        path.parent.mkdir(exist_ok=True)
+        path.write_bytes(data)
+        self.refresh_source_manifest()
         return {"path": name, "sha256": hashlib.sha256(data).hexdigest()}
+
+    def refresh_source_manifest(self):
+        lines = [
+            f"{verify.sha256(path)}  {path.relative_to(self.evidence_dir).as_posix()}\n"
+            for path in sorted((self.evidence_dir / "source").glob("*.spdx.json.gz"))
+        ]
+        self.checksum_path.write_text(self.checksum_line + "".join(lines), encoding="utf-8")
 
     def save(self):
         self.write("policy.json", self.policy)
@@ -554,6 +564,15 @@ class VerifierTests(unittest.TestCase):
         data = gzip.compress(json.dumps(records).encode())
         path.write_bytes(data)
         ref["sha256"] = hashlib.sha256(data).hexdigest()
+        self.refresh_source_manifest()
+
+    def test_source_rejects_alternate_reference_even_with_matching_bytes(self):
+        ref = self.profile["evidence"]["source"]
+        alternate = self.root / "alternate.spdx.json.gz"
+        alternate.write_bytes((self.root / ref["path"]).read_bytes())
+        ref["path"] = alternate.name
+        with self.assertRaisesRegex(verify.InvalidEvidence, "source SBOM must use canonical path"):
+            self.verify()
 
     def test_source_requires_git_tree_identity(self):
         self.edit_source(lambda data: data["files"][0].update(

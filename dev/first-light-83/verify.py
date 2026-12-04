@@ -623,6 +623,9 @@ def verify_profile(root, repo, commit, profile, entry, policy, tree, artifact_di
     require(status in ("blocked", "verified", "excluded"), f"{label}: invalid status")
     paths = evidence_paths(root, entry["evidence"], label)
     require("source" in paths, f"{label}: missing source SBOM")
+    canonical_source = f"evidence/source/{repo}.spdx.json.gz"
+    require(entry["evidence"]["source"]["path"] == canonical_source,
+            f"{label}: source SBOM must use canonical path {canonical_source}")
     verify_source(paths["source"], repo, commit, tree, label)
     if status == "blocked":
         return f"{label}: {entry['reason']}"
