@@ -694,7 +694,7 @@
           "evidence": {
             "artifacts": {
               "path": "evidence/planes/consumer-closure/mio-delivery-manifest.json",
-              "sha256": "1ce0a62dcb86cde42f5d69a35b0643ba6d2a04adb9225cba9ec4c1564e7fe615"
+              "sha256": "7126a9231dd88a5c67697098ace9fc809ccd3759ff6c8ab4c6875a40e321a755"
             },
             "bundle_receipt": {
               "path": "evidence/planes/consumer-closure/mio-handoff-receipt.json",
@@ -734,7 +734,7 @@
             },
             "review": {
               "path": "evidence/planes/consumer-closure/mio-exact-wheel-review-for-integration.json",
-              "sha256": "96d32616949fbf3a636204fea9325443b638fffa54c40874e8bbdc66a9a8b25d"
+              "sha256": "86009c92c8165a805102971b4404bacacbf8ee1f6bdb87ccf2ac1ac366f0aa26"
             },
             "sbom": {
               "path": "evidence/planes/consumer-closure/mio-consumer-wheel.spdx.json",

@@ -377,10 +377,15 @@ def verify_bundle_receipt(path, scope, bundle_members, label):
                     f"{label}/bundle receipt: size or digest mismatch for {name}")
 
 
-def verify_artifact_manifest(paths, evidence, scope, label, artifact_dir, staging_plan):
+def verify_artifact_manifest(paths, evidence, scope, label, artifact_dir, staging_plan, artifact_source):
     manifest = read_json(paths["artifacts"])
-    object_keys(manifest, {"scope", "artifacts"}, f"{label}/artifact manifest")
+    expected = {"scope", "artifacts"}
+    if artifact_source is not None:
+        expected.add("artifact_source")
+    object_keys(manifest, expected, f"{label}/artifact manifest")
     require(manifest["scope"] == scope, f"{label}/artifact manifest: scope mismatch")
+    require(manifest.get("artifact_source") == artifact_source,
+            f"{label}/artifact manifest: artifact source pin mismatch")
     artifacts = manifest["artifacts"]
     require(isinstance(artifacts, list) and bool(artifacts),
             f"{label}/artifact manifest: no shipped artifacts")
@@ -687,6 +692,7 @@ def verify_profile(root, repo, commit, profile, entry, policy, tree, artifact_di
     if "artifacts" in required:
         roots, needs_staging = verify_artifact_manifest(
             paths, entry["evidence"], scope, label, artifact_dir, staging_plan,
+            policy.get("artifact_source"),
         )
     object_keys(checks, {"coverage", "license_review", "obligations"}, label)
     coverage = checks["coverage"]
@@ -770,6 +776,27 @@ def verify_candidate(root, name, entry, repositories):
     return None
 
 
+def verify_profile_policy(spec, label):
+    required = {"architecture", "disposition"}
+    object_keys(spec, required, f"{label} policy", exact=False)
+    if "artifact_source" in spec:
+        required.add("artifact_source")
+    object_keys(spec, required, f"{label} policy")
+    nonempty(spec["architecture"], f"{label} policy architecture")
+    require(spec["disposition"] in ("distribution", "source-only", "out-of-scope"),
+            f"{label}: unexpected policy disposition")
+    if "artifact_source" not in spec:
+        return
+    require(spec["disposition"] == "distribution", f"{label}: artifact source requires a distribution profile")
+    source = spec["artifact_source"]
+    object_keys(source, {"repository", "commit", "tree"}, f"{label}/artifact source policy")
+    repo = source["repository"]
+    require(isinstance(repo, str) and repo in REPOSITORIES, f"{label}: unknown artifact source repository")
+    for field in ("commit", "tree"):
+        match(source[field], r"[0-9a-f]{40}", f"{label}/artifact source {field}")
+        require(source[field] != "0" * 40, f"{label}/artifact source {field}: zero pin")
+
+
 def verify(index_path, artifact_dir=None, staging_plan=None):
     policy = read_json(POLICY)
     object_keys(policy, REPOSITORIES, "profile policy repositories")
@@ -799,10 +826,7 @@ def verify(index_path, artifact_dir=None, staging_plan=None):
         require(isinstance(profiles, dict) and bool(profiles), f"{repo}: profile policy is empty")
         object_keys(entry["profiles"], set(profiles), f"{repo}/profiles")
         for profile, spec in profiles.items():
-            object_keys(spec, {"architecture", "disposition"}, f"{repo}/{profile} policy")
-            nonempty(spec["architecture"], f"{repo}/{profile} policy architecture")
-            require(spec["disposition"] in ("distribution", "source-only", "out-of-scope"),
-                    f"{repo}/{profile}: unexpected policy disposition")
+            verify_profile_policy(spec, f"{repo}/{profile}")
             blocker = verify_profile(root, repo, entry["commit"], profile,
                                      entry["profiles"][profile], spec, requirement["tree"],
                                      artifact_dir, staging_plan)

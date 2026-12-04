@@ -383,6 +383,43 @@ class VerifierTests(unittest.TestCase):
         self.profile["evidence"][kind] = ref
         self.profile["evidence"]["review"] = self.write("review.json", self.accepted)
 
+    def nominate_artifact_source(self):
+        self.accept_profile()
+        producer = {"repository": "Azazel-Edge", "commit": "b" * 40, "tree": "c" * 40}
+        self.policy["Azazel-Edge"]["profiles"]["amd64"]["artifact_source"] = producer
+        return producer
+
+    def test_distribution_accepts_distinct_nominated_producer_pin(self):
+        producer = self.nominate_artifact_source()
+        document = json.loads((self.root / "distribution.json").read_text())
+        document["artifact_source"] = producer
+        self.replace_verified_artifact("artifacts", "distribution.json", document)
+        self.assertFalse(any(item.startswith("Azazel-Edge/") for item in self.verify()))
+
+    def test_distribution_rejects_missing_nominated_producer_pin(self):
+        self.nominate_artifact_source()
+        with self.assertRaisesRegex(verify.InvalidEvidence, "missing keys.*artifact_source"):
+            self.verify()
+
+    def test_distribution_rejects_wrong_nominated_producer_pin(self):
+        producer = self.nominate_artifact_source()
+        document = json.loads((self.root / "distribution.json").read_text())
+        for field, wrong in (("repository", "Azazel-MIO"), ("commit", self.commit), ("tree", self.source_tree)):
+            with self.subTest(field=field):
+                document["artifact_source"] = dict(producer, **{field: wrong})
+                self.replace_verified_artifact("artifacts", "distribution.json", document)
+                with self.assertRaisesRegex(verify.InvalidEvidence, "artifact source pin mismatch"):
+                    self.verify()
+
+    def test_distribution_rejects_manifest_producer_dropped_from_policy(self):
+        producer = self.nominate_artifact_source()
+        document = json.loads((self.root / "distribution.json").read_text())
+        document["artifact_source"] = producer
+        self.replace_verified_artifact("artifacts", "distribution.json", document)
+        del self.policy["Azazel-Edge"]["profiles"]["amd64"]["artifact_source"]
+        with self.assertRaisesRegex(verify.InvalidEvidence, "unexpected keys.*artifact_source"):
+            self.verify()
+
     def test_distribution_manifest_must_list_artifacts(self):
         self.accept_profile()
         self.replace_verified_artifact("artifacts", "distribution.json",

@@ -1,4 +1,9 @@
 {
+  "artifact_source": {
+    "commit": "4511f1fcb4618a9675bc33abceeb606a60349583",
+    "repository": "Azazel-MIO",
+    "tree": "cc6acdef75ed6dfbacf7c31910ba19232df31505"
+  },
   "artifacts": [
     {
       "architecture": "py3-any",

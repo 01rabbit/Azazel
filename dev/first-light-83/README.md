@@ -93,6 +93,12 @@ lists each shipped artifact's distinct `name`, exact `architecture`,
 positive byte `size`, lowercase `sha256`, package `spdx_id`, and
 `delivery` object.
 
+When the profile policy nominates a historical build producer through
+`artifact_source`, the manifest must carry the identical `artifact_source`
+object with its `repository`, `commit`, and Git `tree`. The artifact
+manifest's review-bound SHA-256 covers that pin. It describes the build
+producer independently of the repository's default source inventory.
+
 - `delivery.kind` of `indexed` uses `delivery.path` relative to the index
   directory. A separate `shipped_` evidence reference names that exact file.
 - `delivery.kind` of `staged` uses `delivery.path` relative to a clean staging

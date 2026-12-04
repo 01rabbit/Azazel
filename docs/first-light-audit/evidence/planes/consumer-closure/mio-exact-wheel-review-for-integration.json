@@ -2,7 +2,7 @@
   "artifacts": {
     "artifacts": {
       "path": "evidence/planes/consumer-closure/mio-delivery-manifest.json",
-      "sha256": "1ce0a62dcb86cde42f5d69a35b0643ba6d2a04adb9225cba9ec4c1564e7fe615"
+      "sha256": "7126a9231dd88a5c67697098ace9fc809ccd3759ff6c8ab4c6875a40e321a755"
     },
     "bundle_receipt": {
       "path": "evidence/planes/consumer-closure/mio-handoff-receipt.json",

@@ -153,7 +153,7 @@ class UpstreamPinTests(TestCase):
         for number, repo in enumerate(sorted(release.REPOSITORIES), 1):
             commit, tree = f"{number:040x}", f"{number + 20:040x}"
             self.index["repositories"][repo] = {"commit": commit}
-            self.policy[repo] = {"tree": tree}
+            self.policy[repo] = {"tree": tree, "profiles": {}}
             endpoint = f"repos/01rabbit/{repo}/git/commits/{commit}"
             self.endpoints[repo] = endpoint
             self.data[endpoint] = {"sha": commit, "tree": {"sha": tree},
@@ -194,6 +194,36 @@ class UpstreamPinTests(TestCase):
             with self.subTest(update=update), patch.dict(self.data[self.endpoints["Azazel-Zero"]], update):
                 with self.assertRaisesRegex(release.ReviewRefused, "Azazel-Zero: canonical upstream"):
                     self.verify()
+
+    def artifact_source(self):
+        commit, tree = "f" * 40, "e" * 40
+        source = {"repository": "Azazel-MIO", "commit": commit, "tree": tree}
+        self.policy["Azazel-MIO"]["profiles"]["guidance"] = {"artifact_source": source}
+        endpoint = f"repos/01rabbit/Azazel-MIO/git/commits/{commit}"
+        self.data[endpoint] = {"sha": commit, "tree": {"sha": tree},
+                               "url": f"https://api.github.com/{endpoint}"}
+        return source, endpoint
+
+    def test_artifact_source_pin_is_checked_in_addition_to_inventory_pin(self):
+        _, endpoint = self.artifact_source()
+        self.verify()
+        self.assertIn(self.endpoints["Azazel-MIO"], self.calls)
+        self.assertIn(endpoint, self.calls)
+        self.assertEqual(len(self.calls), 12)
+
+    def test_artifact_source_rejects_invalid_or_conflicting_pin(self):
+        source, _ = self.artifact_source()
+        for update in ({"repository": "Other"}, {"commit": self.index["repositories"]["Azazel-MIO"]["commit"]}):
+            with self.subTest(update=update), patch.dict(source, update):
+                with self.assertRaisesRegex(release.ReviewRefused, "Azazel-MIO/guidance"):
+                    self.verify()
+        self.assertEqual(self.calls, [])
+
+    def test_artifact_source_refuses_wrong_upstream_tree(self):
+        _, endpoint = self.artifact_source()
+        self.data[endpoint]["tree"]["sha"] = "b" * 40
+        with self.assertRaisesRegex(release.ReviewRefused, "Azazel-MIO: canonical upstream"):
+            self.verify()
 
     def test_review_precedes_upstream_pin_verification(self):
         with patch.object(release, "trusted_release") as review, patch.object(

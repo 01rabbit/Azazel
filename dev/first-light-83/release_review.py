@@ -145,14 +145,34 @@ def verify_upstream_pins(index, policy, api=github):
         and pins.keys() == policy.keys() == REPOSITORIES,
         "source pins must cover the canonical Azazel repositories",
     )
-    for repo in sorted(REPOSITORIES):
-        commit = pins[repo]["commit"]
-        tree = policy[repo]["tree"]
+    upstream_pins = {}
+
+    def add_pin(repo, commit, tree, label):
         require(
-            isinstance(commit, str) and SHA.fullmatch(commit) is not None
+            isinstance(repo, str) and repo in REPOSITORIES
+            and isinstance(commit, str) and SHA.fullmatch(commit) is not None
             and isinstance(tree, str) and SHA.fullmatch(tree) is not None,
-            f"{repo}: invalid source commit or Git tree pin",
+            f"{label}: invalid source repository, commit or Git tree pin",
         )
+        require(
+            upstream_pins.setdefault((repo, commit), tree) == tree,
+            f"{label}: conflicting Git tree pins for the same source commit",
+        )
+
+    for repo in sorted(REPOSITORIES):
+        add_pin(repo, pins[repo]["commit"], policy[repo]["tree"], repo)
+        for profile, settings in policy[repo]["profiles"].items():
+            if "artifact_source" not in settings:
+                continue
+            source = settings["artifact_source"]
+            label = f"{repo}/{profile}"
+            require(
+                isinstance(source, dict) and source.keys() == {"repository", "commit", "tree"},
+                f"{label}: invalid artifact source pin",
+            )
+            add_pin(source["repository"], source["commit"], source["tree"], label)
+
+    for (repo, commit), tree in sorted(upstream_pins.items()):
         endpoint = f"repos/01rabbit/{repo}/git/commits/{commit}"
         upstream = api(endpoint)
         require(
