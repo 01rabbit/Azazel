@@ -18,7 +18,7 @@ The release survey retrieved 30 source archives listed on GitHub Releases across
 
 ## Reproduce the decision
 
-From the root of this repository, run the following with Python 3. The first command checks required profiles, pinned source identities and evidence bytes. The second returns 1 for unresolved work, 2 for invalid evidence, or 0 for software audit readiness.
+From the root of this repository, run the following with Python 3. The first command checks required profiles, pinned source identities and evidence bytes. The second returns 1 for unresolved work, 2 for invalid evidence, or 0 when the nominated software evidence and required distribution bytes validate. The release workflow separately authenticates the protected-main review.
 
 ```sh
 python3 dev/first-light-83/verify.py integrity
@@ -26,6 +26,8 @@ python3 dev/first-light-83/verify.py readiness
 ```
 
 For the source inventory, provide a checkout containing the pinned Git commit, its canonical repository name, the full hash, and an output filename to `python3 dev/source-sbom.py`. Compare its compressed output byte for byte with the indexed artifact. The file hashes cover tracked blob bytes including symlink targets. File-level `NOASSERTION` explicitly preserves cases where the source inventory establishes identity only. Use the product and architecture reports to trace licenses and redistribution obligations. [Machine-readable index](https://github.com/01rabbit/Azazel/blob/main/docs/first-light-audit/index.json) · [CI and evidence format](https://github.com/01rabbit/Azazel/tree/main/dev/first-light-83)
+
+For a release run, dispatch the workflow at the nominated protected-main merge commit with its merged audit PR number and full SHA. The reviewed PR head tree must match the merge tree. Where the index lists staged payloads, provide them at the paths printed by `python3 dev/first-light-83/verify.py stage-plan`. Locally use `readiness --artifact-dir PATH`. The workflow can obtain the same files from a nominated immutable Actions artifact in the repository. It compares their sizes and SHA-256 values to the reviewed evidence.
 
 The weekly source comparison reports default-branch changes relative to these pins. A later change calls for a new review before substituting artifacts built from it. For this audit record itself, generated evidence and docs will also appear in the umbrella comparison. When a product candidate changes, record both the audited predecessor and the exact new build. Recompute the affected package inventory, notices, regressions, evidence hashes, and scope-bound review before promoting it.
 

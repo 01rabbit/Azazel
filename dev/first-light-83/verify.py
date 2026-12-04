@@ -8,6 +8,7 @@ import os
 from pathlib import Path, PurePosixPath
 import re
 import sys
+from urllib.parse import urlsplit
 
 
 DEFAULT_INDEX = Path("docs/first-light-audit/index.json")
@@ -198,14 +199,14 @@ def verify_review(paths, evidence, scope, label, required):
     return review["checks"]
 
 
-def verify_source(path, repo, commit, label):
+def verify_source(path, repo, commit, expected_tree, label):
     source = read_json(path)
-    object_keys(source, {"spdxVersion", "documentDescribes", "packages"},
+    object_keys(source, {"spdxVersion", "documentDescribes", "packages", "files", "relationships"},
                 f"{label}/source", exact=False)
     require(source["spdxVersion"] == "SPDX-2.3", f"{label}/source: expected SPDX 2.3")
     require(source["documentDescribes"] == ["SPDXRef-Source"], f"{label}/source: wrong scope")
     packages = source["packages"]
-    require(isinstance(packages, list) and bool(packages), f"{label}/source: missing package")
+    require(isinstance(packages, list) and len(packages) == 1, f"{label}/source: expected one source package")
     package = packages[0]
     object_keys(package, {"SPDXID", "name", "versionInfo"}, f"{label}/source", exact=False)
     require(
@@ -214,17 +215,107 @@ def verify_source(path, repo, commit, label):
         f"{label}/source: repository or commit binding mismatch",
     )
 
+    files = source["files"]
+    require(isinstance(files, list) and bool(files), f"{label}/source: expected nonempty files")
+    tree = {}
+    digests = []
+    spdx_ids = set()
+    for item in files:
+        object_keys(item, {"SPDXID", "fileName", "checksums", "comment"},
+                    f"{label}/source file", exact=False)
+        match(item["SPDXID"], r"SPDXRef-[A-Za-z0-9.-]+", f"{label}/source file SPDX ID")
+        require(item["SPDXID"] not in spdx_ids and
+                item["SPDXID"] not in {"SPDXRef-DOCUMENT", "SPDXRef-Source"},
+                f"{label}/source: duplicate SPDX file ID")
+        spdx_ids.add(item["SPDXID"])
+        name = item["fileName"]
+        require(isinstance(name, str) and name.startswith("./"), f"{label}/source: invalid file path")
+        relative = normalized_path(name[2:], f"{label}/source file")
+        comment = item["comment"]
+        match(comment, r"git mode (100644|100755|120000), blob [0-9a-f]{40}",
+              f"{label}/source file Git identity")
+        mode, blob = comment.removeprefix("git mode ").split(", blob ")
+        checksums = item["checksums"]
+        validate_file_checksums(checksums, f"{label}/source file checksums")
+        by_algorithm = {checksum["algorithm"]: checksum["checksumValue"] for checksum in checksums}
+        require(len(checksums) == 2 and by_algorithm.keys() == {"SHA1", "SHA256"},
+                f"{label}/source file: expected SHA1 and SHA256")
+        match(by_algorithm["SHA256"], r"[0-9a-f]{64}", f"{label}/source file SHA256")
+        digests.append(by_algorithm["SHA1"].lower())
+        directory = tree
+        for segment in relative.parts[:-1]:
+            directory = directory.setdefault(segment.encode("utf-8"), {})
+            require(isinstance(directory, dict), f"{label}/source: conflicting file and directory")
+        filename = relative.name.encode("utf-8")
+        require(filename not in directory, f"{label}/source: duplicate or conflicting file path")
+        directory[filename] = (mode.encode("ascii"), bytes.fromhex(blob))
+    require(git_tree_id(tree).hex() == expected_tree, f"{label}/source: audited Git tree mismatch")
+    object_keys(package, {"filesAnalyzed", "packageVerificationCode"}, f"{label}/source", exact=False)
+    require(package["filesAnalyzed"] is True, f"{label}/source: filesAnalyzed is required")
+    verification = package["packageVerificationCode"]
+    object_keys(verification, {"packageVerificationCodeValue"}, f"{label}/source verification")
+    digest = hashlib.sha1("".join(sorted(digests)).encode("ascii")).hexdigest()
+    require(verification["packageVerificationCodeValue"] == digest,
+            f"{label}/source: package verification code mismatch")
+    relationships = source["relationships"]
+    require(isinstance(relationships, list), f"{label}/source: expected file relationships")
+    contained = set()
+    for relationship in relationships:
+        object_keys(relationship, {"spdxElementId", "relationshipType", "relatedSpdxElement"},
+                    f"{label}/source relationship")
+        target = relationship["relatedSpdxElement"]
+        require(isinstance(target, str) and target in spdx_ids and target not in contained
+                and relationship["spdxElementId"] == "SPDXRef-Source"
+                and relationship["relationshipType"] == "CONTAINS",
+                f"{label}/source: invalid or duplicate file containment")
+        contained.add(target)
+    require(contained == spdx_ids, f"{label}/source: incomplete file containment")
 
-def verify_artifact_manifest(path, scope, label):
-    manifest = read_json(path)
+
+def git_tree_id(tree):
+    def order(name):
+        return name + b"/" if isinstance(tree[name], dict) else name
+
+    entries = []
+    for name in sorted(tree, key=order):
+        entry = tree[name]
+        mode, oid = (b"40000", git_tree_id(entry)) if isinstance(entry, dict) else entry
+        entries.append(mode + b" " + name + b"\x00" + oid)
+    data = b"".join(entries)
+    return hashlib.sha1(b"tree " + str(len(data)).encode("ascii") + b"\x00" + data).digest()
+
+
+def normalized_path(name, label):
+    nonempty(name, label)
+    path = PurePosixPath(name)
+    require(not path.is_absolute() and bool(path.parts) and ".." not in path.parts
+            and path.as_posix() == name and "\\" not in name and "\x00" not in name,
+            f"{label}: expected a normalized relative path")
+    return path
+
+
+def staged_file(root, relative, label):
+    require(root.is_dir() and not root.is_symlink(), f"{label}: invalid staging directory")
+    path = root
+    for segment in relative.parts:
+        path /= segment
+        require(not path.is_symlink(), f"{label}: symlink in staged artifact path")
+    require(path.is_file(), f"{label}: missing staged artifact {relative}")
+    return path
+
+
+def verify_artifact_manifest(paths, evidence, scope, label, artifact_dir, staging_plan):
+    manifest = read_json(paths["artifacts"])
     object_keys(manifest, {"scope", "artifacts"}, f"{label}/artifact manifest")
     require(manifest["scope"] == scope, f"{label}/artifact manifest: scope mismatch")
     artifacts = manifest["artifacts"]
     require(isinstance(artifacts, list) and bool(artifacts),
             f"{label}/artifact manifest: no shipped artifacts")
     names = set()
+    roots = {}
+    staged = {}
     for artifact in artifacts:
-        object_keys(artifact, {"name", "sha256", "size", "architecture"},
+        object_keys(artifact, {"name", "sha256", "size", "architecture", "spdx_id", "delivery"},
                     f"{label}/shipped artifact")
         name = artifact["name"]
         nonempty(name, f"{label}/shipped artifact name")
@@ -236,6 +327,134 @@ def verify_artifact_manifest(path, scope, label):
                 f"{label}/shipped artifact: expected positive byte size")
         require(artifact["architecture"] == scope["architecture"],
                 f"{label}/shipped artifact: architecture mismatch")
+        spdx_id = artifact["spdx_id"]
+        match(spdx_id, r"SPDXRef-[A-Za-z0-9.-]+", f"{label}/artifact SPDX ID")
+        require(spdx_id not in roots, f"{label}: multiple artifacts share SPDX root {spdx_id}")
+        roots[spdx_id] = artifact
+        delivery = artifact["delivery"]
+        object_keys(delivery, {"kind", "path"}, f"{label}/delivery", exact=False)
+        relative = normalized_path(delivery["path"], f"{label}/delivery path")
+        if delivery["kind"] == "indexed":
+            object_keys(delivery, {"kind", "path"}, f"{label}/delivery")
+            roles = [role for role, ref in evidence.items()
+                     if ref["path"] == delivery["path"] and role.startswith("shipped_")]
+            require(len(roles) == 1, f"{label}: indexed shipped bytes missing for {name}")
+            role = roles[0]
+            require(evidence[role]["sha256"] == artifact["sha256"],
+                    f"{label}: indexed shipped digest mismatch for {name}")
+            file = paths[role]
+        else:
+            require(delivery["kind"] == "staged", f"{label}: invalid delivery kind")
+            object_keys(delivery, {"kind", "path", "origin"}, f"{label}/delivery")
+            nonempty(delivery["origin"], f"{label}/delivery origin")
+            origin = urlsplit(delivery["origin"])
+            require(origin.scheme == "https" and origin.hostname and origin.username is None
+                    and origin.password is None and not origin.fragment and not origin.query
+                    and not any(character.isspace() for character in delivery["origin"]),
+                    f"{label}: staged artifact origin must be an HTTPS URL")
+            require(str(relative) not in staged, f"{label}: duplicate staged artifact path")
+            staged[str(relative)] = {key: artifact[key] for key in ("name", "sha256", "size")}
+            staged[str(relative)]["origin"] = delivery["origin"]
+            if artifact_dir is None:
+                continue
+            file = staged_file(artifact_dir, relative, label)
+        require(file.stat().st_size == artifact["size"],
+                f"{label}: shipped size mismatch for {name}")
+        if delivery["kind"] == "staged":
+            require(sha256(file) == artifact["sha256"],
+                    f"{label}: staged shipped digest mismatch for {name}")
+    if staged:
+        object_keys(paths, {"retrieval"}, f"{label}/evidence", exact=False)
+        retrieval = read_json(paths["retrieval"])
+        object_keys(retrieval, {"scope", "artifacts", "verification"}, f"{label}/retrieval")
+        require(retrieval["scope"] == scope and retrieval["artifacts"] == staged,
+                f"{label}: retrieval evidence does not bind the staged artifacts")
+        nonempty(retrieval["verification"], f"{label}/retrieval verification")
+        for relative, record in staged.items():
+            require(staging_plan.setdefault(relative, record) == record,
+                    f"{label}: conflicting cross-profile staged path {relative}")
+    return roots, bool(staged and artifact_dir is None)
+
+
+def verify_spdx_artifacts(sbom, roots, label):
+    described = sbom.get("documentDescribes")
+    require(isinstance(described, list) and all(isinstance(value, str) for value in described)
+            and len(described) == len(roots) and set(described) == roots.keys(),
+            f"{label}/sbom: documentDescribes must match the shipped artifact roots")
+    packages = {item["SPDXID"]: item for item in sbom.get("packages", [])}
+    for spdx_id, artifact in roots.items():
+        require(spdx_id in packages, f"{label}/sbom: missing shipped package {spdx_id}")
+        package = packages[spdx_id]
+        require(package["name"] == artifact["name"],
+                f"{label}/sbom: shipped package name mismatch for {spdx_id}")
+        checksums = package.get("checksums", [])
+        require(isinstance(checksums, list), f"{label}/sbom: invalid root checksums")
+        sha256_values = [checksum.get("checksumValue") for checksum in checksums
+                         if isinstance(checksum, dict) and checksum.get("algorithm") == "SHA256"]
+        require(len(sha256_values) == 1 and isinstance(sha256_values[0], str)
+                and sha256_values[0].lower() == artifact["sha256"],
+                f"{label}/sbom: shipped package SHA256 mismatch for {spdx_id}")
+    closure = set(packages) | {item["SPDXID"] for item in sbom.get("files", [])}
+    edges = {spdx_id: set() for spdx_id in closure}
+    relationships = sbom.get("relationships", [])
+    require(isinstance(relationships, list), f"{label}/sbom: invalid relationships")
+    for item in relationships:
+        object_keys(item, {"spdxElementId", "relationshipType", "relatedSpdxElement"},
+                    f"{label}/sbom relationship", exact=False)
+        source, relation, target = (item[key] for key in
+                                    ("spdxElementId", "relationshipType", "relatedSpdxElement"))
+        for value in (source, relation, target):
+            nonempty(value, f"{label}/sbom relationship field")
+        if relation in (
+            "CONTAINED_BY", "DEPENDENCY_OF", "BUILD_DEPENDENCY_OF", "DEV_DEPENDENCY_OF",
+            "OPTIONAL_DEPENDENCY_OF", "PROVIDED_DEPENDENCY_OF", "TEST_DEPENDENCY_OF",
+            "RUNTIME_DEPENDENCY_OF",
+        ):
+            source, target = target, source
+        elif relation not in ("CONTAINS", "DEPENDS_ON"):
+            continue
+        require(source in closure and target in closure,
+                f"{label}/sbom: unknown closure relationship endpoint")
+        edges[source].add(target)
+    reached = set()
+    pending = list(roots)
+    while pending:
+        spdx_id = pending.pop()
+        if spdx_id not in reached:
+            reached.add(spdx_id)
+            pending.extend(edges[spdx_id] - reached)
+    require(reached == closure, f"{label}/sbom: packages or files outside the shipped closure")
+
+
+def verify_license_records(paths, scope, sbom, label):
+    components = {item["SPDXID"]: item["licenseConcluded"]
+                  for key in ("packages", "files") for item in sbom.get(key, [])}
+    for role in ("licenses", "obligations"):
+        record = read_json(paths[role])
+        object_keys(record, {"scope", "components"}, f"{label}/{role}")
+        require(record["scope"] == scope, f"{label}/{role}: scope mismatch")
+        object_keys(record["components"], set(components), f"{label}/{role}/components")
+        for spdx_id, finding in record["components"].items():
+            if role == "licenses":
+                object_keys(finding, {"conclusion", "grants"}, f"{label}/{role}/{spdx_id}")
+                require(finding["conclusion"] == components[spdx_id],
+                        f"{label}/{role}: conclusion mismatch for {spdx_id}")
+                prefix, references = "grant_", finding["grants"]
+                require(isinstance(references, list) and bool(references),
+                        f"{label}/{role}: original grant evidence missing for {spdx_id}")
+            else:
+                object_keys(finding, {"status", "reason", "evidence"}, f"{label}/{role}/{spdx_id}")
+                require(finding["status"] in ("satisfied", "not-applicable"),
+                        f"{label}/{role}: unresolved obligations for {spdx_id}")
+                nonempty(finding["reason"], f"{label}/{role}/{spdx_id}/reason")
+                prefix, references = "proof_", finding["evidence"]
+                require(isinstance(references, list)
+                        and (bool(references) or finding["status"] == "not-applicable"),
+                        f"{label}/{role}: fulfillment evidence missing for {spdx_id}")
+            for reference in references:
+                require(isinstance(reference, str) and reference.startswith(prefix)
+                        and reference in paths,
+                        f"{label}/{role}: missing indexed evidence for {spdx_id}")
 
 
 def valid_expression(value, licenses, exceptions, local_refs):
@@ -358,8 +577,10 @@ def verify_sbom(path, label):
                 f"{label}/sbom: invalid or unresolved license for {item['SPDXID']}",
             )
 
+    return sbom
 
-def verify_profile(root, repo, commit, profile, entry, policy):
+
+def verify_profile(root, repo, commit, profile, entry, policy, tree, artifact_dir, staging_plan):
     label = f"{repo}/{profile}"
     object_keys(entry, {"architecture", "disposition", "status", "reason", "evidence"}, label)
     for field in ("architecture", "disposition"):
@@ -369,7 +590,7 @@ def verify_profile(root, repo, commit, profile, entry, policy):
     require(status in ("blocked", "verified", "excluded"), f"{label}: invalid status")
     paths = evidence_paths(root, entry["evidence"], label)
     require("source" in paths, f"{label}: missing source SBOM")
-    verify_source(paths["source"], repo, commit, label)
+    verify_source(paths["source"], repo, commit, tree, label)
     if status == "blocked":
         return f"{label}: {entry['reason']}"
     scope = {
@@ -387,8 +608,11 @@ def verify_profile(root, repo, commit, profile, entry, policy):
     if entry["disposition"] == "distribution":
         required.add("artifacts")
     checks = verify_review(paths, entry["evidence"], scope, label, required)
+    roots, needs_staging = {}, False
     if "artifacts" in required:
-        verify_artifact_manifest(paths["artifacts"], scope, label)
+        roots, needs_staging = verify_artifact_manifest(
+            paths, entry["evidence"], scope, label, artifact_dir, staging_plan,
+        )
     object_keys(checks, {"coverage", "license_review", "obligations"}, label)
     coverage = checks["coverage"]
     object_keys(coverage, DISTRIBUTION_KINDS, f"{label}/coverage")
@@ -401,7 +625,12 @@ def verify_profile(root, repo, commit, profile, entry, policy):
         nonempty(finding["reason"], f"{label}/coverage/{kind}/reason")
     for key in ("license_review", "obligations"):
         require(checks[key] == "passed", f"{label}: {key} has not passed")
-    verify_sbom(paths["sbom"], label)
+    sbom = verify_sbom(paths["sbom"], label)
+    if roots:
+        verify_spdx_artifacts(sbom, roots, label)
+        verify_license_records(paths, scope, sbom, label)
+    if needs_staging:
+        return f"{label}: stage and verify the shipped artifacts for release readiness"
     return None
 
 
@@ -434,7 +663,7 @@ def verify_candidate(root, name, entry, repositories):
     return None
 
 
-def verify(index_path):
+def verify(index_path, artifact_dir=None, staging_plan=None):
     policy = read_json(POLICY)
     object_keys(policy, REPOSITORIES, "profile policy repositories")
     index = read_json(index_path)
@@ -448,7 +677,11 @@ def verify(index_path):
     root = index_path.resolve().parent
     verify_evidence_manifest(root)
     blockers = []
+    if staging_plan is None:
+        staging_plan = {}
     for repo, requirement in policy.items():
+        object_keys(requirement, {"classification", "profiles", "tree"}, f"{repo} policy")
+        match(requirement["tree"], r"[0-9a-f]{40}", f"{repo} policy tree")
         entry = repositories[repo]
         object_keys(entry, {"commit", "classification", "profiles"}, repo)
         match(entry["commit"], r"[0-9a-f]{40}", f"{repo}/commit")
@@ -464,7 +697,8 @@ def verify(index_path):
             require(spec["disposition"] in ("distribution", "source-only", "out-of-scope"),
                     f"{repo}/{profile}: unexpected policy disposition")
             blocker = verify_profile(root, repo, entry["commit"], profile,
-                                     entry["profiles"][profile], spec)
+                                     entry["profiles"][profile], spec, requirement["tree"],
+                                     artifact_dir, staging_plan)
             if blocker:
                 blockers.append(blocker)
     for name, entry in candidates.items():
@@ -476,15 +710,20 @@ def verify(index_path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=("integrity", "readiness"))
+    parser.add_argument("mode", choices=("integrity", "readiness", "stage-plan"))
     parser.add_argument("--index", type=Path, default=DEFAULT_INDEX)
+    parser.add_argument("--artifact-dir", type=Path, help="local staging area for large artifacts")
     args = parser.parse_args()
+    staging_plan = {}
     try:
-        blockers = verify(args.index)
-    except (OSError, InvalidEvidence) as exc:
+        blockers = verify(args.index, args.artifact_dir, staging_plan)
+    except (OSError, ValueError) as exc:
         message = " ".join(str(exc).splitlines())
         print(f"Evidence integrity failed: {message}", file=sys.stderr)
         return 2
+    if args.mode == "stage-plan":
+        print(json.dumps(staging_plan, sort_keys=True))
+        return 0
     print("Evidence integrity passed.")
     if args.mode == "readiness":
         for blocker in blockers:

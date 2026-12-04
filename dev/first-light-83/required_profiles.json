@@ -10,7 +10,8 @@
         "architecture": "all",
         "disposition": "source-only"
       }
-    }
+    },
+    "tree": "726678eaab75f0cb1874b99f47fde0d2b1c8a5ff"
   },
   "Azazel-Boot": {
     "classification": "active",
@@ -35,7 +36,8 @@
         "architecture": "amd64",
         "disposition": "out-of-scope"
       }
-    }
+    },
+    "tree": "7c2f1f0890f04cf18bb08e92b96d96dbc0cad822"
   },
   "Azazel-Deception": {
     "classification": "active",
@@ -56,7 +58,8 @@
         "architecture": "all",
         "disposition": "source-only"
       }
-    }
+    },
+    "tree": "cadaeb1ab19a3b375e04e3609fbaf012dd71d670"
   },
   "Azazel-Edge": {
     "classification": "active",
@@ -75,9 +78,10 @@
       },
       "edge-tagged-source": {
         "architecture": "all",
-        "disposition": "source-only"
+        "disposition": "distribution"
       }
-    }
+    },
+    "tree": "080ae9a146b7775d5ae197a61e065ef2964cf1fd"
   },
   "Azazel-Fabric": {
     "classification": "active",
@@ -94,7 +98,8 @@
         "architecture": "source",
         "disposition": "distribution"
       }
-    }
+    },
+    "tree": "cd11f7f1609ae3b2fb4387607d0621a9cb751f64"
   },
   "Azazel-Gadget": {
     "classification": "active",
@@ -131,7 +136,8 @@
         "architecture": "all",
         "disposition": "source-only"
       }
-    }
+    },
+    "tree": "3eb5e07372635e519938a8bb407624522bbc6ddb"
   },
   "Azazel-Knowledge": {
     "classification": "active",
@@ -148,7 +154,8 @@
         "architecture": "py3-any",
         "disposition": "distribution"
       }
-    }
+    },
+    "tree": "ef9d4ce17c38246f2359e746b7f847180d6df803"
   },
   "Azazel-MIO": {
     "classification": "active",
@@ -161,7 +168,8 @@
         "architecture": "linux-arm64-amd64",
         "disposition": "source-only"
       }
-    }
+    },
+    "tree": "4ea78b6275f34dc082a1779c12327f4fef195827"
   },
   "Azazel-Nexus": {
     "classification": "active",
@@ -194,7 +202,8 @@
         "architecture": "amd64",
         "disposition": "distribution"
       }
-    }
+    },
+    "tree": "a0119b226c4eeda86d9f2f85087ea81ed82c741c"
   },
   "Azazel-Pi": {
     "classification": "archived",
@@ -211,7 +220,8 @@
         "architecture": "Pi-ARM",
         "disposition": "out-of-scope"
       }
-    }
+    },
+    "tree": "a4c54fe2f918c0e79d925a96e243bb731fdfaa43"
   },
   "Azazel-Zero": {
     "classification": "archived",
@@ -220,6 +230,7 @@
         "architecture": "all",
         "disposition": "source-only"
       }
-    }
+    },
+    "tree": "3245ba731d8042f50dba4915136eeb87b1cf00f0"
   }
 }

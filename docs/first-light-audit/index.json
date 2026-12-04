@@ -362,8 +362,12 @@
         },
         "edge-tagged-source": {
           "architecture": "all",
-          "disposition": "source-only",
+          "disposition": "distribution",
           "evidence": {
+            "published-archives": {
+              "path": "evidence/tagged-archives.json",
+              "sha256": "70a08e5c3614422a95181f4100ad559fe4ed1de0c9c2d9564c67fde037ad889c"
+            },
             "review": {
               "path": "evidence/gateway/README.md",
               "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
@@ -418,6 +422,10 @@
           "architecture": "source",
           "disposition": "distribution",
           "evidence": {
+            "published-archives": {
+              "path": "evidence/tagged-archives.json",
+              "sha256": "70a08e5c3614422a95181f4100ad559fe4ed1de0c9c2d9564c67fde037ad889c"
+            },
             "review": {
               "path": "evidence/planes/README.md",
               "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
@@ -536,6 +544,10 @@
           "architecture": "all",
           "disposition": "distribution",
           "evidence": {
+            "published-archives": {
+              "path": "evidence/tagged-archives.json",
+              "sha256": "70a08e5c3614422a95181f4100ad559fe4ed1de0c9c2d9564c67fde037ad889c"
+            },
             "review": {
               "path": "evidence/platforms/README.md",
               "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"
@@ -784,6 +796,10 @@
           "architecture": "all",
           "disposition": "distribution",
           "evidence": {
+            "published-archives": {
+              "path": "evidence/tagged-archives.json",
+              "sha256": "70a08e5c3614422a95181f4100ad559fe4ed1de0c9c2d9564c67fde037ad889c"
+            },
             "review": {
               "path": "evidence/platforms/README.md",
               "sha256": "ae14d9864acc63c04ccb83cd5fd8d51610c695d1f29a63029683a39127ddf21a"

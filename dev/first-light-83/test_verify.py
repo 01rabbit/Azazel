@@ -29,9 +29,14 @@ class VerifierTests(unittest.TestCase):
         policy_patch.start()
         self.addCleanup(policy_patch.stop)
         self.commit = "a" * 40
+        self.source_bytes = b"source fixture"
+        header = f"blob {len(self.source_bytes)}\0".encode()
+        self.source_blob = hashlib.sha1(header + self.source_bytes).hexdigest()
+        tree = b"100644 source.txt\0" + bytes.fromhex(self.source_blob)
+        self.source_tree = hashlib.sha1(f"tree {len(tree)}\0".encode() + tree).hexdigest()
         self.profile_spec = {"architecture": "amd64", "disposition": "distribution"}
         self.policy = {
-            repo: {"classification": "active", "profiles": {"amd64": self.profile_spec}}
+            repo: {"classification": "active", "tree": self.source_tree, "profiles": {"amd64": self.profile_spec}}
             for repo in verify.REPOSITORIES
         }
         self.review = self.write("open.md", "Fixture only. Audit incomplete.")
@@ -69,7 +74,22 @@ class VerifierTests(unittest.TestCase):
         data = gzip.compress(json.dumps({
             "spdxVersion": "SPDX-2.3",
             "documentDescribes": ["SPDXRef-Source"],
-            "packages": [{"SPDXID": "SPDXRef-Source", "name": repo, "versionInfo": commit}],
+            "packages": [{
+                "SPDXID": "SPDXRef-Source", "name": repo, "versionInfo": commit,
+                "filesAnalyzed": True,
+                "packageVerificationCode": {"packageVerificationCodeValue":
+                    hashlib.sha1(hashlib.sha1(self.source_bytes).hexdigest().encode()).hexdigest()},
+            }],
+            "files": [{
+                "SPDXID": "SPDXRef-File", "fileName": "./source.txt",
+                "checksums": [
+                    {"algorithm": "SHA1", "checksumValue": hashlib.sha1(self.source_bytes).hexdigest()},
+                    {"algorithm": "SHA256", "checksumValue": hashlib.sha256(self.source_bytes).hexdigest()},
+                ],
+                "comment": f"git mode 100644, blob {self.source_blob}",
+            }],
+            "relationships": [{"spdxElementId": "SPDXRef-Source", "relationshipType": "CONTAINS",
+                               "relatedSpdxElement": "SPDXRef-File"}],
         }).encode())
         (self.root / name).write_bytes(data)
         return {"path": name, "sha256": hashlib.sha256(data).hexdigest()}
@@ -238,25 +258,42 @@ class VerifierTests(unittest.TestCase):
 
     def accept_profile(self):
         self.profile["status"] = "verified"
-        artifacts = {name: self.write(f"{name}.txt", f"{name} test fixture")
-                     for name in ("licenses", "obligations", "regression")}
-        artifacts["source"] = self.profile["evidence"]["source"]
+        self.scope = {
+            "repository": "Azazel-Edge", "commit": self.commit, "profile": "amd64",
+            "architecture": "amd64", "disposition": "distribution", "status": "verified",
+        }
+        self.shipped = "Fixture-only delivered bytes"
+        artifacts = {
+            "source": self.profile["evidence"]["source"],
+            "shipped_fixture": self.write("fixture.tar.gz", self.shipped),
+            "grant_fixture": self.write("original-grant.txt", "Original fixture grant"),
+            "proof_notice": self.write("notice.txt", "Fixture notice"),
+            "licenses": self.write("licenses.json", {
+                "scope": self.scope,
+                "components": {"SPDXRef-fixture": {"conclusion": "MIT", "grants": ["grant_fixture"]}},
+            }),
+            "obligations": self.write("obligations.json", {
+                "scope": self.scope, "components": {"SPDXRef-fixture": {
+                    "status": "satisfied", "reason": "Included notice", "evidence": ["proof_notice"],
+                }},
+            }),
+        }
+        digest = artifacts["shipped_fixture"]["sha256"]
         artifacts["sbom"] = self.write("sbom.json", {
             "spdxVersion": "SPDX-2.3", "SPDXID": "SPDXRef-DOCUMENT",
             "dataLicense": "CC0-1.0",
             "name": "Test fixture",
             "creationInfo": {"created": "2026-12-04T00:00:00Z", "creators": ["Tool: Test fixture"]},
-            "packages": [{"SPDXID": "SPDXRef-fixture", "name": "fixture",
-                          "downloadLocation": "NOASSERTION", "licenseConcluded": "MIT"}],
+            "documentDescribes": ["SPDXRef-fixture"],
+            "packages": [{"SPDXID": "SPDXRef-fixture", "name": "fixture.tar.gz",
+                          "downloadLocation": "NOASSERTION", "licenseConcluded": "MIT",
+                          "checksums": [{"algorithm": "SHA256", "checksumValue": digest}]}],
         })
-        self.scope = {
-            "repository": "Azazel-Edge", "commit": self.commit, "profile": "amd64",
-            "architecture": "amd64", "disposition": "distribution", "status": "verified",
-        }
         artifacts["artifacts"] = self.write("distribution.json", {
             "scope": self.scope,
-            "artifacts": [{"name": "fixture.tar.gz", "sha256": "f" * 64,
-                           "size": 42, "architecture": "amd64"}],
+            "artifacts": [{"name": "fixture.tar.gz", "sha256": digest, "size": len(self.shipped),
+                           "architecture": "amd64", "spdx_id": "SPDXRef-fixture",
+                           "delivery": {"kind": "indexed", "path": "fixture.tar.gz"}}],
         })
         self.accepted = {
             "scope": self.scope, "reviewer": "Fixture reviewer", "result": "accepted",
@@ -300,6 +337,151 @@ class VerifierTests(unittest.TestCase):
         del document["artifacts"][0]["sha256"]
         self.replace_verified_artifact("artifacts", "distribution.json", document)
         with self.assertRaisesRegex(verify.InvalidEvidence, "missing keys.*sha256"):
+            self.verify()
+
+    def test_indexed_shipped_manifest_requires_separate_file(self):
+        self.accept_profile()
+        document = json.loads((self.root / "distribution.json").read_text())
+        document["artifacts"][0]["delivery"]["path"] = "absent.tar.gz"
+        self.replace_verified_artifact("artifacts", "distribution.json", document)
+        with self.assertRaisesRegex(verify.InvalidEvidence, "indexed shipped bytes missing"):
+            self.verify()
+
+    def test_indexed_shipped_size_must_match(self):
+        self.accept_profile()
+        document = json.loads((self.root / "distribution.json").read_text())
+        document["artifacts"][0]["size"] += 1
+        self.replace_verified_artifact("artifacts", "distribution.json", document)
+        with self.assertRaisesRegex(verify.InvalidEvidence, "shipped size mismatch"):
+            self.verify()
+
+    def stage_fixture(self):
+        self.accept_profile()
+        document = json.loads((self.root / "distribution.json").read_text())
+        artifact = document["artifacts"][0]
+        origin = "https://example.org/releases/fixture.tar.gz"
+        artifact["delivery"] = {"kind": "staged", "path": "fixture.tar.gz", "origin": origin}
+        self.replace_verified_artifact("artifacts", "distribution.json", document)
+        record = {key: artifact[key] for key in ("name", "size", "sha256")}
+        record["origin"] = origin
+        self.plan = {"fixture.tar.gz": record}
+        self.replace_verified_artifact("retrieval", "retrieval.json", {
+            "scope": self.scope, "verification": "Fixture proof", "artifacts": self.plan,
+        })
+
+    def test_staged_artifact_requires_local_release_bytes(self):
+        self.stage_fixture()
+        self.save()
+        plan = {}
+        missing = verify.verify(self.index_path, staging_plan=plan)
+        self.assertEqual(self.plan, plan)
+        self.assertTrue(any("stage and verify" in blocker for blocker in missing))
+        stage = self.root / "stage"
+        stage.mkdir()
+        (stage / "fixture.tar.gz").write_text(self.shipped, encoding="utf-8")
+        blockers = verify.verify(self.index_path, artifact_dir=stage)
+        self.assertFalse(any(blocker.startswith("Azazel-Edge/") for blocker in blockers))
+
+    def test_stage_plan_cli_emits_json_without_staged_bytes(self):
+        self.stage_fixture()
+        self.save()
+        argv = ["verify.py", "stage-plan", "--index", str(self.index_path)]
+        with patch("sys.argv", argv), redirect_stdout(io.StringIO()) as output:
+            self.assertEqual(verify.main(), 0)
+        self.assertEqual(json.loads(output.getvalue()), self.plan)
+
+    def test_staged_artifact_rejects_changed_bytes(self):
+        self.stage_fixture()
+        self.save()
+        stage = self.root / "stage"
+        stage.mkdir()
+        (stage / "fixture.tar.gz").write_text("x" * len(self.shipped), encoding="utf-8")
+        with self.assertRaisesRegex(verify.InvalidEvidence, "staged shipped digest mismatch"):
+            verify.verify(self.index_path, artifact_dir=stage)
+
+    def test_staged_artifact_rejects_mismatched_retrieval_evidence(self):
+        self.stage_fixture()
+        document = json.loads((self.root / "retrieval.json").read_text())
+        document["artifacts"]["fixture.tar.gz"]["origin"] = "https://example.com/other"
+        self.replace_verified_artifact("retrieval", "retrieval.json", document)
+        with self.assertRaisesRegex(verify.InvalidEvidence, "retrieval evidence does not bind"):
+            self.verify()
+
+    def test_spdx_rejects_unrelated_artifact_digest(self):
+        self.accept_profile()
+        document = json.loads((self.root / "sbom.json").read_text())
+        document["packages"][0]["checksums"][0]["checksumValue"] = "a" * 64
+        self.replace_verified_artifact("sbom", "sbom.json", document)
+        with self.assertRaisesRegex(verify.InvalidEvidence, "shipped package SHA256 mismatch"):
+            self.verify()
+
+    def test_spdx_rejects_unrelated_artifact_root(self):
+        self.accept_profile()
+        document = json.loads((self.root / "sbom.json").read_text())
+        document["documentDescribes"] = ["SPDXRef-Other"]
+        self.replace_verified_artifact("sbom", "sbom.json", document)
+        with self.assertRaisesRegex(verify.InvalidEvidence, "documentDescribes"):
+            self.verify()
+
+    def test_spdx_rejects_orphan_package(self):
+        self.accept_profile()
+        document = json.loads((self.root / "sbom.json").read_text())
+        document["packages"].append({
+            "SPDXID": "SPDXRef-Orphan", "name": "unrelated package",
+            "downloadLocation": "NOASSERTION", "licenseConcluded": "MIT",
+        })
+        self.replace_verified_artifact("sbom", "sbom.json", document)
+        with self.assertRaisesRegex(verify.InvalidEvidence, "outside the shipped closure"):
+            self.verify()
+
+    def test_distribution_rejects_missing_original_grant(self):
+        self.accept_profile()
+        document = json.loads((self.root / "licenses.json").read_text())
+        document["components"]["SPDXRef-fixture"]["grants"] = ["proof_notice"]
+        self.replace_verified_artifact("licenses", "licenses.json", document)
+        with self.assertRaisesRegex(verify.InvalidEvidence, "missing indexed evidence"):
+            self.verify()
+
+    def test_distribution_rejects_missing_obligation_proof(self):
+        self.accept_profile()
+        document = json.loads((self.root / "obligations.json").read_text())
+        document["components"]["SPDXRef-fixture"]["evidence"] = []
+        self.replace_verified_artifact("obligations", "obligations.json", document)
+        with self.assertRaisesRegex(verify.InvalidEvidence, "fulfillment evidence missing"):
+            self.verify()
+
+    def edit_source(self, changes):
+        ref = self.profile["evidence"]["source"]
+        path = self.root / ref["path"]
+        records = json.loads(gzip.decompress(path.read_bytes()))
+        changes(records)
+        data = gzip.compress(json.dumps(records).encode())
+        path.write_bytes(data)
+        ref["sha256"] = hashlib.sha256(data).hexdigest()
+
+    def test_source_requires_git_tree_identity(self):
+        self.edit_source(lambda data: data["files"][0].update(
+            {"comment": "git mode 100755, blob " + self.source_blob}))
+        with self.assertRaisesRegex(verify.InvalidEvidence, "audited Git tree mismatch"):
+            self.verify()
+
+    def test_source_checks_package_verification_code(self):
+        self.edit_source(lambda data: data["packages"][0]["packageVerificationCode"].update(
+            {"packageVerificationCodeValue": "a" * 40}))
+        with self.assertRaisesRegex(verify.InvalidEvidence, "package verification code mismatch"):
+            self.verify()
+
+    def test_source_requires_inventory_files(self):
+        self.edit_source(lambda data: data["files"].clear())
+        with self.assertRaisesRegex(verify.InvalidEvidence, "expected nonempty files"):
+            self.verify()
+
+    def test_source_rejects_duplicate_inventory_paths(self):
+        def duplicate(data):
+            repeated = dict(data["files"][0], SPDXID="SPDXRef-Repeated")
+            data["files"].append(repeated)
+        self.edit_source(duplicate)
+        with self.assertRaisesRegex(verify.InvalidEvidence, "duplicate or conflicting file path"):
             self.verify()
 
     def test_spdx_rejects_unnamed_package(self):
@@ -357,6 +539,9 @@ class VerifierTests(unittest.TestCase):
             {"licenseId": "LicenseRef-Fixture", "extractedText": "Fixture grant"},
         ]
         self.replace_verified_artifact("sbom", "sbom.json", document)
+        grants = json.loads((self.root / "licenses.json").read_text())
+        grants["components"]["SPDXRef-fixture"]["conclusion"] = document["packages"][0]["licenseConcluded"]
+        self.replace_verified_artifact("licenses", "licenses.json", grants)
         self.assertFalse(any(item.startswith("Azazel-Edge/") for item in self.verify()))
 
     def test_scope_bound_profile_can_close(self):
@@ -386,7 +571,7 @@ class VerifierTests(unittest.TestCase):
 
     def test_attestation_binds_artifact_hashes(self):
         self.accept_profile()
-        self.profile["evidence"]["licenses"] = self.write("licenses.txt", "Replacement")
+        self.profile["evidence"]["licenses"] = self.write("licenses.json", "Replacement")
         with self.assertRaisesRegex(verify.InvalidEvidence, "artifact references"):
             self.verify()
 

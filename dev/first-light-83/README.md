@@ -15,9 +15,12 @@ while any profile is blocked or candidate decision is pending. Either mode
 returns 2 for malformed, missing, stale, or inconsistent evidence. Pull
 requests and pushes run the integrity checks and publish readiness in the job
 summary. An open gate is reported as blocked, and evidence errors fail CI.
-Dispatch the `First Light audit` workflow for the explicit, blocking release
-readiness job. That job fails when the software audit gate is open. Passing it
-grants no hardware, deployment, or operational approval.
+Dispatch the `First Light audit` workflow on protected main with the exact
+approved merge commit and its review PR. The blocking release readiness job
+can download a nominated immutable Actions staging artifact using its run and
+artifact IDs, then checks the staged files against the audited manifest. The
+job fails when the software audit gate is open. Passing it grants no hardware,
+deployment, or operational approval.
 
 ## Index and evidence format
 
@@ -32,7 +35,13 @@ specific reason and the available evidence in the index even while blocked.
 
 Every entry includes a `review` evidence reference. Each profile also
 includes a `source` reference to the source SPDX 2.3 inventory, with scope
-bound to the repository and commit recorded in the index. Evidence keys describe
+bound to the repository and commit recorded in the index. The verifier checks
+that file path, mode and Git blob ID entries reconstruct the audited repository
+tree pinned in policy. It also checks the package verification code against
+the inventory's per-file SHA-1 values and checks that the source package
+contains each inventory entry. The tree check authenticates the declared Git
+object identities against policy. A reviewer uses the upstream checkout to
+verify the raw file checksums themselves. Evidence keys describe
 the file's role. Each reference has a normalized path relative to the index
 directory and the lowercase SHA-256 digest of the file's bytes. The verifier
 checks every indexed artifact, including partial audit evidence. Symlinks,
@@ -71,10 +80,40 @@ alone cannot establish an upstream grant.
 A `distribution` profile additionally needs an `artifacts` JSON manifest.
 Its `scope` matches the profile review and its nonempty `artifacts` array
 lists each shipped artifact's distinct `name`, exact `architecture`,
-positive byte `size`, and `sha256`. Reviewers compare the manifest to the
-actual delivery bytes. The review's `checks` has
-`license_review` and `obligations` set to `passed`. Its
-`coverage` records findings for `runtime`, `development`, `build`,
+positive byte `size`, lowercase `sha256`, package `spdx_id`, and
+`delivery` object.
+
+- `delivery.kind` of `indexed` uses `delivery.path` relative to the index
+  directory. A separate `shipped_` evidence reference names that exact file.
+- `delivery.kind` of `staged` uses `delivery.path` relative to a clean staging
+  directory and `delivery.origin` as a public HTTPS URL without credentials,
+  query or fragment. The separate `retrieval` evidence JSON contains the
+  same `scope`, the staged `artifacts` keyed by path with exact `name`,
+  `sha256`, `size` and `origin`, and a `verification` string documenting
+  how the upstream release and digest were authenticated. Retain its supporting
+  evidence in the indexed review.
+
+For staging, use `python3 dev/first-light-83/verify.py stage-plan` to produce
+the checked path-to-record JSON map. Stage the exact bytes from an owner-approved
+source through an existing delivery mechanism, then run `python3 dev/first-light-83/verify.py readiness --artifact-dir PATH`.
+The verifier opens staged files locally and checks size and digest. Integrity
+can run without external artifacts. Readiness is blocked while staged bytes
+are missing. The verifier performs no network retrieval.
+
+The distribution SBOM's `documentDescribes` must contain exactly the
+artifact package IDs. Each root package `name` and `SHA256` checksum match
+the delivery manifest. Every SPDX package and file must be reachable from
+these roots through containment or dependency relationships. The distribution
+`licenses` and `obligations` JSON records each contain the profile `scope`
+and `components` keyed by every SPDX package and file ID. A license finding
+has the SPDX `conclusion` and a nonempty `grants` list of indexed `grant_`
+evidence roles naming the original license text. An obligations finding
+contains a `status` of `satisfied` or `not-applicable`, a `reason`, and
+an `evidence` array of indexed `proof_` roles. A satisfied finding requires
+at least one fulfillment artifact.
+
+The review's `checks` has `license_review` and `obligations` set to `passed`.
+Its `coverage` records findings for `runtime`, `development`, `build`,
 `optional`, `os`, `oci`, `native`, `rules`, and `data`. Each finding
 includes a `status` of `audited` or `not-applicable` and a `reason`.
 Record the evidence supporting each finding, including the justification for
@@ -88,12 +127,13 @@ requires a `design` artifact and a `design` check set to `passed`. An
 artifacts. Its `implementation` check maps implementing repository names to
 their audited commits. Its `regression` check must be `passed`.
 
-The verifier checks consistency and recorded closure conditions. Reviewers
-must authenticate the upstream commit and artifact provenance, assess SBOM
-completeness and source license terms, and confirm that the recorded regression
-results cover the exact implementation and delivery profiles. Profile policy
-changes and closure attestations are part of the audit and require review
-alongside their underlying evidence.
+The verifier checks structural closure assertions and the bytes it reads.
+A reviewer name, an attested check, or a digest identifies evidence and
+does not confer merge or release authority. Obtain authorization through the
+repository's trusted review and release process for the exact audited commit,
+policy, index and artifacts. Reviewers authenticate upstream provenance,
+assess SBOM completeness and source license terms, and confirm that regression
+results cover the exact implementation and delivery profiles.
 
 The included SPDX identifier and exception names come from the SPDX
 License List v3.26.0 at commit `8a04f0303d95c4f932210b118588c662665bd383`.

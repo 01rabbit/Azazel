@@ -11,6 +11,8 @@ lang: en
 plugins: []
 exclude:
   - first-light-audit/evidence
+  - first-light-audit/attestations
+  - first-light-audit/index.json
 markdown: kramdown
 kramdown:
   input: GFM
