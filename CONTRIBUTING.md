@@ -6,6 +6,8 @@ This is the doctrine hub: README.md and `docs/specs/naming.md` are canonical for
 
 External teams continuing the series must also read the [Third-Party Development Handoff](docs/roadmaps/third-party-development-handoff.md) before selecting or creating implementation work.
 
+Apply the Temporal Advantage Doctrine and work-selection rules in the handoff before planning any PR. Include the owning issue, contribution to the doctrine, falsifiable evidence or indispensable safety rationale, dependencies and remaining blockers. Preserve product authority and prefer simpler proven alternatives.
+
 ## Branch naming
 
 `<type>/<short-description>`

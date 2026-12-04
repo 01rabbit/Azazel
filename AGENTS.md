@@ -1,0 +1,9 @@
+# Instructions for development agents
+
+Read [CONTRIBUTING](CONTRIBUTING.md), [README](README.md), [naming specification](docs/specs/naming.md) and [Third-party development handoff](docs/roadmaps/third-party-development-handoff.md) before choosing work. The handoff owns the common workflow and Temporal Advantage Doctrine; [#62](https://github.com/01rabbit/Azazel/issues/62) and [#67](https://github.com/01rabbit/Azazel/issues/67) track implementation and evidence. Product runtime belongs in product repositories; respect their local agent rules, accepted ADRs, authority and gates.
+
+## Work selection and handoff for humans and coding agents
+
+Before editing, read the current default branch, applicable AGENTS/CONTRIBUTING, accepted ADRs, active issue and its comments, dependencies and overlapping open PRs. Record the base SHA, issue, owner, scoped files, intended outcome, prerequisites, tests, stop conditions and expected evidence in the issue or PR. Claim a distinct work slice; coordinate if another worker already owns overlapping files. Do not treat an issue as blanket permission to bypass an accepted ADR or deploy on hardware. Where contracts disagree, record the conflict and seek the owning decision; do not silently choose a weaker interpretation.
+
+Implement one bounded purpose per branch/PR. Read neighboring tests and preserve compatibility. Run applicable focused and regression tests, compare failures to baseline, and record exact commands, results, skipped/not-run cases, evidence paths and remaining blockers. Report changed files and dependency state, and give a next worker the next actionable step. A draft or green CI is not proof of hardware or efficacy. Never fabricate measurements, skip gates, disclose hardware identifiers, modify protected branch settings, merge without the required approval, or perform physical/production actions without explicit authorization.
