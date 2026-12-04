@@ -333,6 +333,18 @@ class VerifierTests(unittest.TestCase):
                 with self.assertRaisesRegex(verify.InvalidEvidence, "invalid or unresolved license"):
                     self.verify()
 
+    def test_spdx_rejects_unresolved_extracted_license_text(self):
+        self.accept_profile()
+        path = self.root / "sbom.json"
+        document = json.loads(path.read_text())
+        document["packages"][0]["licenseConcluded"] = "LicenseRef-Unresolved"
+        document["hasExtractedLicensingInfos"] = [
+            {"licenseId": "LicenseRef-Unresolved", "extractedText": "unknown"},
+        ]
+        self.replace_verified_artifact("sbom", "sbom.json", document)
+        with self.assertRaisesRegex(verify.InvalidEvidence, "unresolved extracted license text"):
+            self.verify()
+
     def test_spdx_accepts_extracted_grant_and_unassessed_declaration(self):
         self.accept_profile()
         path = self.root / "sbom.json"
