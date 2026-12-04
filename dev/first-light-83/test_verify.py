@@ -221,21 +221,35 @@ class VerifierTests(unittest.TestCase):
         with self.assertRaisesRegex(verify.InvalidEvidence, "implementation.*regression"):
             self.verify()
 
-    def adopt_candidate(self):
+    def adopt_candidate(self, repo="Azazel-Edge", *, change_regression=None):
         name = "Sigma"
+        scope = {"candidate": name, "decision": "adopted"}
+        implementation = {repo: self.commit}
+        regression = {
+            "scope": scope,
+            "commits": implementation.copy(),
+            "suites": [{
+                "repository": repo, "suite": "candidate unit tests",
+                "command": "python3 -m unittest discover", "passed": 10,
+                "failed": 0, "skipped": 1, "skip_reason": "Optional device fixture unavailable",
+            }],
+        }
+        if change_regression is not None:
+            regression = change_regression(regression)
         artifacts = {
             kind: self.write(f"{name}-{kind}.md", f"Fixture {kind} evidence")
-            for kind in ("design", "implementation", "regression")
+            for kind in ("design", "implementation")
         }
+        artifacts["regression"] = self.write(f"{name}-regression.json", regression)
         review = self.write(f"{name}-review.json", {
-            "scope": {"candidate": name, "decision": "adopted"},
+            "scope": scope,
             "reviewer": "Fixture reviewer",
             "result": "accepted",
             "open_items": [],
             "artifacts": artifacts,
             "checks": {
                 "design": "passed",
-                "implementation": {"Azazel-Edge": self.commit},
+                "implementation": implementation,
                 "regression": "passed",
             },
         })
@@ -248,6 +262,47 @@ class VerifierTests(unittest.TestCase):
     def test_adopted_candidate_with_regression_evidence_can_close(self):
         self.adopt_candidate()
         self.assertFalse(any(item.startswith("Sigma:") for item in self.verify()))
+
+    def test_adopted_candidate_rejects_archived_implementation(self):
+        repo = "Azazel-Zero"
+        self.index["repositories"][repo]["classification"] = "archived"
+        self.policy[repo]["classification"] = "archived"
+        self.adopt_candidate(repo)
+        with self.assertRaisesRegex(verify.InvalidEvidence, "implementation repository must be active"):
+            self.verify()
+
+    def test_adopted_candidate_rejects_opaque_regression(self):
+        self.adopt_candidate(change_regression=lambda _: "passed")
+        with self.assertRaisesRegex(verify.InvalidEvidence, "Sigma-regression.json"):
+            self.verify()
+
+    def test_adopted_candidate_rejects_empty_regression(self):
+        self.adopt_candidate(change_regression=lambda record: dict(record, suites=[]))
+        with self.assertRaisesRegex(verify.InvalidEvidence, "no test suites"):
+            self.verify()
+
+    def test_adopted_candidate_rejects_failed_and_all_skipped_suites(self):
+        for counts in ({"passed": 10, "failed": 1}, {"passed": 0, "failed": 0}):
+            with self.subTest(counts=counts):
+                def change(record):
+                    record["suites"][0].update(counts)
+                    return record
+                self.adopt_candidate(change_regression=change)
+                with self.assertRaisesRegex(verify.InvalidEvidence, "unsuccessful or empty suite"):
+                    self.verify()
+
+    def test_adopted_candidate_rejects_unexplained_skips(self):
+        def change(record):
+            record["suites"][0]["skip_reason"] = ""
+            return record
+        self.adopt_candidate(change_regression=change)
+        with self.assertRaisesRegex(verify.InvalidEvidence, "skip reason.*expected text"):
+            self.verify()
+
+    def test_adopted_candidate_rejects_regression_from_another_commit(self):
+        self.adopt_candidate(change_regression=lambda record: dict(record, commits={"Azazel-Edge": "b" * 40}))
+        with self.assertRaisesRegex(verify.InvalidEvidence, "regression: implementation pin mismatch"):
+            self.verify()
 
     def test_adopted_candidate_with_stale_implementation_pin_rejected(self):
         self.adopt_candidate()
@@ -389,6 +444,43 @@ class VerifierTests(unittest.TestCase):
         with patch("sys.argv", argv), redirect_stdout(io.StringIO()) as output:
             self.assertEqual(verify.main(), 0)
         self.assertEqual(json.loads(output.getvalue()), self.plan)
+
+    def test_staged_artifact_rejects_extra_file(self):
+        self.stage_fixture()
+        self.save()
+        stage = self.root / "stage"
+        stage.mkdir()
+        (stage / "fixture.tar.gz").write_text(self.shipped, encoding="utf-8")
+        (stage / "unreviewed.bin").write_bytes(b"Not part of the approved staging plan")
+        with self.assertRaisesRegex(verify.InvalidEvidence, "unexpected paths.*unreviewed.bin"):
+            verify.verify(self.index_path, artifact_dir=stage)
+
+    def test_staging_rejects_unplanned_symlink(self):
+        self.save()
+        stage = self.root / "stage"
+        stage.mkdir()
+        (stage / "alias").symlink_to(self.root / "missing")
+        with self.assertRaisesRegex(verify.InvalidEvidence, "symlink in staging directory"):
+            verify.verify(self.index_path, artifact_dir=stage)
+
+    def test_empty_plan_accepts_absent_or_empty_staging_directory(self):
+        self.save()
+        stage = self.root / "stage"
+        expected = verify.verify(self.index_path)
+        self.assertEqual(verify.verify(self.index_path, artifact_dir=stage), expected)
+        stage.mkdir()
+        self.assertEqual(verify.verify(self.index_path, artifact_dir=stage), expected)
+        (stage / "unplanned").mkdir()
+        with self.assertRaisesRegex(verify.InvalidEvidence, "unexpected staged directory"):
+            verify.verify(self.index_path, artifact_dir=stage)
+
+    def test_empty_plan_rejects_existing_staged_files(self):
+        self.save()
+        stage = self.root / "stage"
+        stage.mkdir()
+        (stage / "unreviewed.bin").write_bytes(b"Not part of the empty plan")
+        with self.assertRaisesRegex(verify.InvalidEvidence, "unexpected paths.*unreviewed.bin"):
+            verify.verify(self.index_path, artifact_dir=stage)
 
     def test_staged_artifact_rejects_changed_bytes(self):
         self.stage_fixture()

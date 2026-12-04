@@ -96,8 +96,10 @@ positive byte `size`, lowercase `sha256`, package `spdx_id`, and
 For staging, use `python3 dev/first-light-83/verify.py stage-plan` to produce
 the checked path-to-record JSON map. Stage the exact bytes from an owner-approved
 source through an existing delivery mechanism, then run `python3 dev/first-light-83/verify.py readiness --artifact-dir PATH`.
-The verifier opens staged files locally and checks size and digest. Integrity
-can run without external artifacts. Readiness is blocked while staged bytes
+The verifier checks each staged file's size and digest. A supplied staging
+directory must contain exactly the planned files and their parent directories,
+with no symlinks or other file types. An empty plan permits an absent or
+empty staging directory. Integrity can run without external artifacts. Readiness is blocked while staged bytes
 are missing. The verifier performs no network retrieval.
 
 The distribution SBOM's `documentDescribes` must contain exactly the
@@ -124,8 +126,14 @@ be `excluded`, with an `exclusion` artifact and the review check
 A final candidate decision (`adopted`, `rejected`, or `unnecessary`)
 requires a `design` artifact and a `design` check set to `passed`. An
 `adopted` candidate also requires distinct `implementation` and `regression`
-artifacts. Its `implementation` check maps implementing repository names to
-their audited commits. Its `regression` check must be `passed`.
+artifacts. Its `implementation` check maps active implementing repositories
+to their audited commits. Its `regression` check must be `passed`, and the
+regression artifact must be JSON with the candidate `scope`, the exact same
+`commits` map, and a nonempty `suites` array covering every implementing
+repository. Each suite records its `repository`, `suite` name, exact
+`command`, integer `passed`, `failed`, and `skipped` counts, and
+`skip_reason` text when there are skips (`null` otherwise). Each suite
+must report at least one pass and zero failures. Count errors as failures.
 
 The verifier checks structural closure assertions and the bytes it reads.
 A reviewer name, an attested check, or a digest identifies evidence and

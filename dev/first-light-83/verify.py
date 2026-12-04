@@ -304,6 +304,39 @@ def staged_file(root, relative, label):
     return path
 
 
+def verify_staging_directory(root, plan):
+    require(not root.is_symlink(), "staging directory cannot be a symlink")
+    if not root.exists():
+        require(not plan, "staging directory missing for the approved delivery plan")
+        return
+    require(root.is_dir(), "staging path is not a directory")
+    expected_dirs = {
+        parent.as_posix()
+        for name in plan
+        for parent in PurePosixPath(name).parents
+        if parent.parts
+    }
+    actual = set()
+    for base, dirs, files in os.walk(root, onerror=raise_walk_error):
+        parent = Path(base)
+        for name in dirs + files:
+            path = parent / name
+            relative = path.relative_to(root).as_posix()
+            require(not path.is_symlink(), f"symlink in staging directory: {relative}")
+            if name in dirs:
+                require(relative in expected_dirs, f"unexpected staged directory: {relative}")
+            else:
+                require(path.is_file(), f"non-regular staged file: {relative}")
+                actual.add(relative)
+    missing = sorted(plan.keys() - actual)
+    extra = sorted(actual - plan.keys())
+    require(
+        not (missing or extra),
+        f"staging directory: missing paths ({len(missing)}) {missing[:10]}, "
+        f"unexpected paths ({len(extra)}) {extra[:10]}",
+    )
+
+
 def verify_artifact_manifest(paths, evidence, scope, label, artifact_dir, staging_plan):
     manifest = read_json(paths["artifacts"])
     object_keys(manifest, {"scope", "artifacts"}, f"{label}/artifact manifest")
@@ -634,6 +667,35 @@ def verify_profile(root, repo, commit, profile, entry, policy, tree, artifact_di
     return None
 
 
+def verify_candidate_regression(path, scope, implementation, label):
+    record = read_json(path)
+    object_keys(record, {"scope", "commits", "suites"}, f"{label}/regression")
+    require(record["scope"] == scope, f"{label}/regression: scope mismatch")
+    require(record["commits"] == implementation, f"{label}/regression: implementation pin mismatch")
+    suites = record["suites"]
+    require(isinstance(suites, list) and bool(suites), f"{label}/regression: no test suites")
+    covered = set()
+    for row in suites:
+        object_keys(row, {"repository", "suite", "command", "passed", "failed", "skipped", "skip_reason"},
+                    f"{label}/regression suite")
+        repo = row["repository"]
+        require(isinstance(repo, str) and repo in implementation,
+                f"{label}/regression: suite must name an implementing repository")
+        for key in ("suite", "command"):
+            nonempty(row[key], f"{label}/regression {key}")
+        for key in ("passed", "failed", "skipped"):
+            require(type(row[key]) is int and row[key] >= 0,
+                    f"{label}/regression: invalid {key} count for {row['suite']}")
+        require(row["failed"] == 0 and row["passed"] > 0,
+                f"{label}/regression: unsuccessful or empty suite {row['suite']}")
+        if row["skipped"]:
+            nonempty(row["skip_reason"], f"{label}/regression skip reason for {row['suite']}")
+        else:
+            require(row["skip_reason"] is None, f"{label}/regression: skip reason without skips")
+        covered.add(repo)
+    require(covered == implementation.keys(), f"{label}/regression: missing implementing repository results")
+
+
 def verify_candidate(root, name, entry, repositories):
     object_keys(entry, {"decision", "reason", "evidence"}, name)
     nonempty(entry["reason"], f"{name}/reason")
@@ -659,7 +721,10 @@ def verify_candidate(root, name, entry, repositories):
         for repo, commit in implementation.items():
             require(repo in repositories and repositories[repo]["commit"] == commit,
                     f"{name}: implementation commit does not match the audit pin for {repo}")
+            require(repositories[repo]["classification"] == "active",
+                    f"{name}: implementation repository must be active: {repo}")
         require(checks["regression"] == "passed", f"{name}: regression has not passed")
+        verify_candidate_regression(paths["regression"], scope, implementation, name)
     return None
 
 
@@ -705,6 +770,8 @@ def verify(index_path, artifact_dir=None, staging_plan=None):
         blocker = verify_candidate(root, name, entry, repositories)
         if blocker:
             blockers.append(blocker)
+    if artifact_dir is not None:
+        verify_staging_directory(artifact_dir, staging_plan)
     return blockers
 
 
