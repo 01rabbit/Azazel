@@ -11,6 +11,10 @@ For 63 APKs the installed database includes a packaging commit. All 53 distinct 
 
 Five regular files occur under `usr/share/licenses/` in each image. They matched the five package-specific original COPYRIGHT files byte for byte in [nginx/pkg-oss 1.27.5-1](https://github.com/nginx/pkg-oss/tree/45a3cf7729d8fd7bc52c81e4c73b1a5abc5260fa/docs), including the distinct notice for the njs module. Each file maps to `docs/<package>.copyright` there. The [nginx 1.27.5 LICENSE](https://github.com/nginx/nginx/blob/6ac8b69f06bc10d5503f636da888fa70095b151c/LICENSE) and [njs 0.8.10 LICENSE](https://github.com/nginx/njs/blob/9d3e71ca656b920e3e63b0e647aca8e91669d29a/LICENSE) are distinct release documents. A matching packaging notice establishes notice identity only.
 
+## nginx.org APK provenance
+
+The [APK receipt](deception-oci-nginx-apks.tsv) records five nginx.org packages for each platform. The archived nginx.org Alpine 3.21 mainline APKs identify the matching name, version and architecture in their control metadata. For each APK, SHA-1 of its compressed control stream, encoded as Base64 with the `Q1` prefix, equals the installed control checksum. The RSA signature verifies over that compressed stream using each export's `etc/apk/keys/nginx_signing.rsa.pub`. SHA-256 of the compressed payload stream equals `datahash` in `.PKGINFO`. The whole-archive SHA-256, source URL and signing-key digest are recorded separately. The exact producer build revision and linkage to its complete source inputs remain open for all five packages on each platform.
+
 ## Source archive and recipe-input replay
 
 The [source-input ledger](deception-oci-source-inputs.tsv) lists all 72 files in the selected AOM, BusyBox and XZ APKBUILD checksum lists. Each source archive, local patch, configuration and packaging file listed there was retrieved and independently matched the recipe SHA-512. Re-acquire each file from its recorded URL and use its byte length and checksum to verify the transfer. The [source notice ledger](deception-oci-source-notices.tsv) records eight exact license or patent documents from the three verified archives. They establish the following review inputs:
@@ -38,4 +42,13 @@ Hash each notice directly with `tar -xOf "$arch.tar" "$path" | sha256sum` and co
 
 ## Open distribution work
 
-Other notice locations or original source trees may carry terms for the remaining software. Review the complete components, original grants, source and build materials, binary notice delivery and applicable copyleft conditions before either profile can be approved for redistribution. The APKBUILD comparison covers recipe bytes. For the other origins, source archives and recipe-referenced patches still require verification. Recipient delivery remains open for every origin. The five packaging notice matches do not by themselves identify a producer commit for those binary builds. Both profile decisions remain blocked.
+| Platform | Alpine inputs still to verify | nginx.org build linkage still to verify | Recipient delivery |
+| --- | --- | --- | --- |
+| linux/amd64 | 50 origins listed below, using the amd64 control checksums | All five packages in the x86_64 APK receipt | Open for all 68 packages |
+| linux/arm64 | 50 origins listed below, using the arm64 control checksums | All five packages in the aarch64 APK receipt | Open for all 68 packages |
+
+The open Alpine origin set is identical on both platforms. Each entry maps to the exact commit and recipe in the package ledger.
+
+`alpine-base`, `alpine-baselayout`, `alpine-keys`, `apk-tools`, `brotli`, `bzip2`, `c-ares`, `ca-certificates`, `curl`, `dav1d`, `expat`, `fontconfig`, `freetype`, `gd`, `geoip`, `gettext`, `libavif`, `libbsd`, `libedit`, `libgcrypt`, `libgpg-error`, `libice`, `libidn2`, `libjpeg-turbo`, `libmd`, `libpng`, `libpsl`, `libsm`, `libunistring`, `libwebp`, `libx11`, `libxau`, `libxcb`, `libxdmcp`, `libxext`, `libxml2`, `libxpm`, `libxslt`, `libxt`, `musl`, `ncurses`, `nghttp2`, `openssl`, `pax-utils`, `pcre2`, `tiff`, `tzdata`, `util-linux`, `zlib`, `zstd`.
+
+Both profile decisions remain blocked. Original-grant review, applicable complete corresponding source and build/installation material, and binary notice fulfillment remain open. Before closure, retain a recipient-side receipt for each exact platform manifest showing its release or delivery URL, retrieval of the applicable notice and source materials or documented offer, and the digests of the files actually received. The stopped exports establish what is present in the image. The upstream retrievals establish review inputs.

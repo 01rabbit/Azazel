@@ -314,9 +314,13 @@
           "architecture": "amd64",
           "disposition": "distribution",
           "evidence": {
+            "nginx_apk_provenance": {
+              "path": "evidence/planes/deception-oci-nginx-apks.tsv",
+              "sha256": "ac0037f891067635e902da2959494352ba236f7959e12cfe243d9830b4678546"
+            },
             "notice_replay": {
               "path": "evidence/planes/deception-oci-notices.md",
-              "sha256": "d037f203fa4350a74d6b8ea18b38d3f0c19ee000a3b63729dc91d0da640e7932"
+              "sha256": "ed586bee36f6a7a9d4f11eb558d5c52da819b1024e2fc0e8c1044c98f639d6c1"
             },
             "original_notice_hashes": {
               "path": "evidence/planes/deception-oci-source-notices.tsv",
@@ -346,9 +350,13 @@
           "architecture": "arm64",
           "disposition": "distribution",
           "evidence": {
+            "nginx_apk_provenance": {
+              "path": "evidence/planes/deception-oci-nginx-apks.tsv",
+              "sha256": "ac0037f891067635e902da2959494352ba236f7959e12cfe243d9830b4678546"
+            },
             "notice_replay": {
               "path": "evidence/planes/deception-oci-notices.md",
-              "sha256": "d037f203fa4350a74d6b8ea18b38d3f0c19ee000a3b63729dc91d0da640e7932"
+              "sha256": "ed586bee36f6a7a9d4f11eb558d5c52da819b1024e2fc0e8c1044c98f639d6c1"
             },
             "original_notice_hashes": {
               "path": "evidence/planes/deception-oci-source-notices.tsv",
