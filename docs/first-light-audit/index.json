@@ -484,7 +484,7 @@
             },
             "release-license-review": {
               "path": "evidence/fabric-release/README.md",
-              "sha256": "2f143c0e1c4810be584682af99ab216a8080fb05d7b8a68fd0d457eb41518037"
+              "sha256": "bb8b934b367673d45f7aaa72ef3189bbc3d164ef5bbbb7eb2dee4c12321694ad"
             },
             "review": {
               "path": "evidence/planes/README.md",
