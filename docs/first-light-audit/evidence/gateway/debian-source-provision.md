@@ -46,3 +46,45 @@ recipient can access them. This record supplies SHA-256 anchors and verified
 locations. It does not accompany any actual product shipment, and it omits
 the separate Debian Live ISO's boot data, firmware and distinct binary
 versions.
+
+## Offline check at the receiving end
+
+Select the reviewed profile and identify the binary archive received. Mount the
+corresponding source directories read-only. From this directory run the check
+below with the reviewed script, manifest and artifact pins. It reads each
+required source file and the binary volume without network access or writes.
+It accepts a source collection covering more than the selected profile.
+
+```sh
+python3 fetch-debian-prereqs-source.py debian-wifi-amd64 /media/source \
+  --verify-delivery /media/binary/gateway-prereqs-debian13-amd64-wifi.tar
+python3 fetch-debian-prereqs-source.py debian-uefi-amd64 /media/source \
+  --verify-delivery /media/binary/pilot-prereqs-uefi-amd64-v2.tar
+```
+
+A rehearsal against the retained binary archives and separately reconstructed
+local source directories verified 504 files for 157 Wi-Fi source versions and
+484 files for 151 UEFI source versions. The recipient records its own result,
+the selected volume digest from `reviewed-artifacts.sha256`, the approved
+conveyance mechanism and access to the accompanying notices. Actual recipient
+delivery and permission to distribute remain pending.
+
+## Debian Live supplementary installer pool
+
+For the Debian 13.8.0 amd64 Standard ISO pinned in the artifact list, 140
+installer-pool source versions were absent from the signed Standard source
+tar. The retained binary-to-source locator manifest (SHA-256
+`7b322a4b040ce7c999608b65a1376b9525ec48a614b18a2ec7d037a62d7925d5`)
+identified these versions in the signed Debian archive indexes. Internal
+acquisition and offline replay verified all 374 files, totaling 179,520,027
+bytes, against those index entries. To check this supplementary set, use a
+reviewed checkout and run the command from its preserved source directory:
+
+```sh
+sha256sum --strict --check /path/to/evidence/gateway/debian-live-extra-source.sha256
+```
+
+The checksum list identifies the exact relative filenames within each source
+version directory. Remaining ISO review includes firmware and microcode
+distribution grants, installer-only payloads, EFI and BIOS correspondence,
+recipient source delivery and notices.
