@@ -131,6 +131,46 @@ with no symlinks or other file types. An empty plan permits an absent or
 empty staging directory. Integrity can run without external artifacts. Readiness is blocked while staged bytes
 are missing. The verifier performs no network retrieval.
 
+### Stage the MIO wheel for a protected-main run
+
+The manual **First Light delivery staging** workflow reproduces today's only
+staged file from the public, immutable MIO source with the pinned Nexus
+builder and hash-locked build backend. It checks the rebuilt directory
+against the complete reviewed inventory, including byte length and SHA-256.
+The indexed receipt retains the separately verified private bundle's original
+provenance. The workflow never retrieves that bundle. An expanded or changed
+staging plan requires an updated producer before using this route.
+
+Dispatch `first-light-stage.yml` on protected `main` with the merged audit
+PR number (`review_pr`) and the reviewed merge SHA (`audit_commit`). Default
+dispatches and PR checks only rebuild and verify the wheel. Keep the
+`FIRST_LIGHT_PUBLICATION_COMMIT` repository variable unset during hosted
+validation. After the reviewed merge, dispatch with `publish=false` and
+confirm the exact protected-main review check and the rebuild passed, the
+publish step skipped, and the run has no artifacts. Dispatch the blocking
+audit on the same reviewed commit with this dry run's ID and an unrelated
+artifact ID. Verify the selection is refused before download. Test a rerun
+of the dry run and verify the audit rejects the resulting run attempt.
+
+Publication requires separate owner authorization for the exact current
+protected-main SHA via `FIRST_LIGHT_PUBLICATION_COMMIT`, plus an explicit
+`publish=true` on a fresh dispatch. Its summary records the immutable
+`artifact_id`, producing `artifact_run`, and commit. Use both IDs with
+the same PR and SHA in `first-light-audit.yml` before the 30-day expiry.
+The release check verifies that the original attempt completed successfully
+and the publish step succeeded before it checks artifact identity and expiry.
+Run IDs with a later attempt are rejected because artifact metadata does not
+identify the attempt that created them. Use a fresh dispatch for retries.
+The existing local private handoff remains available. Release readiness
+verifies the downloaded bytes again and retains all substantive blockers.
+
+For a local rehearsal with Python 3 and venv, run
+`bash dev/first-light-83/rebuild-staged-mio.sh NEXUS_CHECKOUT NEW_DIRECTORY`
+with the Nexus checkout at `00739e750ca5746864042a5f9cfdc8d7170f9482`.
+It archives the pinned builder source and uses a temporary build directory.
+Use a Python linked to classic zlib, as in the Ubuntu 24.04 runner:
+zlib-ng compression can change the wheel digest.
+
 The distribution SBOM's `documentDescribes` must contain exactly the
 artifact package IDs. Each root package `name` and `SHA256` checksum match
 the delivery manifest. Every SPDX package and file must be reachable from
