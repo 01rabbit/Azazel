@@ -1,0 +1,34 @@
+Successful GCC cc1/cc1plus/lto-wrapper/lto1 executions: 0
+GCC liblto_plugin.so openat requests: 0
+Final link executables:
+/usr/bin/cc
+  inputs: 17 Rust codegen units, 31 Rust archives
+  -fuse-ld=lld True
+  -plugin False
+  -lgcc_s True
+/usr/libexec/gcc/x86_64-linux-gnu/14/collect2
+  inputs: 17 Rust codegen units, 31 Rust archives
+  -fuse-ld=lld True
+  -plugin True
+  -lgcc_s True
+<rust-toolchain>/lib/rustlib/x86_64-unknown-linux-gnu/bin/gcc-ld/ld.lld
+  inputs: 17 Rust codegen units, 31 Rust archives
+  -fuse-ld=lld False
+  -plugin True
+  -lgcc_s True
+<rust-toolchain>/lib/rustlib/x86_64-unknown-linux-gnu/bin/rust-lld
+  inputs: 17 Rust codegen units, 31 Rust archives
+  -fuse-ld=lld False
+  -plugin True
+  -lgcc_s True
+Selected successful native link opens:
+788632 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = 4
+788632 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = 4
+788632 openat(AT_FDCWD, "/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o", O_RDONLY|O_CLOEXEC) = 4
+788632 openat(AT_FDCWD, "/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o", O_RDONLY|O_CLOEXEC) = 4
+788632 openat(AT_FDCWD, "/usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o", O_RDONLY|O_CLOEXEC) = 4
+788632 openat(AT_FDCWD, "/usr/lib/gcc/x86_64-linux-gnu/14/libgcc_s.so", O_RDONLY|O_CLOEXEC) = 4
+788632 openat(AT_FDCWD, "/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = 4
+788632 openat(AT_FDCWD, "/usr/lib/gcc/x86_64-linux-gnu/14/libgcc.a", O_RDONLY|O_CLOEXEC) = 4
+788632 openat(AT_FDCWD, "/usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o", O_RDONLY|O_CLOEXEC) = 4
+788632 openat(AT_FDCWD, "/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o", O_RDONLY|O_CLOEXEC) = 4

@@ -1,0 +1,65 @@
+{
+  "edge_sha256": "f43c861ab6a226f8277cbb5142ab5d6a4d4eaf78ba35e57dba51257c2fd0d833",
+  "health": {
+    "capabilities": [
+      "gateway_observation_v1"
+    ],
+    "capture_service": {
+      "live_origin": "outcome-live-origin/v1",
+      "lock_file": "core-instance.lock",
+      "lock_scope": "release-state-directory",
+      "private_fd": true,
+      "schema_version": "azazel-edge-core/capture-service/v1"
+    },
+    "checks": [
+      {
+        "detail": "AZAZEL_DEFENSE_ENFORCE=false",
+        "name": "enforcement_disabled",
+        "ok": true
+      },
+      {
+        "detail": "AZAZEL_DEFENSE_DRY_RUN=true",
+        "name": "dry_run",
+        "ok": true
+      },
+      {
+        "detail": "AZAZEL_DEFENSE_ENFORCE_LEVEL=advisory",
+        "name": "advisory_level",
+        "ok": true
+      },
+      {
+        "detail": "AZAZEL_DEFENSE_ALLOW_HIGH_IMPACT_AUTO=false",
+        "name": "high_impact_auto_disabled",
+        "ok": true
+      },
+      {
+        "detail": "redirect_policy_source=env_honeypot_fallback",
+        "name": "redirect_policy_not_enforcing",
+        "ok": true
+      }
+    ],
+    "contract": "azazel-edge-core/health/v1",
+    "native_apparmor": {
+      "early_transition": true,
+      "enforced_profile": null,
+      "schema_version": "azazel-edge-core/native-apparmor/v1",
+      "sealed_memfd": true
+    },
+    "observe_only": true,
+    "status": "healthy",
+    "version": "0.2.0"
+  },
+  "health_json_equal": true,
+  "libc_modified_sha256": "f97bb53d7bf67ac3208431277af1dbaf59861ac97bbcec325f30167fef5d358b",
+  "libc_original_sha256": "cc7377e8816cefadbb4ee083f5387f67a4a883d90bc273160842a6ac075af662",
+  "libgcc_sha256": "30c61ab012a4241bed033725a09b61f5fdd3bb7df95ee852d0b096520524c7af",
+  "loader_sha256": "8642358c60bdf4579911381070c69cc7b1a447809b73d483ce799c4421609d21",
+  "modified_banner_byte_file_offset": 1745196,
+  "modified_banner_executed": true,
+  "modified_libc_initialization_observed": true,
+  "private_library_resolution_verified": true,
+  "scope": "offline isolated one-shot Edge health probe with a compatible libc banner modification",
+  "socket_control": "socket refused with EPERM",
+  "volume_sha256": "750609bea877031f05edc7f91bdff6200f5c95bccd248ce26188ad14dcf6b65b",
+  "wrapper_sha256": "8c965735eceb1631a9097af9bd8344e05a8e338e3347b46ef961cd5b52be00eb"
+}

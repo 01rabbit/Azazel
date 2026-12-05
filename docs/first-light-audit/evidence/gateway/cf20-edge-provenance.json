@@ -1,0 +1,552 @@
+{
+  "additional_product_attributions": [
+    {
+      "association": "Translation source pin in exact crate README",
+      "id": "SPDXRef-Crate-unsafe-libyaml",
+      "path": "attributions/libyaml-translated-original-MIT.txt",
+      "sha256": "c40112449f254b9753045925248313e9270efa36d226b22d82d4cc6c43c57f29",
+      "size": 1101,
+      "source": "https://raw.githubusercontent.com/yaml/libyaml/2c891fc7a770e8ba2fec34fc6b545c672beb37e6/License"
+    },
+    {
+      "association": "Verbatim leading license and copyright lines from the exact crate source file",
+      "id": "SPDXRef-Crate-ryu",
+      "path": "attributions/ryu-original-source-notice.txt",
+      "sha256": "38aca07361bafa69c3dd5b4def312bb9edeee1c76b5ff05cc117ce3c4c29cc6b",
+      "size": 791,
+      "source_member": "src/d2s.rs",
+      "source_member_sha256": "f2612785ebe510c935b979dc5f66f6b8c818ca8a4cf0364ce1fe1d41fea39592"
+    },
+    {
+      "association": "Verbatim leading license and copyright lines from the exact crate source file",
+      "id": "SPDXRef-Crate-serde_json",
+      "path": "attributions/serde_json-original-source-notice.txt",
+      "sha256": "ddbaefc9dbe71a63a5393938c28d6015430957c7d94b4a39a41e1dcf594a5640",
+      "size": 538,
+      "source_member": "src/lexical/mod.rs",
+      "source_member_sha256": "ace2ccea2cd541f019a84b9eeb3b9ecd88daf6bccbe9edf0eac00b62704f47c4"
+    }
+  ],
+  "edge_payload_sha256": "79dd1eb07ec71ad1f731cad62f33209e66bc235ae50666ae1b3c8bedc4e8189c",
+  "edge_source_commit": "01bd24e6a64287efe76e2fe10723243efd422e65",
+  "other_original_rust_grants": [
+    {
+      "path": "rust-original/library/compiler-builtins/LICENSE.txt",
+      "sha256": "ab6eec6caf0fa5775e411c7a8bc6a45c4ef2956b0980b157ab74fc5cd62a928b",
+      "size": 15078,
+      "source": "https://raw.githubusercontent.com/rust-lang/rust/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/compiler-builtins/LICENSE.txt"
+    },
+    {
+      "path": "rust-original/LICENSE-MIT",
+      "sha256": "b71bd43a069ca0641a9ecfe585ca7b3c53b5cc1608f8b68321168698e28b5ea1",
+      "size": 1068,
+      "source": "https://raw.githubusercontent.com/rust-lang/rust/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/LICENSE-MIT"
+    },
+    {
+      "path": "rust-original/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "size": 9723,
+      "source": "https://raw.githubusercontent.com/rust-lang/rust/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/LICENSE-APACHE"
+    }
+  ],
+  "paired_license_wrapper_sha256": "efc7da563e2fd745c3caa3424d2fcb1d9f188121c0982829da8f6318b92455da",
+  "product_cargo_mapping": {
+    "path": "product-crate-mapping.json",
+    "sha256": "81f456830b953f6bb38b81202934539217e0111bf10f38ab613dba284ecac119",
+    "size": 13468
+  },
+  "receipt_state": "prepared for recipient conveyance; receipt not confirmed",
+  "rust_library_cargo_lock_sha256": "45e36114b9fbeb1a778c470ea4e3a6e31b9ac2029de0d9a7077abac757ec0b29",
+  "rust_primary_notice": {
+    "installed_original_component": "rustc-1.100.1-x86_64-unknown-linux-gnu",
+    "notes": "Wrapper bytes equal installed toolchain notice. In-tree and overlapping third-party grants remain part of the original wrapper.",
+    "path_in_original_wrapper": "rust/COPYRIGHT-library.html",
+    "sha256": "626556344c12679d7cab2c1aa2ce80de01937b62c2c88c62f0650a469be18799"
+  },
+  "rust_source_commit": "20ddd01716a87c0fcf06ae4752d85a4abc15bcdf",
+  "rust_standard_component": {
+    "actual_size": 31378852,
+    "component_members_matching_local_build_toolchain": {
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/libaddr2line-8a038b7c45db2de3.rlib": {
+        "sha256": "651a8e8f6e3722bcd446f846796fac94d4b3f2b3a3489d5144b578d17ca692a8",
+        "size": 28858
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/libadler2-a392137aa95cb54e.rlib": {
+        "sha256": "33167e882c196bce148b4e2984ad7a806927cbaee555160e3c42d9f63f2f4cac",
+        "size": 10620
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/liballoc-9bca7f26d7d58ece.rlib": {
+        "sha256": "d759d7422fa1554fab209f020d042b277762e2169ed529223b5145040ded4af4",
+        "size": 958246
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/libcfg_if-3f78c2c1d6f4bf9b.rlib": {
+        "sha256": "167c9736097ef05e7d87377cf173dfdc1e2c9a3ca1584c1da0758bee028821d2",
+        "size": 5346
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/libcompiler_builtins-71eea97a2e2810b5.rlib": {
+        "sha256": "91f4eb062199762529cab2fec35f96aec37f177a0219864af6fcc562cec67d03",
+        "size": 5070780
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/libcore-66dcf66899dde14b.rlib": {
+        "sha256": "923e613cc41ae167ce2f41edc4716611794432f9dbc4b3e87098379cdf11a2a2",
+        "size": 3033060
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/libgetopts-ad97aad354e90368.rlib": {
+        "sha256": "12100533e9b9e3766b1987fe367adb0aa736aa57ec01f5df71dee941fbb39752",
+        "size": 749828
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/libgimli-f25cf4fe518f4ef1.rlib": {
+        "sha256": "9aa57e7a76b78fa8026d8f7c877ede987f1f7656f182d4e4c02762dd0839f1c7",
+        "size": 1060078
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/libhashbrown-0c4ccf5e6051bbdf.rlib": {
+        "sha256": "67a33e3c3c39fe9960407930b14f94931babc77e415cf2d5e90a02de644674a9",
+        "size": 42632
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/liblibc-c019e9cc1f859970.rlib": {
+        "sha256": "9395556ee0119baca7ac668b2a4edd1ea7e1aef7508bdc92cc70732ff4063b85",
+        "size": 32706
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/libmemchr-1fec00c701673c1f.rlib": {
+        "sha256": "5ce86cd52d003a316b2174e8816a0dd4b407f202f666251342e54239e137af2c",
+        "size": 425130
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/libminiz_oxide-36f9af426a2a3c5c.rlib": {
+        "sha256": "7007ac06af48abb3dc89ca8b97b948313c8cc396264064ebe6743020e19211f0",
+        "size": 111270
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/libobject-4bcd85facf037eba.rlib": {
+        "sha256": "2b92af6fa504f036eebc630e0187e0a7ab0001ff7857e260ec1a8b3b3364665d",
+        "size": 274692
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/libpanic_abort-7e084dd062acb0fb.rlib": {
+        "sha256": "ab914c7822d4b8c955757c8dc0591d480337e74bd34a85b464f1c9dd36b18e29",
+        "size": 11468
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/libpanic_unwind-072a34c08bc12667.rlib": {
+        "sha256": "4d2d63c6cb80f26c2e8fc8f6a4fe9b5097fe87611e493d1c32f348d4ada07250",
+        "size": 33534
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/libproc_macro-9b74a56f63680e72.rlib": {
+        "sha256": "c8e224cd20fee32afb54bb8e04c057e3c83e9a65b7165f273af8100da58ae7af",
+        "size": 4510648
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/libprofiler_builtins-0445b9764f02e7ac.rlib": {
+        "sha256": "13765fe04613f3189ae72f8d05a7f14268a7a8c1a7c4963445d2edfeb71ef2b1",
+        "size": 499960
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/librustc_demangle-2dc77173c5a00d1a.rlib": {
+        "sha256": "864c121069618a5d0f86eb7c9b05221afd00df23a1deb26c6feafbcc3f6e82af",
+        "size": 241974
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/librustc_literal_escaper-3aee4e3dcfa64e30.rlib": {
+        "sha256": "fbcf28afbfced995aa8b229b5596e41774be33aaa62cf9779fd622f37b4ccb47",
+        "size": 5504
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/librustc_std_workspace_alloc-0f74389fd2281667.rlib": {
+        "sha256": "31059dead9618ba62f362363abfe69efdef6a47ed816ab47ebed9f30689cda59",
+        "size": 5552
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/librustc_std_workspace_core-cf0c0bcf0b147c19.rlib": {
+        "sha256": "d5caeb7f16061f5231efabe5a3cd3e94b4e2430dabb0572056481ec6a1ad9de9",
+        "size": 5534
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/librustc_std_workspace_std-acbc523479159843.rlib": {
+        "sha256": "450a5f5410f2cfd268773ea9e89d0ce694f90c7820173b250acbf15dae23e6e5",
+        "size": 5532
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/libstd-4bd8b0308e1f99f0.rlib": {
+        "sha256": "e7ce4fda3165b9bf611dd0660bfdee235045c5aa9b257617e7077a8a2b9ea709",
+        "size": 12267168
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/libstd_detect-b61a9821b16fd66e.rlib": {
+        "sha256": "cf73de188a5d1cb7b8c0baeddeaa1b83e96f373a43810f373441585ab22c9916",
+        "size": 69282
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/libsysroot-2448c4be99c3d33b.rlib": {
+        "sha256": "160101e53d592b51365164cf946d25e74e4089a504516ffe9954db974eb92ba8",
+        "size": 5372
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/libtest-03dc096dc6b78668.rlib": {
+        "sha256": "024e1b2fb77f57aa3ce2dbe41733e5238a18b9ad9120177de71474f78e565cd1",
+        "size": 7319078
+      },
+      "lib/rustlib/x86_64-unknown-linux-gnu/lib/libunwind-fab0de4ea00c3e56.rlib": {
+        "sha256": "fa667b2bc2c392550786e6b5d35fc7cb40c8481934f0ad9cb5df26394c320a90",
+        "size": 5354
+      }
+    },
+    "expected_sha256": "27c6ff8ce7d6a968dc98c74e0c214a92a1e7b61d7c2b027189040bc649a4bdc1",
+    "target": "x86_64-unknown-linux-gnu",
+    "url": "https://static.rust-lang.org/dist/rust-std-1.100.1-x86_64-unknown-linux-gnu.tar.xz",
+    "version": "1.100.1"
+  },
+  "schema": "azazel-edge-rust-notice-addendum/v1",
+  "shipped_elf": {
+    "observed_symbol_examples": {
+      "addr2line": {
+        "direct_symbol_count": 5,
+        "examples": [
+          "0000000000136240 t addr2line::line::render_file::<gimli::read::endian_slice::EndianSlice<gimli::endianity::LittleEndian>>",
+          "0000000000136540 t addr2line::function::name_entry::<gimli::read::endian_slice::EndianSlice<gimli::endianity::LittleEndian>>",
+          "0000000000136970 t addr2line::function::name_attr::<gimli::read::endian_slice::EndianSlice<gimli::endianity::LittleEndian>>"
+        ]
+      },
+      "adler2": {
+        "direct_symbol_count": 0,
+        "examples": []
+      },
+      "cfg_if": {
+        "direct_symbol_count": 0,
+        "examples": []
+      },
+      "compiler_builtins": {
+        "direct_symbol_count": 0,
+        "examples": []
+      },
+      "foldhash": {
+        "direct_symbol_count": 0,
+        "examples": []
+      },
+      "gimli": {
+        "direct_symbol_count": 4,
+        "examples": [
+          "00000000001372e0 t gimli::read::line::parse_file_v5::<gimli::read::endian_slice::EndianSlice<gimli::endianity::LittleEndian>>",
+          "00000000001375f0 t gimli::read::line::parse_attribute::<gimli::read::endian_slice::EndianSlice<gimli::endianity::LittleEndian>>",
+          "0000000000137ea0 t gimli::read::line::parse_directory_v5::<gimli::read::endian_slice::EndianSlice<gimli::endianity::LittleEndian>>"
+        ]
+      },
+      "hashbrown": {
+        "direct_symbol_count": 0,
+        "examples": []
+      },
+      "libc": {
+        "direct_symbol_count": 0,
+        "examples": []
+      },
+      "memchr": {
+        "direct_symbol_count": 11,
+        "examples": [
+          "000000000018a150 D memchr::arch::x86_64::memchr::memrchr_raw::FN",
+          "0000000000127d30 T memchr::arch::x86_64::memchr::memrchr_raw::detect",
+          "0000000000127d90 t memchr::arch::x86_64::memchr::memrchr_raw::find_avx2"
+        ]
+      },
+      "miniz_oxide": {
+        "direct_symbol_count": 6,
+        "examples": [
+          "000000000016ffe4 T miniz_oxide::inflate::core::decompress",
+          "000000000017000e t miniz_oxide::inflate::core::apply_match",
+          "000000000017015c t miniz_oxide::inflate::core::decompress_fast"
+        ]
+      },
+      "object": {
+        "direct_symbol_count": 0,
+        "examples": []
+      },
+      "panic_unwind": {
+        "direct_symbol_count": 2,
+        "examples": [
+          "000000000002e9a1 r panic_unwind::imp::CANARY",
+          "0000000000168030 t panic_unwind::imp::panic::exception_cleanup"
+        ]
+      },
+      "rustc_demangle": {
+        "direct_symbol_count": 3,
+        "examples": [
+          "000000000016b067 T rustc_demangle::try_demangle",
+          "000000000016b0bc T rustc_demangle::demangle",
+          "000000000016de4e t rustc_demangle::v0::basic_type"
+        ]
+      },
+      "rustc_literal_escaper": {
+        "direct_symbol_count": 0,
+        "examples": []
+      },
+      "std": {
+        "direct_symbol_count": 158,
+        "examples": [
+          "00000000000edb60 t std::fs::remove_file::<std::path::PathBuf>",
+          "00000000000edbc0 t std::fs::metadata::<alloc::string::String>",
+          "0000000000133db0 t std::rt::handle_rt_panic::<isize>"
+        ]
+      }
+    },
+    "scope_limit": "Positive symbols corroborate linked code. Source lock and target rlib inventory conservatively cover inlined or unsymbolized inputs; a zero count is not absence proof.",
+    "sha256": "f43c861ab6a226f8277cbb5142ab5d6a4d4eaf78ba35e57dba51257c2fd0d833"
+  },
+  "supplemented_rust_standard_inputs": [
+    {
+      "crate": "addr2line",
+      "crate_sha256": "e567177890eb1617b1f774005b66b26b2377afd138a2ca37aae7d8f0c81429d4",
+      "crate_source": "https://static.crates.io/crates/addr2line/addr2line-0.27.1.crate",
+      "declared_license": "Apache-2.0 OR MIT",
+      "id": "SPDXRef-RustStd-addr2line",
+      "license_file": null,
+      "texts": [
+        {
+          "path": "notices/addr2line-0.27.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "size": 10847
+        },
+        {
+          "path": "notices/addr2line-0.27.1/LICENSE-MIT",
+          "sha256": "e99d88d232bf57d70f0fb87f6b496d44b6653f99f8a63d250a54c61ea4bcde40",
+          "size": 1069
+        }
+      ],
+      "version": "0.27.1"
+    },
+    {
+      "crate": "adler2",
+      "crate_sha256": "320119579fcad9c21884f5c4861d16174d0e06250625266f50fe6898340abefa",
+      "crate_source": "https://static.crates.io/crates/adler2/adler2-2.0.1.crate",
+      "declared_license": "0BSD OR MIT OR Apache-2.0",
+      "id": "SPDXRef-RustStd-adler2",
+      "license_file": null,
+      "texts": [
+        {
+          "path": "notices/adler2-2.0.1/LICENSE-0BSD",
+          "sha256": "861399f8c21c042b110517e76dc6b63a2b334276c8cf17412fc3c8908ca8dc17",
+          "size": 665
+        },
+        {
+          "path": "notices/adler2-2.0.1/LICENSE-APACHE",
+          "sha256": "8ada45cd9f843acf64e4722ae262c622a2b3b3007c7310ef36ac1061a30f6adb",
+          "size": 10860
+        },
+        {
+          "path": "notices/adler2-2.0.1/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+          "size": 1023
+        }
+      ],
+      "version": "2.0.1"
+    },
+    {
+      "crate": "cfg-if",
+      "crate_sha256": "9330f8b2ff13f34540b44e946ef35111825727b38d33286ef986142615121801",
+      "crate_source": "https://static.crates.io/crates/cfg-if/cfg-if-1.0.4.crate",
+      "declared_license": "MIT OR Apache-2.0",
+      "id": "SPDXRef-RustStd-cfg-if",
+      "license_file": null,
+      "texts": [
+        {
+          "path": "notices/cfg-if-1.0.4/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "size": 10847
+        },
+        {
+          "path": "notices/cfg-if-1.0.4/LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397",
+          "size": 1057
+        }
+      ],
+      "version": "1.0.4"
+    },
+    {
+      "crate": "foldhash",
+      "crate_sha256": "77ce24cb58228fbb8aa041425bb1050850ac19177686ea6e0f41a70416f56fdb",
+      "crate_source": "https://static.crates.io/crates/foldhash/foldhash-0.2.0.crate",
+      "declared_license": "Zlib",
+      "id": "SPDXRef-RustStd-foldhash",
+      "license_file": null,
+      "texts": [
+        {
+          "path": "notices/foldhash-0.2.0/LICENSE",
+          "sha256": "b1181a40b2a7b25cf66fd01481713bc1005df082c53ef73e851e55071b102744",
+          "size": 856
+        }
+      ],
+      "version": "0.2.0"
+    },
+    {
+      "crate": "gimli",
+      "crate_sha256": "1033caf0b349c518623b5396bfb2cf0bddf44f0306d543a250e5743297aafd10",
+      "crate_source": "https://static.crates.io/crates/gimli/gimli-0.34.0.crate",
+      "declared_license": "MIT OR Apache-2.0",
+      "id": "SPDXRef-RustStd-gimli",
+      "license_file": null,
+      "texts": [
+        {
+          "path": "notices/gimli-0.34.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "size": 10847
+        },
+        {
+          "path": "notices/gimli-0.34.0/LICENSE-MIT",
+          "sha256": "7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0",
+          "size": 1071
+        }
+      ],
+      "version": "0.34.0"
+    },
+    {
+      "crate": "hashbrown",
+      "crate_sha256": "ed5909b6e89a2db4456e54cd5f673791d7eca6732202bbf2a9cc504fe2f9b84a",
+      "crate_source": "https://static.crates.io/crates/hashbrown/hashbrown-0.17.1.crate",
+      "declared_license": "MIT OR Apache-2.0",
+      "id": "SPDXRef-RustStd-hashbrown",
+      "license_file": null,
+      "texts": [
+        {
+          "path": "notices/hashbrown-0.17.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "size": 10847
+        },
+        {
+          "path": "notices/hashbrown-0.17.1/LICENSE-MIT",
+          "sha256": "ff8f68cb076caf8cefe7a6430d4ac086ce6af2ca8ce2c4e5a2004d4552ef52a2",
+          "size": 1060
+        }
+      ],
+      "version": "0.17.1"
+    },
+    {
+      "crate": "libc",
+      "crate_sha256": "3eaf3ede3fee6db1a4c2ee091bf8a8b4dccdc6d17f656fb07896ee72867612f2",
+      "crate_source": "https://static.crates.io/crates/libc/libc-0.2.189.crate",
+      "declared_license": "MIT OR Apache-2.0",
+      "id": "SPDXRef-RustStd-libc",
+      "license_file": null,
+      "texts": [
+        {
+          "path": "notices/libc-0.2.189/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+          "size": 9723
+        },
+        {
+          "path": "notices/libc-0.2.189/LICENSE-MIT",
+          "sha256": "123a331b5dbf04c30097fa43b8f858bc85df671fe776de498d01f3d6b7c1f69e",
+          "size": 1066
+        }
+      ],
+      "version": "0.2.189"
+    },
+    {
+      "crate": "memchr",
+      "crate_sha256": "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98",
+      "crate_source": "https://static.crates.io/crates/memchr/memchr-2.8.3.crate",
+      "declared_license": "Unlicense OR MIT",
+      "id": "SPDXRef-RustStd-memchr",
+      "license_file": null,
+      "texts": [
+        {
+          "path": "notices/memchr-2.8.3/COPYING",
+          "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f",
+          "size": 126
+        },
+        {
+          "path": "notices/memchr-2.8.3/LICENSE-MIT",
+          "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f",
+          "size": 1081
+        },
+        {
+          "path": "notices/memchr-2.8.3/UNLICENSE",
+          "sha256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c",
+          "size": 1211
+        }
+      ],
+      "version": "2.8.3"
+    },
+    {
+      "crate": "miniz_oxide",
+      "crate_sha256": "b63fbc4a50860e98e7b2aa7804ded1db5cbc3aff9193adaff57a6931bf7c4b4c",
+      "crate_source": "https://static.crates.io/crates/miniz_oxide/miniz_oxide-0.9.1.crate",
+      "declared_license": "MIT OR Zlib OR Apache-2.0",
+      "id": "SPDXRef-RustStd-miniz_oxide",
+      "license_file": null,
+      "texts": [
+        {
+          "path": "notices/miniz_oxide-0.9.1/LICENSE",
+          "sha256": "4108245a1f2df9d4e94df8abed5b4ba0759bb2f9b40a6b939f1be141077ae50b",
+          "size": 1213
+        },
+        {
+          "path": "notices/miniz_oxide-0.9.1/LICENSE-APACHE.md",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+          "size": 10174
+        },
+        {
+          "path": "notices/miniz_oxide-0.9.1/LICENSE-MIT.md",
+          "sha256": "799e9ca9d179295ef372f25d3769cdda7d25bb2668add6a6a1e22d1e4c678b8d",
+          "size": 1212
+        },
+        {
+          "path": "notices/miniz_oxide-0.9.1/LICENSE-ZLIB.md",
+          "sha256": "0a54e647fe54104658b5e563c04c6f9edf251710e47bce692e0bd990a4ddaa39",
+          "size": 984
+        }
+      ],
+      "version": "0.9.1"
+    },
+    {
+      "crate": "object",
+      "crate_sha256": "2e5a6c098c7a3b6547378093f5cc30bc54fd361ce711e05293a5cc589562739b",
+      "crate_source": "https://static.crates.io/crates/object/object-0.39.1.crate",
+      "declared_license": "Apache-2.0 OR MIT",
+      "id": "SPDXRef-RustStd-object",
+      "license_file": null,
+      "texts": [
+        {
+          "path": "notices/object-0.39.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "size": 10847
+        },
+        {
+          "path": "notices/object-0.39.1/LICENSE-MIT",
+          "sha256": "0b74dfa0bcee5c420c6b7f67b4b2658f9ab8388c97b8e733975f2cecbdd668a6",
+          "size": 1064
+        }
+      ],
+      "version": "0.39.1"
+    },
+    {
+      "crate": "rustc-demangle",
+      "crate_sha256": "b74b56ffa8bb2830709a538c2cbcae9aa062db0d2a42563bfb09bdaae44020eb",
+      "crate_source": "https://static.crates.io/crates/rustc-demangle/rustc-demangle-0.1.28.crate",
+      "declared_license": "MIT/Apache-2.0",
+      "id": "SPDXRef-RustStd-rustc-demangle",
+      "license_file": null,
+      "texts": [
+        {
+          "path": "notices/rustc-demangle-0.1.28/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "size": 10847
+        },
+        {
+          "path": "notices/rustc-demangle-0.1.28/LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397",
+          "size": 1057
+        }
+      ],
+      "version": "0.1.28"
+    },
+    {
+      "crate": "rustc-literal-escaper",
+      "crate_sha256": "bfe6f213fb658c8fb95baabd5420393438cf5a98d707f5dd701d9197c705f71e",
+      "crate_source": "https://static.crates.io/crates/rustc-literal-escaper/rustc-literal-escaper-0.0.8.crate",
+      "declared_license": "Apache-2.0 OR MIT",
+      "id": "SPDXRef-RustStd-rustc-literal-escaper",
+      "license_file": null,
+      "texts": [
+        {
+          "path": "notices/rustc-literal-escaper-0.0.8/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+          "size": 9723
+        },
+        {
+          "path": "notices/rustc-literal-escaper-0.0.8/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+          "size": 1023
+        }
+      ],
+      "version": "0.0.8"
+    }
+  ],
+  "system_library_notice": {
+    "path": "cf20-edge-system-library-notice.txt",
+    "sha256": "628e669a96325ad39ba9c6322270a692dfc6855ebd1819cd3b00e68edb0cc1c5",
+    "size": 1862
+  }
+}

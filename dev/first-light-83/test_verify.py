@@ -549,6 +549,28 @@ class VerifierTests(unittest.TestCase):
         with self.assertRaisesRegex(verify.InvalidEvidence, "unexpected keys.*artifact_source"):
             self.verify()
 
+    def test_blocked_profile_checks_required_artifact_producer_source(self):
+        profile_policy = self.policy["Azazel-Edge"]["profiles"]["amd64"] = dict(self.profile_spec)
+        producer = {"repository": "Azazel-MIO", "commit": self.commit, "tree": self.source_tree}
+        profile_policy.update({"artifact_source": producer, "artifact_source_inventory": True})
+        with self.assertRaisesRegex(verify.InvalidEvidence, "missing artifact producer source SBOM"):
+            self.verify()
+
+        canonical = self.index["repositories"]["Azazel-MIO"]["profiles"]["amd64"]["evidence"]["source"]
+        self.profile["evidence"]["artifact_source_inventory"] = canonical
+        with self.assertRaisesRegex(verify.InvalidEvidence, "artifact producer source SBOM must use canonical path"):
+            self.verify()
+
+        producer_path = f"evidence/source/Azazel-MIO-{self.commit}.spdx.json.gz"
+        (self.root / producer_path).write_bytes((self.root / canonical["path"]).read_bytes())
+        self.refresh_source_manifest()
+        self.profile["evidence"]["artifact_source_inventory"] = dict(canonical, path=producer_path)
+        self.assertTrue(any(item.startswith("Azazel-Edge/") for item in self.verify()))
+
+        producer["tree"] = "d" * 40
+        with self.assertRaisesRegex(verify.InvalidEvidence, "artifact producer.*tree"):
+            self.verify()
+
     def test_distribution_manifest_must_list_artifacts(self):
         self.accept_profile()
         self.replace_verified_artifact("artifacts", "distribution.json",

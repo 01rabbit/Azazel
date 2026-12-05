@@ -1,0 +1,38 @@
+CF-20 Edge amd64 — system library notice for the recipient
+
+The azazel-edge-core executable built from Edge revision
+01bd24e6a64287efe76e2fe10723243efd422e65 uses the GNU C Library (glibc)
+and its runtime loader. The library is covered by the GNU Lesser General
+Public License. The applicable original source notices identify LGPL
+version 2.1 or later for the startup and loader code. The Debian package
+includes additional file-specific terms. Read the full package notice.
+
+The Edge application also uses the separately installed GCC unwinding
+library libgcc_s.so.1. The relevant GCC runtime source carries GPL
+version 3 or later with the GCC Runtime Library Exception, version 3.1.
+The first-party Edge application is licensed under MIT. Each library's
+own license and notices continue to apply. LGPL 2.1 section 6 addresses
+modification of the work for the customer's own use and reverse
+engineering for debugging such modifications.
+
+Where to find the licenses and corresponding source in your received ZIP
+
+  notices/usr/share/common-licenses/LGPL-2.1
+  notices/usr/share/common-licenses/GPL-3
+  notices/usr/share/doc/libc6/copyright
+  notices/usr/share/doc/gcc-14-base/copyright
+  source/glibc@2.41-12+deb13u5/
+  source/gcc-14@14.2.0-19/
+
+The GCC package copyright includes the exception text. Both source
+directories contain the Debian source control file, original source
+archive and Debian changes. The Edge release wrapper contains a separate
+license archive for the Edge application and its bundled Rust material.
+
+Keep this notice alongside the Edge release wrapper, detached signature,
+and supplied license texts and sources when handing over this candidate.
+
+Edge wrapper SHA-256
+8c965735eceb1631a9097af9bd8344e05a8e338e3347b46ef961cd5b52be00eb
+Original owner receipt ZIP SHA-256
+dcdaa48f85b8c7e826d4ea17e748c970e9d4d7b21fba4a382922ba5882996fa3

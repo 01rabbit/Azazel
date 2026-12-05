@@ -1,0 +1,7 @@
+5:             2fc              2fc       20     4         /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o:(.note.ABI-tag)
+3834:           37ed8            37ed8       2c     1         /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o:(.eh_frame+0x0)
+4435:           53680            53680       22    16         /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o:(.text)
+8573:          1812f8           1812f8       12     4         /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o:(.init)
+8575:          18130a           18130a        5     1         /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o:(.init)
+8577:          181310           181310        4     4         /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o:(.fini)
+8579:          181314           181314        5     1         /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o:(.fini)

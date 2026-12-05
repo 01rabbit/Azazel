@@ -66,6 +66,12 @@
     "profiles": {
       "edge-core-amd64": {
         "architecture": "amd64",
+        "artifact_source": {
+          "commit": "01bd24e6a64287efe76e2fe10723243efd422e65",
+          "repository": "Azazel-Edge",
+          "tree": "9cf21f5cc6a974686c744ae1d47a44e992e3541b"
+        },
+        "artifact_source_inventory": true,
         "disposition": "distribution"
       },
       "edge-core-arm64": {

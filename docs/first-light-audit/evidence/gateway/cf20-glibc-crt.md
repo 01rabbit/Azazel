@@ -1,0 +1,19 @@
+# Glibc startup objects in the nominated CF-20 Edge executable
+
+**Finding.** The byte-identical link replay maps the retained glibc startup code and ABI note to source files with the file-specific LGPL-2.1-or-later linking permission. The build used `libc6-dev:amd64 2.41-12+deb13u4`. The nominated Wi-Fi delivery's shared `libc6` runtime is `2.41-12+deb13u5` and has its own LGPL delivery conditions. [Nominated artifact](https://github.com/01rabbit/Azazel/blob/main/docs/first-light-audit/evidence/gateway/cf20-wifi-nomination.json) · [Runtime review](https://github.com/01rabbit/Azazel/blob/main/docs/first-light-audit/evidence/gateway/cf20-edge-native-terms.md)
+
+The three installed `/usr/lib/x86_64-linux-gnu/` objects matched the Debian Snapshot development-package members byte for byte. That package's SHA-256 is `1fda734dabcd80b77266a09ab62b0f1e3e16d8091db62899890b2200745632a2`. The retained Trixie `InRelease` verified with `sqv` and the Debian archive keyring. Its `main/source/Sources.xz` SHA-256 is `b449439c113900c8607c1005f7a1ec0704d0f3b7376ba312b2150c79e4e4e06c`. The index's exact u4 source stanza pins the following files. The Debian patch headers in the u4 source archive show no modifications to the five startup source paths below or the `csu/Makefile` rule that identifies the three `Scrt1.o` inputs. This associates the archived inputs with the reviewed source and recipe. No independent recompilation of the Debian development package was performed. [Debian Snapshot package](https://snapshot.debian.org/package/glibc/2.41-12%2Bdeb13u4/) · [Development archive](https://snapshot.debian.org/file/f3859a3c0528bb85c746a18270793b295d2c80dc)
+
+| Source input | SHA-256 |
+| --- | --- |
+| `glibc_2.41-12+deb13u4.dsc` | `0915324aa646bb99abfaa9aa6ecb734b30babd28454a3e51f3152912370fbd3e` |
+| `glibc_2.41.orig.tar.xz` | `f24aa441021121a79266f0d75242706cab8843a47901fefe74527491807f1998` |
+| `glibc_2.41-12+deb13u4.debian.tar.xz` | `dda4153511bfd543502d18e5bc9323110996fe9c531f14ae3fad6eb17f027c7d` |
+
+| Exact link input | SHA-256 | Upstream source and SHA-256 |
+| --- | --- | --- |
+| `Scrt1.o` | `4ca31259aee8415b60fe566c00cecfa5858f1103296b8043f175ccf2489f00ec` | `sysdeps/x86_64/start.S` `b7da99f854538a38e13da5c24cfdd977fcfbd2588606ccf14b03c50b9f457cd4`, `csu/abi-note.c` `c5b98042215d1ee55d7263c48037c4127aa4f2c6950c410251bf61212257dc40`, `csu/init.c` `a06cd917584e309bf39f6f7a6158519e60a35e6ff8b3e96df8308d170c908f33` |
+| `crti.o` | `78acef26a7007f5320c98633376f2903e33895e694fbc2b91d189b38addbca8a` | `sysdeps/x86_64/crti.S` `2f1d46e561994731aeefb897fb4e3f18dcf1f6cce99c6045185651e46669248d` |
+| `crtn.o` | `121f2a5f12b13471dd8c7dabe3ff334df08540c270564d1a2b3c47ecbd8d3101` | `sysdeps/x86_64/crtn.S` `7a8784a30733bb9ee726e8877f79d6ac8193632f80d14adfeaf44daf854e33d0` |
+
+All three assembly files and `csu/abi-note.c` explicitly permit linking the compiled version with other programs and distributing those programs without restriction arising from use of the file. `csu/init.c` uses LGPL-2.1-or-later without that exception. Its sole `_IO_stdin_used` datum occupies a four-byte `.rodata.cst4` input section in `Scrt1.o`. The LLD map from a replay that matched the nominated wrapper byte for byte retains `Scrt1.o`'s `.text`, `.eh_frame` and `.note.ABI-tag` plus the `.init` and `.fini` fragments of `crti.o` and `crtn.o`. The `.rodata.cst4` input does not appear in the retained map, and the final ELF lacks `_IO_stdin_used`. This supports applying the exception to the observed startup contribution. Preserve the exact LGPL text and startup source evidence. The analysis concerns the linked executable and leaves delivery of the separately conveyed shared library, the applicable recipient terms and fulfillment evidence open. [Exact link-map excerpt](cf20-glibc-crt-link-map.txt) · [LGPL 2.1](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html)
