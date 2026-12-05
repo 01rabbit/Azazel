@@ -3,6 +3,8 @@
 eef588e633e25960da21dd3626a0401c9c4c8b4573daa03035cad45b1ba04c74  ./debian-live-boot-installer-receipt.json.gz
 a84bc2412ed53023bead81f8a15fe22a2b9eaa2a0c16739a6473eeb6e563f6cd  ./debian-live-boot-installer.md
 e77d0673d3b15701afe052b4cc33ee81705ef4b539e0e9a6f94c2e25b69a3220  ./debian-live-extra-source.sha256
+ae2873f0aa6f2075c262d47bcc36a68d433f5f816d4d76454235a940a2f71f41  ./debian-live-firmware-nonfree-receipt.json.gz
+5b25bbcadaf05d456cdfe949ad446c4a8061840f8a638f338f2237a38ade75b1  ./debian-live-firmware-nonfree.md
 23e3a9524b698e0f5385b0b2bdbd105e51b8fab76227aa3863d8e5a228c5a37f  ./debian-live-original-grants.json.gz
 98d1781c18dffbd9571c6b5b0fd25861545739120e24de95f02f77da34113d8b  ./debian-live-original-grants.md
 5ed90bfbdecbf703f97e8d6fce4e1d2ddfe4b8b7bc07a487f37bcc96780fe25b  ./debian-prereqs-corresponding-source.json
