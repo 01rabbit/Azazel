@@ -551,7 +551,7 @@
               "sha256": "cc22f9c44602f0c6b9821d5019f0af98c15493e5a04292f01e9a23eb055124f9"
             }
           },
-          "reason": "The 16 release ZIP/TAR pairs match canonical tagged files. Resolve the TBD terms of v0.1.0–v0.4.0 and the provenance and grants of the bundled artwork before redistribution.",
+          "reason": "The 16 release ZIP/TAR pairs match canonical tagged files. Resolve the TBD terms of v0.1.0\u2013v0.4.0 and the provenance and grants of the bundled artwork before redistribution.",
           "status": "blocked"
         }
       }
@@ -854,6 +854,14 @@
           "architecture": "amd64",
           "disposition": "distribution",
           "evidence": {
+            "firmware-grant-receipt": {
+              "path": "evidence/gateway/debian-live-original-grants.json.gz",
+              "sha256": "857b461b5186d154120078ffd0bd6571484422d1da272cad9e968ed2ae625747"
+            },
+            "firmware-grant-review": {
+              "path": "evidence/gateway/debian-live-original-grants.md",
+              "sha256": "413f39580d4479299f121052968457c2976f42c985df4c3e1f21f7ca4c4cf67c"
+            },
             "review": {
               "path": "evidence/gateway/README.md",
               "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
@@ -867,7 +875,7 @@
               "sha256": "32968373321f0f46546e9ac3469805ace04584ae03e82435b63df0d8c2be418c"
             }
           },
-          "reason": "Reconcile the Debian Live installation medium's source, firmware, installer and bootloader obligations.",
+          "reason": "Verify the remaining firmware grants, Intel microcode packaging correspondence, installer and bootloader inputs, and authorized source and notice delivery.",
           "status": "blocked"
         },
         "nexus-gateway-cp313": {
