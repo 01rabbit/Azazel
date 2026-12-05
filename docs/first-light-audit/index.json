@@ -870,6 +870,14 @@
           "architecture": "amd64",
           "disposition": "distribution",
           "evidence": {
+            "boot-installer-receipt": {
+              "path": "evidence/gateway/debian-live-boot-installer-receipt.json.gz",
+              "sha256": "eef588e633e25960da21dd3626a0401c9c4c8b4573daa03035cad45b1ba04c74"
+            },
+            "boot-installer-review": {
+              "path": "evidence/gateway/debian-live-boot-installer.md",
+              "sha256": "a84bc2412ed53023bead81f8a15fe22a2b9eaa2a0c16739a6473eeb6e563f6cd"
+            },
             "firmware-grant-receipt": {
               "path": "evidence/gateway/debian-live-original-grants.json.gz",
               "sha256": "23e3a9524b698e0f5385b0b2bdbd105e51b8fab76227aa3863d8e5a228c5a37f"
@@ -891,7 +899,7 @@
               "sha256": "32968373321f0f46546e9ac3469805ace04584ae03e82435b63df0d8c2be418c"
             }
           },
-          "reason": "Verify the remaining firmware grants, installer and bootloader inputs, and authorized source and notice delivery.",
+          "reason": "Verify the remaining firmware grants and generated installer package correspondence, and record authorized source and notice delivery.",
           "status": "blocked"
         },
         "nexus-gateway-cp313": {
