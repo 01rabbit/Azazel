@@ -506,6 +506,18 @@
           "architecture": "linux-amd64-arm64",
           "disposition": "source-only",
           "evidence": {
+            "libffi-notice": {
+              "path": "evidence/fabric-dev/libffi-LICENSE.txt",
+              "sha256": "67894089811f93fca47a76f85e017da6f8582d4ba0905963c6e0f1ad6df7a195"
+            },
+            "native-build-review": {
+              "path": "evidence/fabric-dev/native-build-review.md",
+              "sha256": "c1632d45f5f652fcb5f982012d24fa59cff027d9ab4799d9a8b00fc9a231b014"
+            },
+            "native-linkage": {
+              "path": "evidence/fabric-dev/native-linkage.json.gz",
+              "sha256": "14573a5f28891883ed951d1eca0af93615b8f44895023dc5fee3e626ea3c1069"
+            },
             "python-dev-replay": {
               "path": "evidence/fabric-dev/python-distributions.json.gz",
               "sha256": "0f168c2837cc7389d8caac027266c602ce8f2254c8da0feb054aa8081a9d325f"
@@ -523,7 +535,7 @@
               "sha256": "cc22f9c44602f0c6b9821d5019f0af98c15493e5a04292f01e9a23eb055124f9"
             }
           },
-          "reason": "Resolved six Python development/extra wheel sets and matched notice files to upstream sdists. Close linked native and vendored component attribution, runner/build inputs and redistribution obligations.",
+          "reason": "Reviewed six wheel sets, native linkage, original crate grant files and hosted-run metadata. Verified local CFFI notice staging. Resolve final recipient conveyance, remaining native/toolchain grants and immutable build scope.",
           "status": "blocked"
         },
         "fabric-nexus-wheel": {
@@ -538,6 +550,14 @@
               "path": "evidence/planes/consumer-closure/fabric-wheel-byte-receipt.json",
               "sha256": "8cb3c9c4781c9bc0d329fb66f58e9b58169959af2638a511da3177a4f8152d6e"
             },
+            "native-build-review": {
+              "path": "evidence/fabric-dev/native-build-review.md",
+              "sha256": "c1632d45f5f652fcb5f982012d24fa59cff027d9ab4799d9a8b00fc9a231b014"
+            },
+            "native-linkage": {
+              "path": "evidence/fabric-dev/native-linkage.json.gz",
+              "sha256": "14573a5f28891883ed951d1eca0af93615b8f44895023dc5fee3e626ea3c1069"
+            },
             "review": {
               "path": "evidence/planes/README.md",
               "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
@@ -547,7 +567,7 @@
               "sha256": "cc22f9c44602f0c6b9821d5019f0af98c15493e5a04292f01e9a23eb055124f9"
             }
           },
-          "reason": "Pinned amd64 wheel and build-backend license files match producer sources. Review license obligations, native runtime and final-candidate distribution.",
+          "reason": "Pinned wheel and build-backend license files match producer sources. Native linkage is recorded for both locks. Resolve remaining runtime obligations and exact candidate distribution.",
           "status": "blocked"
         },
         "fabric-release": {
