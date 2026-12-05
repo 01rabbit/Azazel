@@ -1,0 +1,133 @@
+{
+  "scope": "Retained Nexus amd64 software handoff archives and exact product main verification",
+  "bundle_payloads": [
+    {
+      "archive": "azazel-nexus-offline-amd64-rc-0a6a7c0.tar.gz",
+      "archive_sha256": "61a0511b374d13cf24965a09a5273ac8f36caf2a853e95d2a57f4830fc65ac79",
+      "nexus_source_commit": "0a6a7c0bffbc67d10344b7c34352c6df61788333",
+      "manifest_sha256": "39a624a6d3d2faac29258a7a807ce4e1553a9f29332bd038ff1207605534a658",
+      "manifest_slots": {
+        "deb": "empty",
+        "edge-package": "empty",
+        "knowledge": "empty",
+        "model": "empty"
+      },
+      "verified_entries_by_kind": {
+        "source": 300,
+        "wheel": 11
+      },
+      "wheel_distributions": [
+        "annotated-types",
+        "azazel-fabric",
+        "azazel-mio",
+        "azazel-nexus",
+        "azazel-nexus-runtime",
+        "dbus-next",
+        "pydantic",
+        "pydantic-core",
+        "pyyaml",
+        "typing-extensions",
+        "typing-inspection"
+      ]
+    },
+    {
+      "archive": "nexus-preissuer-no-edge.tar.gz",
+      "archive_sha256": "f38c52360c4ec4e738dc14a87ed0a2bb58cc593e50bc0d578b979dcd9b3f5c3c",
+      "nexus_source_commit": "6bce0c644ebe71e0c448db64e1fcc902cebd8932",
+      "manifest_sha256": "511e56c61d65d85a09991dd02479ef654ebfda2c64cc50ab731accf356ef819d",
+      "manifest_slots": {
+        "deb": "empty",
+        "edge-package": "empty",
+        "knowledge": "empty",
+        "model": "empty"
+      },
+      "verified_entries_by_kind": {
+        "source": 309,
+        "wheel": 11
+      },
+      "wheel_distributions": [
+        "annotated-types",
+        "azazel-fabric",
+        "azazel-mio",
+        "azazel-nexus",
+        "azazel-nexus-runtime",
+        "dbus-next",
+        "pydantic",
+        "pydantic-core",
+        "pyyaml",
+        "typing-extensions",
+        "typing-inspection"
+      ]
+    }
+  ],
+  "source_archives": [
+    {
+      "repository": "Azazel-Boot",
+      "commit": "96d47a1997e534cbecab1a9f1a105d854c9d77b5",
+      "tree": "4294f274fc62ebed74d2c3ea2740628b6df432f3",
+      "source_archive_download": "https://codeload.github.com/01rabbit/Azazel-Boot/tar.gz/96d47a1997e534cbecab1a9f1a105d854c9d77b5",
+      "observed_archive_sha256": "9e595bd8d97e79182e1e32267f96e9d2c4ae92e84cb8cd7cef4a5b5d34bae7ff",
+      "git_blobs_verified": 30,
+      "root_license_sha256": "1a74a002cb7bd960142ef0c17b8433ba4d48a95eb8cc8a6db8f19d268e5c8033"
+    },
+    {
+      "repository": "Azazel-Knowledge",
+      "commit": "9740013c56459c2fae6008555e70d8ddea523165",
+      "tree": "f7068526d4a4e57153eb47fbcdb85c5a203032ca",
+      "source_archive_download": "https://codeload.github.com/01rabbit/Azazel-Knowledge/tar.gz/9740013c56459c2fae6008555e70d8ddea523165",
+      "observed_archive_sha256": "9a6f7660c895dc5ce0e76db0568824df0e4d3f9bc2db93e56cfe9a7362bb639d",
+      "git_blobs_verified": 329,
+      "root_license_sha256": "8bbad5af60a9333dbffdd3e4a4fc6e76b0d72088ddf851a1d07d219aee16860d",
+      "attack_fixture": {
+        "path": "tests/fixtures/attack-enterprise-20.1-extract.json",
+        "sha256": "337568a03d0b822f8132e5e7fc2dd237c857c0d1d1db85c12de8056cd7ede6a1",
+        "source_commit": "a8db2f52eb933c9c99060c123e088b3326d3a607",
+        "source_license_sha256": "738144f7fb054722a4ef9d3367c51710341dc12fc574c6ac3a41daaaecd8bf5e",
+        "techniques": 706
+      }
+    }
+  ],
+  "boot_ci": {
+    "run_id": 47471309414,
+    "uploaded_artifact_count": 0,
+    "package_jobs": [
+      {
+        "job_id": 145520267913,
+        "cpython": "3.11.18",
+        "passed": 14
+      },
+      {
+        "job_id": 145520267971,
+        "cpython": "3.12.16",
+        "passed": 14
+      }
+    ]
+  },
+  "knowledge_compose_smoke": {
+    "run_id": 47476941942,
+    "artifacts": [
+      {
+        "artifact_id": 15914720157,
+        "zip_sha256": "84df0fb71f4074ea76fbb48f8463ff279acc95200b522be45133132706492920",
+        "platform": "linux/amd64",
+        "image_config_digest": "sha256:175ac13a8fa5d2cccdcd27cb62f4c1ee9b83c5aff55d44904bc81e1e314c7ee2",
+        "fabric_commit": "397fcce7a87ca7ab1a5e84bc196c44d70c404907",
+        "python_inventory_sha256": "9c4009364e17033c93b236e16db3903301d7a7227dbb7b305ad8cbc007c3c8dc",
+        "python_package_count": 25,
+        "debian_inventory_sha256": "eb83c16a86b53c33daa9fb4166b77198bda424252c199bfabd1a11628e86308b",
+        "debian_package_count": 89
+      },
+      {
+        "artifact_id": 15914004247,
+        "zip_sha256": "42ec8e0240076a37d7b73e13fcdb795bf287542e0c9ada9eb10881862abb32b6",
+        "platform": "linux/arm64",
+        "image_config_digest": "sha256:aabf59db3b3a55ee1f8e7a30f66beec1abe41cefb2cb9695d0404a8aa8b041c9",
+        "fabric_commit": "397fcce7a87ca7ab1a5e84bc196c44d70c404907",
+        "python_inventory_sha256": "85d99a1dd71c82f4ff300d29c5dd7c7ddd006e6b1e5140ef162fafe715bb06e2",
+        "python_package_count": 25,
+        "debian_inventory_sha256": "a9e9aa8eecf97593f771353e048b8f07f4aa400bfc76207afcdb1704bd4e146e",
+        "debian_package_count": 89
+      }
+    ]
+  }
+}
