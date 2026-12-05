@@ -9,4 +9,4 @@ Focus: shelter SOC/NOC, Vector aggregation, Mattermost notifier, nftables/tc tem
 
 See also: [Products Index](../products/README.md) | [Naming Convention](../specs/naming.md)
 
-![Azazel-Edge Prototype](../assets/images/azazel-pi-prototype.jpg)
+The predecessor repository retains the historical [Azazel-Pi project record](https://github.com/01rabbit/Azazel-Pi/tree/f1e71caeb1dac267f21b4bf82b53401998a2b6d4).

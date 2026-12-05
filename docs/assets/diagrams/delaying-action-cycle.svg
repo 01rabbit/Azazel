@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 152" role="img" aria-labelledby="title desc">
+  <title id="title">Delaying action cycle</title>
+  <desc id="desc">Observe, score, delay, redirect when needed, then reassess. Reassessment feeds the next observation.</desc>
+  <rect width="720" height="152" rx="12" fill="#101923"/>
+  <g fill="#223347" stroke="#83bcf0" stroke-width="2">
+    <rect x="18" y="28" width="112" height="48" rx="8"/>
+    <rect x="161" y="28" width="112" height="48" rx="8"/>
+    <rect x="304" y="28" width="112" height="48" rx="8"/>
+    <rect x="447" y="28" width="112" height="48" rx="8"/>
+    <rect x="590" y="28" width="112" height="48" rx="8"/>
+  </g>
+  <g fill="none" stroke="#83bcf0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M131 52h24m-7-6 7 6-7 6m126-6h24m-7-6 7 6-7 6m126-6h24m-7-6 7 6-7 6m126-6h24m-7-6 7 6-7 6"/>
+    <path d="M646 76v43H74V82m-6 7 6-7 6 7"/>
+  </g>
+  <g fill="#f3f7fa" font-family="sans-serif" font-size="17" text-anchor="middle">
+    <text x="74" y="58">Observe</text>
+    <text x="217" y="58">Score</text>
+    <text x="360" y="58">Delay</text>
+    <text x="503" y="48">Redirect</text>
+    <text x="503" y="66" font-size="13">when needed</text>
+    <text x="646" y="58">Reassess</text>
+  </g>
+</svg>

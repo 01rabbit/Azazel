@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 202" role="img" aria-labelledby="title desc">
+  <title id="title">Defensive gateway boundary</title>
+  <desc id="desc">Traffic reaches the defensive gateway. Admitted traffic continues to the protected system. A bounded decoy path can absorb hostile interaction.</desc>
+  <rect width="720" height="202" rx="12" fill="#101923"/>
+  <g fill="#223347" stroke="#83bcf0" stroke-width="2">
+    <rect x="20" y="32" width="180" height="52" rx="8"/>
+    <rect x="270" y="32" width="180" height="52" rx="8"/>
+    <rect x="520" y="32" width="180" height="52" rx="8"/>
+    <rect x="270" y="130" width="180" height="52" rx="8"/>
+  </g>
+  <g fill="none" stroke="#83bcf0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M201 58h64m-8-7 8 7-8 7m194-7h64m-8-7 8 7-8 7"/>
+    <path d="M360 85v40m-7-8 7 8 7-8" stroke-dasharray="6 5"/>
+  </g>
+  <g fill="#f3f7fa" font-family="sans-serif" font-size="18" text-anchor="middle">
+    <text x="110" y="65">Incoming traffic</text>
+    <text x="360" y="65">Defensive gateway</text>
+    <text x="610" y="65">Protected system</text>
+    <text x="360" y="163">Bounded decoy path</text>
+  </g>
+</svg>
