@@ -16,12 +16,12 @@ Actions retained the bundle manifest and digest. The outer archive and native Ne
 
 ## Replay
 
-Acquire the Actions ZIP and its artifact metadata, the exact lock at `46f29d11`, and the two wheel directories from the internal `candidate-84c53b7` handoff. Run from the Azazel repository root with Python and GNU binutils available.
+Acquire the Actions ZIP and its artifact metadata, the exact lock at `46f29d11`, and the two wheel directories from the internal `candidate-84c53b7` handoff. The replay requires the reviewed repository, run, artifact, source commit and ZIP digest. Run from the Azazel repository root with Python and GNU binutils available, and compare the output with the committed receipt.
 
 ```sh
 gh api repos/01rabbit/Azazel-Nexus/actions/artifacts/15914348400 > artifact.json
 gh api repos/01rabbit/Azazel-Nexus/actions/artifacts/15914348400/zip > evidence.zip
 python3 dev/first-light-83/nexus_arm64_receipt.py evidence.zip artifact.json \
-  46f29d11fc9b4d472bf30a6ed1adf1909621c2d3 requirements-aarch64-cp313.lock \
+  requirements-aarch64-cp313.lock \
   candidate-84c53b7/arm64-lab-dependencies candidate-84c53b7/wheelhouse
 ```
