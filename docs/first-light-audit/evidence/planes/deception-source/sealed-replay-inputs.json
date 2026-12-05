@@ -1,0 +1,99 @@
+{
+  "canonical_payload_bytes": 3656,
+  "canonical_payload_sha256": "baca710857669a1901afaf18f32c44f7b0d18a913c11dad6030a40aa8785de53",
+  "environment": {
+    "bundled_pip": "25.0.1",
+    "bundled_pip_sha256": "777083f2a18ee8a892a0e23f768ad78205d2e3425b6223b0c3ba8a49b2d80f30",
+    "implementation": "cpython",
+    "machine": "x86_64",
+    "python": "3.12.14",
+    "system": "Linux"
+  },
+  "source_date_epoch": 1786731856,
+  "source_package_path": "examples/packages/municipal-linux-v1/package.yaml",
+  "source_package_sha256": "6c8e8865f0e9833670fc5d4f6c7a760ec28da703127efe0550cc576cea53a96e",
+  "sources": [
+    {
+      "bytes": 95292,
+      "commit": "d7699c51d1969701fcdde36f6e8dbfa456f2b3de",
+      "filename": "Azazel-Deception-d7699c51d1969701fcdde36f6e8dbfa456f2b3de.tar.gz",
+      "project": "azazel-deception",
+      "sha256": "00441fd4f1197c28deb76c83adaaf4c0499b924267b8b19acae75736163161f4",
+      "url": "https://codeload.github.com/01rabbit/Azazel-Deception/tar.gz/d7699c51d1969701fcdde36f6e8dbfa456f2b3de"
+    },
+    {
+      "bytes": 1031890,
+      "commit": "68301c9be41d817cf4f9384d49b7909c46620f63",
+      "filename": "Azazel-Fabric-v0.5.0.tar.gz",
+      "project": "azazel-fabric",
+      "sha256": "55c47c37f22965a00c94522ff0637be86232a2a163363f590379803f0ef041d1",
+      "url": "https://codeload.github.com/01rabbit/Azazel-Fabric/tar.gz/refs/tags/v0.5.0"
+    }
+  ],
+  "wheels": [
+    {
+      "bytes": 13427,
+      "filename": "annotated_types-0.8.0-py3-none-any.whl",
+      "project": "annotated-types",
+      "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+      "url": "https://files.pythonhosted.org/packages/99/91/8acff4f5e50511b911bbccb72b8628a49c68ce14148cd9f6431094859a90/annotated_types-0.8.0-py3-none-any.whl",
+      "version": "0.8.0"
+    },
+    {
+      "bytes": 463580,
+      "filename": "pydantic-2.12.5-py3-none-any.whl",
+      "project": "pydantic",
+      "sha256": "e561593fccf61e8a20fc46dfc2dfe075b8be7d0188df33f221ad1f0139180f9d",
+      "url": "https://files.pythonhosted.org/packages/5a/87/b70ad306ebb6f9b585f114d0ac2137d792b48be34d732d60e597c2f8465a/pydantic-2.12.5-py3-none-any.whl",
+      "version": "2.12.5"
+    },
+    {
+      "bytes": 2075366,
+      "filename": "pydantic_core-2.41.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "project": "pydantic-core",
+      "sha256": "eceb81a8d74f9267ef4081e246ffd6d129da5d87e37a77c9bde550cb04870c1c",
+      "url": "https://files.pythonhosted.org/packages/0d/76/941cc9f73529988688a665a5c0ecff1112b3d95ab48f81db5f7606f522d3/pydantic_core-2.41.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "version": "2.41.5"
+    },
+    {
+      "bytes": 807870,
+      "filename": "pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "project": "PyYAML",
+      "sha256": "ba1cc08a7ccde2d2ec775841541641e4548226580ab850948cbfda66a1befcdc",
+      "url": "https://files.pythonhosted.org/packages/8b/9d/b3589d3877982d4f2329302ef98a8026e7f4443c765c46cfecc8858c6b4b/pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "version": "6.0.3"
+    },
+    {
+      "bytes": 1201486,
+      "filename": "setuptools-80.9.0-py3-none-any.whl",
+      "project": "setuptools",
+      "sha256": "062d34222ad13e0cc312a4c02d73f059e86a4acbfbdea8f8f76b28c99f306922",
+      "url": "https://files.pythonhosted.org/packages/a3/dc/17031897dae0efacfea57dfd3a82fdd2a2aeb58e0ff71b77b87e44edc772/setuptools-80.9.0-py3-none-any.whl",
+      "version": "80.9.0"
+    },
+    {
+      "bytes": 45571,
+      "filename": "typing_extensions-4.16.0-py3-none-any.whl",
+      "project": "typing-extensions",
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+      "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+      "version": "4.16.0"
+    },
+    {
+      "bytes": 14874,
+      "filename": "typing_inspection-0.4.5-py3-none-any.whl",
+      "project": "typing-inspection",
+      "sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39",
+      "url": "https://files.pythonhosted.org/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl",
+      "version": "0.4.5"
+    },
+    {
+      "bytes": 72494,
+      "filename": "wheel-0.45.1-py3-none-any.whl",
+      "project": "wheel",
+      "sha256": "708e7481cc80179af0e556bbf0cc00b8444c7321e2700b8d8580231d13017248",
+      "url": "https://files.pythonhosted.org/packages/0b/2c/87f3254fd8ffd29e4c02732eee68a83a1d3c346ae39bc6822dcbcb697f2b/wheel-0.45.1-py3-none-any.whl",
+      "version": "0.45.1"
+    }
+  ]
+}

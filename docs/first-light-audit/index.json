@@ -304,7 +304,7 @@
             },
             "review": {
               "path": "evidence/planes/deception-source/README.md",
-              "sha256": "966d818dda42f366e2a75fd63ed3d4070ff20040a588db0ff9cdea85f3eb4b49"
+              "sha256": "f33cb4e15ddfc0c75127a718d795f1309e42eb8ff492befefbed8f0271d1a604"
             },
             "source": {
               "path": "evidence/source/Azazel-Deception.spdx.json.gz",
@@ -406,20 +406,48 @@
           "architecture": "all",
           "disposition": "source-only",
           "evidence": {
+            "build_input_replay": {
+              "path": "evidence/planes/deception-source/sealed-build-inputs.json",
+              "sha256": "09b9cf32f16996fffb6cda8fcf487a66d833f8c548d903c316b9be843ac2517b"
+            },
+            "canonical_replay_inputs": {
+              "path": "evidence/planes/deception-source/sealed-replay-inputs.json",
+              "sha256": "722f4e64baa61bf72a0b92742baa7dded9448d6b2085f3b63d387593c6d51091"
+            },
+            "grant_deception_mit": {
+              "path": "evidence/planes/deception-source/original-deception-LICENSE.txt",
+              "sha256": "ca184a24d1c1717ebf4e3af24c9c9c844a567ae969f3801209e09b2202fee23b"
+            },
+            "licenses": {
+              "path": "evidence/planes/deception-source/sealed-license-findings.json",
+              "sha256": "a07f364e10c9cf64e9a9dfcd9bd076888ded11e961b21784360e511bc8385f9e"
+            },
+            "obligations": {
+              "path": "evidence/planes/deception-source/sealed-obligation-findings.json",
+              "sha256": "845803fbc5fb8e1470238660a79281e6548b386580594002011868ea9c4da7f7"
+            },
+            "proof_licensed_source": {
+              "path": "evidence/planes/deception-source/sealed-archive-proof.json",
+              "sha256": "dd4768cadffc69c945b925d7ea3fbc901a94952284d0ffd8654bd6a50d32c142"
+            },
             "replay": {
               "path": "evidence/planes/deception-source/sealed-reference.json",
               "sha256": "f86512084d2026dab987b1137bccd566ef732839c2faa9c32705ae1b7970eed7"
             },
             "review": {
               "path": "evidence/planes/deception-source/README.md",
-              "sha256": "966d818dda42f366e2a75fd63ed3d4070ff20040a588db0ff9cdea85f3eb4b49"
+              "sha256": "f33cb4e15ddfc0c75127a718d795f1309e42eb8ff492befefbed8f0271d1a604"
+            },
+            "sbom": {
+              "path": "evidence/planes/deception-source/sealed-source.spdx.json",
+              "sha256": "05dcc9086eec3f7b448a71e2044ee15fa349471cb48fa4bf61967eca7ca6453f"
             },
             "source": {
               "path": "evidence/source/Azazel-Deception.spdx.json.gz",
               "sha256": "baa4a68bcdf0a23d3ef51c7b40349f836c7622a625ede1a5ba8714cfd19e5c62"
             }
           },
-          "reason": "Accept the signed reference source scope and review its original grant, source deliverable and build inputs.",
+          "reason": "The public source and grant are verified. Obtain accepted build-input evidence and scope review for the sealed reference.",
           "status": "blocked"
         }
       }

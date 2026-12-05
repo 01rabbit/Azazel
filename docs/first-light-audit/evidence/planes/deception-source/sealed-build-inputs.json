@@ -1,0 +1,62 @@
+{
+  "hosted_evidence": {
+    "attestation_resolved_dependencies": "Git source revision only",
+    "checked_run_ids": [
+      31828480886,
+      31768603854,
+      31747929127,
+      31715537641,
+      31660034975
+    ],
+    "job_id": 94858273117,
+    "job_log_http_status": 410,
+    "retained_actions_artifacts": 0,
+    "run_logs_http_status": 410,
+    "unverified": [
+      "exact hosted runner image",
+      "resolved Action revisions",
+      "installed Python patch version",
+      "pip and dependency files used by the signed run"
+    ]
+  },
+  "independent_replay": {
+    "canonical_sha256": "baca710857669a1901afaf18f32c44f7b0d18a913c11dad6030a40aa8785de53",
+    "fabric_source_archive_sha256": "55c47c37f22965a00c94522ff0637be86232a2a163363f590379803f0ef041d1",
+    "fabric_source_license_sha256": "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b",
+    "matches_audit_pin_replay_and_hosted_signed_subject": true,
+    "python": "CPython 3.12.14 x86_64",
+    "selected_local_distributions": {
+      "PyYAML": "6.0.3",
+      "annotated-types": "0.8.0",
+      "azazel-deception": "0.2.0.dev0",
+      "azazel-fabric": "0.5.0",
+      "pydantic": "2.12.5",
+      "pydantic_core": "2.41.5",
+      "setuptools": "80.9.0",
+      "typing-inspection": "0.4.5",
+      "typing_extensions": "4.16.0",
+      "wheel": "0.45.1"
+    }
+  },
+  "signed_producer": "d7699c51d1969701fcdde36f6e8dbfa456f2b3de",
+  "workflow_declares": {
+    "actions": [
+      "actions/checkout@v4",
+      "actions/setup-python@v5",
+      "actions/attest@v4",
+      "actions/upload-artifact@v4"
+    ],
+    "fabric_commit": "68301c9be41d817cf4f9384d49b7909c46620f63",
+    "fabric_version": "0.5.0",
+    "install": "pip install -e .[dev]",
+    "other_requirements": [
+      "PyYAML>=6.0",
+      "pytest>=8.0",
+      "setuptools>=68"
+    ],
+    "pip": "upgrade without version constraint",
+    "python": "3.12",
+    "runner": "ubuntu-24.04"
+  },
+  "workflow_sha256": "c64f04c26b12d784453c7524c4234b66606d205623d1c6f436ed3ea9355993e3"
+}
