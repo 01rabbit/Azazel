@@ -486,6 +486,14 @@
               "path": "evidence/tagged-archives.json",
               "sha256": "70a08e5c3614422a95181f4100ad559fe4ed1de0c9c2d9564c67fde037ad889c"
             },
+            "release-archive-replay": {
+              "path": "evidence/fabric-release/archives.json",
+              "sha256": "526bc2f185545e02473ed7af5948327142f1f9d2e682c0c7313696da10cc5098"
+            },
+            "release-license-review": {
+              "path": "evidence/fabric-release/README.md",
+              "sha256": "bb8b934b367673d45f7aaa72ef3189bbc3d164ef5bbbb7eb2dee4c12321694ad"
+            },
             "review": {
               "path": "evidence/planes/README.md",
               "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
@@ -495,7 +503,7 @@
               "sha256": "cc22f9c44602f0c6b9821d5019f0af98c15493e5a04292f01e9a23eb055124f9"
             }
           },
-          "reason": "Validate release contents, complete build provenance and original notices.",
+          "reason": "The 16 release ZIP/TAR pairs match canonical tagged files. Resolve the TBD terms of v0.1.0–v0.4.0 and the provenance and grants of the bundled artwork before redistribution.",
           "status": "blocked"
         }
       }
