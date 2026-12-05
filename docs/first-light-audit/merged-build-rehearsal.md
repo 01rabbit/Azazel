@@ -40,4 +40,4 @@ The retained ZIP SHA-256 is `f16724c3e18c334a391d429b62e2106e724b713ad23f3ef50bd
 the SHA-256 of its run.log is `f4eb53b6521b7bc49ee4beb2bab0a00c48c60fb31cdd37c3eb1641f0b206e175`.
 A subsequent candidate that changes the product pins needs fresh evidence.
 The formal amd64 gateway trial, CPython 3.13 offline delivery and all physical
-measurements have separate acceptance records.
+measurements require separate acceptance evidence.
