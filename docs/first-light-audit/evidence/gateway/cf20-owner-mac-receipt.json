@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-05",
+  "recipient": "CF-20 candidate owner",
+  "channel": "private SCP to the recipient’s Mac via the Cloud SSH tunnel",
+  "recipient_evidence": {
+    "source": "Owner-reported terminal output in the handoff conversation",
+    "command": "shasum -a 256 -c -",
+    "result": "cf20-owner-edge-receipt.zip: OK"
+  },
+  "archive": {
+    "filename": "cf20-owner-edge-receipt.zip",
+    "bytes": 119148348,
+    "sha256": "dcdaa48f85b8c7e826d4ea17e748c970e9d4d7b21fba4a382922ba5882996fa3"
+  },
+  "publisher_readback": {
+    "sha256sums_entries": 35,
+    "nomination_sha256": "b696df90abb5a92ac7960d97a580ef09efded135a88ae31c67ab190ac5fafb48",
+    "edge_revision": "01bd24e6a64287efe76e2fe10723243efd422e65",
+    "edge_wrapper": {
+      "name": "azazel-edge-core-0.2.0-x86_64.release.tar.gz",
+      "sha256": "8c965735eceb1631a9097af9bd8344e05a8e338e3347b46ef961cd5b52be00eb"
+    },
+    "members_sha256": {
+      "nomination.json": "b696df90abb5a92ac7960d97a580ef09efded135a88ae31c67ab190ac5fafb48",
+      "azazel-edge-core-0.2.0-x86_64.release.tar.gz": "8c965735eceb1631a9097af9bd8344e05a8e338e3347b46ef961cd5b52be00eb",
+      "azazel-edge-core-0.2.0-x86_64.manifest.json": "595816065d35453ef71d9e0606489ae1e5f4d38f04ace2ea407b4bc6c748b81e",
+      "azazel-edge-core-0.2.0-x86_64.manifest.json.sig": "51670870fc5613ceb3abac828213866cdcdee2b7a7a75de52bd83efa13707655",
+      "notices/usr/share/common-licenses/AGPL-3.0": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+      "notices/usr/share/common-licenses/Apache-2.0": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "notices/usr/share/common-licenses/Artistic": "dd90d4f42e4dcadf5a7c09eea0189d93c7b37ae560c91f0f6d5233ed3b9292a2",
+      "notices/usr/share/common-licenses/Artistic-2.0": "5c29658b80a9cbb016dfe238ece8b86b5e63761355df8b872126d35bebce4303",
+      "notices/usr/share/common-licenses/BSD": "5d588eb3b157d52112afea935c88a7ff9efddc1e2d95a42c25d3b96ad9055008",
+      "notices/usr/share/common-licenses/BSL-1.0": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566",
+      "notices/usr/share/common-licenses/CC-BY-3.0": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+      "notices/usr/share/common-licenses/CC-BY-4.0": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "notices/usr/share/common-licenses/CC-BY-SA-3.0": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f",
+      "notices/usr/share/common-licenses/CC-BY-SA-4.0": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+      "notices/usr/share/common-licenses/CC0-1.0": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "notices/usr/share/common-licenses/GFDL-1.1": "1040f0fffcf5a73398512aaa3f7cf89b7e4bb8feb13c661ad71184e015c7fcb6",
+      "notices/usr/share/common-licenses/GFDL-1.2": "2652c22ba086f92e55ae4a9f9c890ad4766ffd7814a73d318e22a597edf857a4",
+      "notices/usr/share/common-licenses/GFDL-1.3": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4",
+      "notices/usr/share/common-licenses/GPL-1": "49c007bafb5ad6dd9f9d4dae4d3ac0461975498150c05d684c551f0914ab486c",
+      "notices/usr/share/common-licenses/GPL-2": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6",
+      "notices/usr/share/common-licenses/GPL-3": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "notices/usr/share/common-licenses/LGPL-2": "cc535c21133c895b56b374c8a1dc1eb948d99003ed2b47372069456b62f42b24",
+      "notices/usr/share/common-licenses/LGPL-2.1": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+      "notices/usr/share/common-licenses/LGPL-3": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118",
+      "notices/usr/share/common-licenses/MPL-1.1": "f849fc26a7a99981611a3a370e83078deb617d12a45776d6c4cada4d338be469",
+      "notices/usr/share/common-licenses/MPL-2.0": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85",
+      "notices/usr/share/common-licenses/OFL-1.1": "1d361a8f8e8ce6e68457dcd93fb56e162e6baa3bbb7e7573a290d44399f6b57e",
+      "notices/usr/share/doc/gcc-14-base/copyright": "20390f8a6f3b1e4d7cb45dd8652dabb259bbef688cbad839bcdb0b9ba7252f79",
+      "notices/usr/share/doc/libc6/copyright": "f5788886720a2605a946e81d571e6c8162b09f58d2e2ceb8d36e5768fccd850d",
+      "source/gcc-14@14.2.0-19/gcc-14_14.2.0-19.debian.tar.xz": "31cbab4bafa48aa1c540497bd8098cbcf98e673778f927651ed944709f687781",
+      "source/gcc-14@14.2.0-19/gcc-14_14.2.0-19.dsc": "7db1e202cce66617e9134a662c877a3a773de5b612fd52179815877e0ecfb847",
+      "source/gcc-14@14.2.0-19/gcc-14_14.2.0.orig.tar.gz": "e162a5ef3f0077ecae598c6556908d2ab80841532df3398072a96a6df6e6aa29",
+      "source/glibc@2.41-12+deb13u5/glibc_2.41-12+deb13u5.debian.tar.xz": "9f2cc9eaafec40954c7120e593376d6c964f531d596005529409dbaffdba16a6",
+      "source/glibc@2.41-12+deb13u5/glibc_2.41-12+deb13u5.dsc": "eba607a62d96947f8b7dbef8606d2e0c87f115393105bcf0f5bc1cee882a1e63",
+      "source/glibc@2.41-12+deb13u5/glibc_2.41.orig.tar.xz": "f24aa441021121a79266f0d75242706cab8843a47901fefe74527491807f1998"
+    }
+  },
+  "scope": "Receipt of the Edge wrapper, manifest and detached signature, six glibc/GCC source files and 25 Debian notices for the nominated Wi-Fi candidate. Recipient verification covers the entire ZIP. Member-level checks were performed by the publisher.",
+  "outstanding": "Installed LGPL conditions, any remaining native license obligations and independent exact-scope distribution profile acceptance. The full Nexus and Debian prerequisite volumes and hardware acceptance require separate evidence."
+}
