@@ -42,3 +42,5 @@ The weekly source comparison reports default-branch changes relative to these pi
 Resolve each open entry with its product owner. Where the exact bytes or an original grant cannot be verified, obtain the missing evidence or remove or replace the asset in the affected distribution and review the rebuilt bytes. An exclusion needs a documented scope and independent checking against what actually ships. For a source offer or corresponding-source duty, record the delivery mechanism and verify it for the exact binary version.
 
 Once the software readiness command returns 0 on the reviewed candidate, attach that commit, output, digests and references to the First Light worksheet. Hardware-specific proofs remain with the Nexus hardware campaign. [Gateway acceptance #511](https://github.com/01rabbit/Azazel-Nexus/issues/511) · [First Light #478](https://github.com/01rabbit/Azazel-Nexus/issues/478)
+
+The [pre-signing candidate checks](merged-build-rehearsal.md) record the subsequent merged Edge rebuild and Nexus native software baseline.
