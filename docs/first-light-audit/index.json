@@ -448,7 +448,7 @@
             },
             "python-dev-review": {
               "path": "evidence/fabric-dev/README.md",
-              "sha256": "a0887afa1dd770805f0f628f9c4190eb7fc3c8594b63620817097d0ab6b2c8b0"
+              "sha256": "e80c83781e105721754b7f3b1bece8f12b154e0183842b5104a073af4f07a4ea"
             },
             "review": {
               "path": "evidence/planes/README.md",

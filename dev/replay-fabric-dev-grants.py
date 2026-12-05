@@ -43,13 +43,32 @@ def notice(path):
     return any(token in name for token in ("license", "licence", "copying", "notice", "copyright", "authors"))
 
 
+def check_unique_members(names, filename):
+    seen = set()
+    for name in names:
+        if name in seen:
+            raise ValueError(f"duplicate archive member: {filename}/{name}")
+        seen.add(name)
+
+
 def source_notices(row, directory):
+    filename = row["filename"]
     blob = io.BytesIO(read_container(row, directory))
-    if row["filename"].endswith(".zip"):
-        with zipfile.ZipFile(blob) as z:
-            return {f.filename: sha(z.read(f)) for f in z.infolist() if not f.is_dir() and notice(f.filename)}
+    if filename.endswith(".zip"):
+        with zipfile.ZipFile(blob) as archive:
+            members = archive.infolist()
+            check_unique_members((member.filename for member in members), filename)
+            return {
+                member.filename: sha(archive.read(member))
+                for member in members if not member.is_dir() and notice(member.filename)
+            }
     with tarfile.open(fileobj=blob) as archive:
-        return {f.name: sha(archive.extractfile(f).read()) for f in archive if f.isfile() and notice(f.name)}
+        members = archive.getmembers()
+        check_unique_members((member.name for member in members), filename)
+        return {
+            member.name: sha(archive.extractfile(member).read())
+            for member in members if member.isfile() and notice(member.name)
+        }
 
 
 def replay(project, directory):
@@ -62,8 +81,7 @@ def replay(project, directory):
             raise ValueError(f"wheel label differs: {key}")
         with zipfile.ZipFile(io.BytesIO(read_container(wheel, directory))) as archive:
             members = archive.namelist()
-            if len(set(members)) != len(members):
-                raise ValueError(f"duplicate archive member: {wheel['filename']}")
+            check_unique_members(members, wheel["filename"])
             native = [name for name in members if name.endswith((".so", ".a")) or ".so." in name]
             if native != wheel["native"]:
                 raise ValueError(f"native-member inventory differs: {wheel['filename']}")

@@ -21,7 +21,7 @@ uv pip compile roots.in --no-python-downloads --index-url https://pypi.org/simpl
   --only-binary :all: --python-platform "$PLATFORM" --python-version "$PYTHON_VERSION"
 ```
 
-Run the comparison from the series repository root. Each outer archive is checked against the receipt before opening it. For offline replay, provide all the exact files named by the receipt using `--directory PATH`. The script compares original source matches, installed grant paths, declared license files, project identity, native-member lists and dependency declarations.
+Run the comparison from the series repository root. Each outer archive is checked against the receipt before opening it. For offline replay, provide all the exact files named by the receipt using `--directory PATH`. The script compares original source matches, installed grant paths, declared license files, project identity, native-member lists and dependency declarations. It rejects duplicate member names in wheel and source archives. Replay verifies the pinned bytes and the dependency declarations recorded in the receipt. The marker, extra and constraint evaluation was a separate capture-time check. To resolve dependencies again, run the uv command above.
 
 ```sh
 python3 -B dev/replay-fabric-dev-grants.py
