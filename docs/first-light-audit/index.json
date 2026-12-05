@@ -808,7 +808,7 @@
             },
             "source-delivery": {
               "path": "evidence/gateway/debian-source-provision.md",
-              "sha256": "18a983197dd235162351d8c517a2a57eb775e6cba564e5af5ad759859a5a54bd"
+              "sha256": "32968373321f0f46546e9ac3469805ace04584ae03e82435b63df0d8c2be418c"
             }
           },
           "reason": "Reconcile the Debian Live installation medium's source, firmware, installer and bootloader obligations.",
@@ -876,7 +876,11 @@
             },
             "source-delivery": {
               "path": "evidence/gateway/debian-source-provision.md",
-              "sha256": "18a983197dd235162351d8c517a2a57eb775e6cba564e5af5ad759859a5a54bd"
+              "sha256": "32968373321f0f46546e9ac3469805ace04584ae03e82435b63df0d8c2be418c"
+            },
+            "source-delivery-rehearsal": {
+              "path": "evidence/gateway/debian-uefi-source-receipt.json",
+              "sha256": "0a41326d38173cff0e210c61926924473a6bef6eea1cd6077df249e09ecfe52a"
             }
           },
           "reason": "Signed metadata and verified source-file receipts cover the 248 binary packages. Verify source delivery and retained notices for the admitted distribution.",
@@ -896,7 +900,11 @@
             },
             "source-delivery": {
               "path": "evidence/gateway/debian-source-provision.md",
-              "sha256": "18a983197dd235162351d8c517a2a57eb775e6cba564e5af5ad759859a5a54bd"
+              "sha256": "32968373321f0f46546e9ac3469805ace04584ae03e82435b63df0d8c2be418c"
+            },
+            "source-delivery-rehearsal": {
+              "path": "evidence/gateway/debian-wifi-source-receipt.json",
+              "sha256": "92f437d84d8652d05cc1cdc9a6817610691a2c7d3fc5d417db4961cc1cbb53be"
             }
           },
           "reason": "Signed metadata and verified source-file receipts cover the 257 binary packages. Verify source delivery and retained notices for the admitted distribution.",

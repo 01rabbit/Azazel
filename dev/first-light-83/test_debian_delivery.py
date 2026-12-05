@@ -38,10 +38,26 @@ class OfflineDelivery(unittest.TestCase):
         self.addCleanup(pin.stop)
 
     def verify(self):
-        verify_delivery("debian-uefi-amd64", self.binary, self.delivery, self.tasks)
+        return verify_delivery("debian-uefi-amd64", self.binary, self.delivery, self.tasks)
 
-    def test_valid_volume_and_source(self):
-        self.verify()
+    def test_receipt_binds_volume_and_source_files(self):
+        receipt = self.verify()
+        volume = receipt["binaryVolume"]
+        self.assertEqual(volume["reviewedName"], "pilot-prereqs-uefi-amd64-v2.tar")
+        self.assertEqual(volume["expectedSha256"], hashlib.sha256(b"volume").hexdigest())
+        self.assertEqual(volume["observed"], {"size": 6, "sha256": volume["expectedSha256"]})
+        self.assertEqual(len(receipt["requiredSourceFiles"]), 1)
+        item = receipt["requiredSourceFiles"][0]
+        self.assertEqual(item["path"], "src@1/src.dsc")
+        self.assertEqual(item["expected"], item["observed"])
+        self.assertEqual(item["observed"], {"size": 6, "sha256": self.tasks[0][1]["sha256"]})
+        self.assertEqual(receipt["extraEntries"], [])
+
+    def test_extras_are_reported_without_being_followed_or_verified(self):
+        (self.delivery / "SHA256SUMS").write_text("unverified metadata")
+        (self.folder / "unexpected").write_bytes(b"unverified")
+        (self.delivery / "link").symlink_to(self.root, target_is_directory=True)
+        self.assertEqual(self.verify()["extraEntries"], ["SHA256SUMS", "link", "src@1/unexpected"])
 
     def test_other_binary_refused(self):
         self.binary.write_bytes(b"change")
@@ -72,8 +88,9 @@ class OfflineDelivery(unittest.TestCase):
         absent = self.root / "absent"
         result = subprocess.run(
             [sys.executable, str(SCRIPT), "debian-wifi-amd64", str(absent),
-             "--verify-delivery", str(self.root / "missing-volume")],
+             "--verify-delivery", str(self.root / "missing-volume"), "--receipt"],
             capture_output=True, text=True, check=False)
         self.assertEqual(result.returncode, 1)
         self.assertIn("regular binary volume", result.stderr)
+        self.assertEqual(result.stdout, "")
         self.assertFalse(absent.exists())

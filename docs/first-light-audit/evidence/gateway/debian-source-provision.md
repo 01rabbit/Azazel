@@ -53,7 +53,11 @@ Select the reviewed profile and identify the binary archive received. Mount the
 corresponding source directories read-only. From this directory run the check
 below with the reviewed script, manifest and artifact pins. It reads each
 required source file and the binary volume without network access or writes.
-It accepts a source collection covering more than the selected profile.
+The check requires every source file listed for the selected profile and
+rejects a missing file, a size or hash mismatch, or a symlink in the required
+file or its package directory. A larger source collection is accepted.
+Extra file and symlink paths are recorded without verifying their contents
+or following extra symlinks. Ordinary directories organize the files.
 
 ```sh
 python3 fetch-debian-prereqs-source.py debian-wifi-amd64 /media/source \
@@ -62,12 +66,20 @@ python3 fetch-debian-prereqs-source.py debian-uefi-amd64 /media/source \
   --verify-delivery /media/binary/pilot-prereqs-uefi-amd64-v2.tar
 ```
 
-A rehearsal against the retained binary archives and separately reconstructed
-local source directories verified 504 files for 157 Wi-Fi source versions and
-484 files for 151 UEFI source versions. The recipient records its own result,
-the selected volume digest from `reviewed-artifacts.sha256`, the approved
-conveyance mechanism and access to the accompanying notices. Actual recipient
-delivery and permission to distribute remain pending.
+Add `--receipt` to the offline command and redirect stdout to a JSON file
+outside the source directory. Success yields the expected binary volume SHA-256,
+the observed binary size and SHA-256, and the full required file inventory with
+the expected and observed sizes and SHA-256 values for each relative path.
+Failure emits no verification receipt.
+
+Offline rehearsals against retained binary archives and independently
+reconstructed source directories verified [504 Wi-Fi files](debian-wifi-source-receipt.json)
+from 157 source versions and [484 UEFI files](debian-uefi-source-receipt.json)
+from 151 versions. Each receipt lists the generated `SHA256SUMS` as extra.
+These byte matches leave delivery obligations open. Record the authorized
+conveyance method, evidence that recipients can access the exact sources through
+that method, and evidence of notice delivery separately for the nominated
+distribution.
 
 ## Debian Live supplementary installer pool
 
