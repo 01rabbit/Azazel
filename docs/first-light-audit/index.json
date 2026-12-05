@@ -482,9 +482,13 @@
           "architecture": "linux-amd64-arm64",
           "disposition": "source-only",
           "evidence": {
+            "libffi-notice": {
+              "path": "evidence/fabric-dev/libffi-LICENSE.txt",
+              "sha256": "67894089811f93fca47a76f85e017da6f8582d4ba0905963c6e0f1ad6df7a195"
+            },
             "native-build-review": {
               "path": "evidence/fabric-dev/native-build-review.md",
-              "sha256": "ce4005318aea18ced5dc98c3966eb56ef0e1779b9e9a518b71c9c688f6bd459e"
+              "sha256": "c1632d45f5f652fcb5f982012d24fa59cff027d9ab4799d9a8b00fc9a231b014"
             },
             "native-linkage": {
               "path": "evidence/fabric-dev/native-linkage.json.gz",
@@ -507,7 +511,7 @@
               "sha256": "cc22f9c44602f0c6b9821d5019f0af98c15493e5a04292f01e9a23eb055124f9"
             }
           },
-          "reason": "Reviewed six wheel sets, native linkage, original crate grant files and hosted-run metadata. Resolve libffi notice delivery, remaining native/toolchain grants and immutable build scope.",
+          "reason": "Reviewed six wheel sets, native linkage, original crate grant files and hosted-run metadata. Verified local CFFI notice staging. Resolve final recipient conveyance, remaining native/toolchain grants and immutable build scope.",
           "status": "blocked"
         },
         "fabric-nexus-wheel": {
@@ -524,7 +528,7 @@
             },
             "native-build-review": {
               "path": "evidence/fabric-dev/native-build-review.md",
-              "sha256": "ce4005318aea18ced5dc98c3966eb56ef0e1779b9e9a518b71c9c688f6bd459e"
+              "sha256": "c1632d45f5f652fcb5f982012d24fa59cff027d9ab4799d9a8b00fc9a231b014"
             },
             "native-linkage": {
               "path": "evidence/fabric-dev/native-linkage.json.gz",

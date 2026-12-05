@@ -8,7 +8,7 @@ The [linkage receipt](native-linkage.json.gz) records SHA-256 for each of 22 pin
 
 | Component | Observed linkage and original materials |
 | --- | --- |
-| CFFI 2.1.1 | Each of the six wheels defines `cffistatic_ffi_call` and `ffi_prep_cif`. None depends on a shared libffi. The release-source CI builds libffi v3.4.6 with shared libraries disabled and deliberately renames its linked symbol to detect a wrong library. The six wheels carry only CFFI's own LICENSE under dist-info/licenses. Include and verify the original libffi notice in any proposed delivery of these bytes. The producer recipe and marker support attribution to the stated input. An exact publisher build image and per-wheel build attestations remain open. [CFFI build recipe](https://github.com/python-cffi/cffi/blob/fd33e7700f0ebafe6f30bd5053f13327221b77a2/.github/workflows/ci.yaml#L164-L185) · [Original libffi license](https://github.com/libffi/libffi/blob/3d0ce1e6fcf19f853894862abcbac0ae78a7be60/LICENSE) |
+| CFFI 2.1.1 | Each of the six wheels defines `cffistatic_ffi_call` and `ffi_prep_cif`. None depends on a shared libffi. The release-source CI builds libffi v3.4.6 with shared libraries disabled and deliberately renames its linked symbol to detect a wrong library. The six wheels carry only CFFI's own LICENSE under dist-info/licenses. The local staging path below pairs all six original wheels with the exact libffi notice. The producer recipe and marker support attribution to the stated input. An exact publisher build image and per-wheel build attestations remain open. [CFFI build recipe](https://github.com/python-cffi/cffi/blob/fd33e7700f0ebafe6f30bd5053f13327221b77a2/.github/workflows/ci.yaml#L164-L185) · [Original libffi license](https://github.com/libffi/libffi/blob/3d0ce1e6fcf19f853894862abcbac0ae78a7be60/LICENSE) |
 | PyNaCl 1.6.2 | Both native modules define `sodium_init` and `crypto_aead_aegis128l_encrypt`, and neither depends on a shared libsodium. The wheel notice, PyPI sdist vendor file, pinned PyNaCl vendor tree and libsodium stable upstream LICENSE match exactly. Its configure file identifies the stable 1.0.20 line. The older 1.0.20-RELEASE tag carries a different copyright year. The grant comparison is to the matching stable revision and does not identify the entire vendor source tree with that commit. [Vendored notice](https://github.com/pyca/pynacl/blob/ecf41f55a3d8f1e10ce89c61c4b4d67f3f4467cf/src/libsodium/LICENSE) · [Matching original stable license](https://github.com/jedisct1/libsodium/blob/80c6bab4518aecd197d830c145b5d23e9b932ea3/LICENSE) |
 | MarkupSafe 3.0.4 | Six x86_64 and aarch64 extension modules define `PyInit__speedups`. Dynamic dependencies are listed in the receipt. The published source C file and project grant match their exact upstream tag revision. This establishes source/grant identity for the published source, with binary analysis of the wheel and without assuming the publisher's exact compiler or build image. [Extension source](https://github.com/pallets/markupsafe/blob/ece26078ec168ebac69f02877238e68d4b376c91/src/markupsafe/_speedups.c) · [Original license](https://github.com/pallets/markupsafe/blob/ece26078ec168ebac69f02877238e68d4b376c91/LICENSE.txt) |
 | Pydantic Core 2.50.5 | Across six wheels, 138 distinct observed Rust source paths locate exact members in 27 crates. All 101 registry archives from the PyPI sdist's Cargo.lock matched their lock checksums. Receipt records 179 original grant-file hashes and Cargo declarations. One lock-only WASI crate, `wit-bindgen-rt 0.39.0`, had no named grant file in its published crate. This is a tracked missing grant for the broader build scope. Embedded paths provide positive attribution for observed crates. They cannot exhaust optimized code, Rust standard library or build tools. |
@@ -37,4 +37,24 @@ python3 -B dev/replay-fabric-native.py "$DEV_ARCHIVES" "$CONSUMER_WHEELS" "$CRAT
 gh api repos/01rabbit/Azazel-Fabric/actions/jobs/136706363329/logs | sha256sum
 ```
 
-Review the original libffi notice handoff, scope-specific native and OS grants, and exact build/runner provenance before distribution. The consumer closure additionally requires the exact approved gateway candidate and its recipient notice/source fulfillment. Keep both profiles blocked.
+## Local CFFI staging
+
+Use a dedicated directory containing all six reviewed CFFI wheels and the [unmodified libffi license](libffi-LICENSE.txt). The stage command checks each archived wheel against the reviewed development receipt, materializes exact copies and checks the companion against its independently verified SHA-256. The verify command refuses an incomplete, changed or augmented set, including a symlinked notice. Keep the companion alongside the wheels when copying the directory. The wheel digests and their upstream CFFI notices are preserved.
+
+```sh
+python3 -B dev/stage-fabric-cffi.py "$CFFI_STAGE" --source "$DEV_ARCHIVES"
+python3 -B dev/stage-fabric-cffi.py "$CFFI_STAGE"
+```
+
+When installing from this local set, select the exact compatible wheel name from the staged directory and retain the companion in the receiving virtual environment. This example uses the reviewed CPython 3.12 x86_64 wheel in a disposable venv. The manual notice step is necessary because pip processes the wheel alone.
+
+```sh
+wheel=cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+python3 -B dev/stage-fabric-cffi.py "$CFFI_STAGE" &&
+  install -D -m 0644 "$CFFI_STAGE/libffi-LICENSE.txt" \
+    "$CFFI_VENV/share/licenses/cffi-2.1.1/libffi-LICENSE.txt" &&
+  "$CFFI_VENV/bin/python" -m pip --disable-pip-version-check install --no-index --no-deps "$CFFI_STAGE/$wheel" &&
+  cmp "$CFFI_VENV/share/licenses/cffi-2.1.1/libffi-LICENSE.txt" "$CFFI_STAGE/libffi-LICENSE.txt"
+```
+
+This is a development staging and consumption path. Review the exact recipient conveyance, scope-specific native and OS grants, and build/runner provenance before any proposed distribution. The consumer closure additionally requires the exact approved gateway candidate and its recipient notice/source fulfillment. Keep both profiles blocked.

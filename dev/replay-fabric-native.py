@@ -30,8 +30,19 @@ def verified(path, digest):
     return path
 
 
+def require_unique_members(names, filename):
+    if len(names) != len(set(names)):
+        raise ValueError(f"duplicate archive member: {filename}")
+
+
 def native_receipt(path, names, architecture):
     with zipfile.ZipFile(path) as wheel, tempfile.TemporaryDirectory() as scratch:
+        members = wheel.namelist()
+        require_unique_members(members, path.name)
+        if names is None:
+            names = [name for name in members if name.endswith(".so")]
+            if len(names) != 1:
+                raise ValueError(f"expected one native member in {path.name}")
         for name in names:
             blob = wheel.read(name)
             member = Path(scratch) / "member"
@@ -86,13 +97,9 @@ def consumer_receipt(directory):
         ("aarch64", amd64_name.replace("x86_64", "aarch64"), record["arm64_lock"]["sha256"]),
     ):
         wheel = verified(directory / filename, digest)
-        with zipfile.ZipFile(wheel) as archive:
-            names = [name for name in archive.namelist() if name.endswith(".so")]
-        if len(names) != 1:
-            raise ValueError(f"expected one native member in {filename}")
         yield {"wheel": filename, "sha256": digest,
                "scope": "amd64 consumer" if architecture == "x86_64" else "ARM64 lock",
-               "elf": list(native_receipt(wheel, names, architecture))}
+               "elf": list(native_receipt(wheel, None, architecture))}
 
 
 def crate_receipts(directory, wheel_directory, observed_paths):
@@ -101,6 +108,7 @@ def crate_receipts(directory, wheel_directory, observed_paths):
                    if record["project"] == "pydantic-core"]
     sdist = verified(wheel_directory / source["filename"], source["sha256"])
     with tarfile.open(sdist, "r:gz") as archive:
+        require_unique_members(archive.getnames(), sdist.name)
         lock = archive.extractfile("pydantic_core-2.50.5/Cargo.lock").read()
     observed = {}
     for path in observed_paths:
@@ -114,10 +122,12 @@ def crate_receipts(directory, wheel_directory, observed_paths):
         identity = f"{row['name']}-{row['version']}"
         crate = verified(directory / f"{identity}.crate", row["checksum"])
         with tarfile.open(crate, "r:gz") as tar:
+            members = tar.getnames()
+            require_unique_members(members, crate.name)
             manifest = tomllib.loads(tar.extractfile(f"{identity}/Cargo.toml").read().decode())
             paths = {entry.name: sha256(tar.extractfile(entry).read()) for entry in tar.getmembers()
                      if entry.isfile() and GRANT_NAME.match(Path(entry.name).name)}
-            absent_paths = observed.get(identity, set()) - set(tar.getnames())
+            absent_paths = observed.get(identity, set()) - set(members)
             if absent_paths:
                 raise ValueError(f"ELF paths absent from {identity}: {sorted(absent_paths)}")
             metadata = manifest["package"]
