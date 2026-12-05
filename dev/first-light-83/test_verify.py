@@ -11,6 +11,9 @@ from unittest.mock import patch
 import verify
 
 
+LOAD_CF20_OWNER_APPROVAL = verify.load_cf20_owner_approval
+
+
 class VerifierTests(unittest.TestCase):
     def setUp(self):
         directory = tempfile.TemporaryDirectory()
@@ -28,6 +31,9 @@ class VerifierTests(unittest.TestCase):
         policy_patch = patch.object(verify, "POLICY", self.policy_path)
         policy_patch.start()
         self.addCleanup(policy_patch.stop)
+        approval_patch = patch.object(verify, "load_cf20_owner_approval", return_value=None)
+        approval_patch.start()
+        self.addCleanup(approval_patch.stop)
         self.commit = "a" * 40
         self.source_bytes = b"source fixture"
         header = f"blob {len(self.source_bytes)}\0".encode()
@@ -391,6 +397,58 @@ class VerifierTests(unittest.TestCase):
         entry = self.nominated_candidate("Zeek")
         with self.assertRaisesRegex(verify.InvalidEvidence, "does not match the audit pin"):
             verify.verify_candidate(self.root, "Zeek", entry, self.index["repositories"])
+
+    def cf20_owner_decision_fixture(self):
+        audit_root = Path(verify.__file__).resolve().parents[2] / verify.DEFAULT_INDEX.parent
+        index = verify.read_json(audit_root / "index.json")
+        entry = index["candidates"]["Zeek"]
+        for ref in entry["evidence"].values():
+            destination = self.root / ref["path"]
+            destination.parent.mkdir(exist_ok=True, parents=True)
+            destination.write_bytes((audit_root / ref["path"]).read_bytes())
+        # Exercise the production entry point with Zeek first so the generic
+        # pending entries for these fixtures never mask its failure.
+        self.index["candidates"] = {"Zeek": entry, **{
+            name: other for name, other in self.index["candidates"].items() if name != "Zeek"
+        }}
+        return entry
+
+    def test_cf20_rejects_missing_or_replaced_owner_receipt(self):
+        self.cf20_owner_decision_fixture()
+        receipt = self.root / verify.CF20_OWNER_APPROVAL["path"]
+        receipt.unlink()
+        with patch.object(verify, "load_cf20_owner_approval", LOAD_CF20_OWNER_APPROVAL):
+            with self.assertRaisesRegex(verify.InvalidEvidence, "CF-20 owner approval.*missing"):
+                self.verify()
+            receipt.write_text('{"approval": "replacement"}', encoding="utf-8")
+            with self.assertRaisesRegex(verify.InvalidEvidence, "CF-20 owner approval.*SHA-256 mismatch"):
+                self.verify()
+
+    def test_cf20_rejects_removing_or_replacing_approval_reference(self):
+        entry = self.cf20_owner_decision_fixture()
+        with patch.object(verify, "load_cf20_owner_approval", LOAD_CF20_OWNER_APPROVAL):
+            del entry["evidence"]["owner_approval"]
+            with self.assertRaisesRegex(verify.InvalidEvidence, "Zeek:.*exact CF-20 owner approval"):
+                self.verify()
+            entry["evidence"]["owner_approval"] = self.review
+            with self.assertRaisesRegex(verify.InvalidEvidence, "Zeek:.*exact CF-20 owner approval"):
+                self.verify()
+
+    def test_cf20_rejects_replacing_decision_packet(self):
+        entry = self.cf20_owner_decision_fixture()
+        entry["evidence"]["design"] = self.review
+        with patch.object(verify, "load_cf20_owner_approval", LOAD_CF20_OWNER_APPROVAL):
+            with self.assertRaisesRegex(verify.InvalidEvidence, "Zeek:.*approved CF-20 decision packet"):
+                self.verify()
+
+    def test_cf20_rejects_downgrading_or_changing_an_approved_decision(self):
+        entry = self.cf20_owner_decision_fixture()
+        with patch.object(verify, "load_cf20_owner_approval", LOAD_CF20_OWNER_APPROVAL):
+            for decision in ("pending", "adopted", "rejected"):
+                with self.subTest(decision=decision):
+                    entry["decision"] = decision
+                    with self.assertRaisesRegex(verify.InvalidEvidence, "Zeek:.*approved CF-20 disposition"):
+                        self.verify()
 
     def accept_profile(self, disposition="distribution"):
         self.profile.update(status="verified", disposition=disposition)

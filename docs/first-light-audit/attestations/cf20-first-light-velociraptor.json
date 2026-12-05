@@ -1,0 +1,22 @@
+{
+  "artifacts": {
+    "design": {
+      "path": "cf20-adoption-decisions.md",
+      "sha256": "2bb29b56425042f64c799395a00d74d83e4a430cc2b697505a7a2b3cf8ca198d"
+    },
+    "owner_approval": {
+      "path": "attestations/cf20-first-light-owner-decision.json",
+      "sha256": "23a00041806501331755a41dbc1967f98523b03b5bf6faae605a483ba10db847"
+    }
+  },
+  "checks": {
+    "design": "passed"
+  },
+  "open_items": [],
+  "result": "accepted",
+  "reviewer": "01rabbit approved decision scope at https://github.com/01rabbit/Azazel/pull/122#pullrequestreview-6202262939",
+  "scope": {
+    "candidate": "Velociraptor",
+    "decision": "unnecessary"
+  }
+}

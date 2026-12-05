@@ -1,0 +1,115 @@
+{
+  "checked_at_utc": "2026-12-05T10:12:55.226877+00:00",
+  "pr": 122,
+  "commit": "6fe9b486d509028f3c6ad19ad9ca78895ae34941",
+  "run_id": 47508115228,
+  "build_job_id": 145636945117,
+  "build_log_sha256": "7b7341926ce0d84559cee46986d29ed39eb0f7f137046be2d242a1144d185fcc",
+  "deploy_job_id": 145637070457,
+  "artifact_id": 15927402587,
+  "zip_sha256": "214c0e9029b987536600ed0be2deaffd4ebabccd47c7db5004b38612851aa763",
+  "tar_sha256": "5d703d9eeea884fa99823160e807dee224e8588a2b9d3636a612a78e06b069c3",
+  "regular_members": 101,
+  "retired_sha256_absent": [
+    "270cd978314ece77acf6a8025fd1247032851128cd4857a998e80ccf5cba68bd",
+    "527af24814820eddeff552bc3c2cb9ca18a7b9d802c097e4dd3f92eacf5275bc",
+    "5e68ce67a2e3f53627108959c7527986b458cb8e9d88abc6c6e4fbd33d46036e",
+    "7388c594bdc21e3f82068cae41083a878bc777ffddad8a2c643edb558628aa24",
+    "9e9ca061e91669e434003d0482c944d6e6ca9efb5b151212ada37fedaa369d80",
+    "a7ed2c50be70afa381f99f5658e534cce85123f2111f7eb287ac58b500365fbe",
+    "fa6359df2a2c96cab987ab1bef756ee16a83ef87643f00793365b0d0bb05f8f7"
+  ],
+  "live_paths_matching_tar": [
+    {
+      "path": "index.html",
+      "byte_count": 14272,
+      "sha256": "ccad01dcb89e7d2ae43419d3cbdc57586fa21973913ef20a4cda2c44d0769d40"
+    },
+    {
+      "path": "index_ja.html",
+      "byte_count": 13189,
+      "sha256": "122ca07e18a3f854cfbc3e4a59a5cf7ee7341c775d07051cb5bf1eab9f0b303b"
+    },
+    {
+      "path": "about/credits.html",
+      "byte_count": 15026,
+      "sha256": "4e999d8ad247ccfa84f6134fca0c24b3e7bb42f94abfc29e530f1e932bf9bc67"
+    },
+    {
+      "path": "assets/css/just-the-docs-dark.css",
+      "byte_count": 102718,
+      "sha256": "b21d7c3fd80608a7ac0059c21ea954f6fecf293cfb474b01b6ab6f308cb2b4e5"
+    },
+    {
+      "path": "assets/branding/azazel-series-banner.svg",
+      "byte_count": 626,
+      "sha256": "a8b9ebab0eeed6bf1ddc5da263f91814b2c132228b03c592596e4b9064a2685c"
+    },
+    {
+      "path": "assets/branding/azazel-wordmark.svg",
+      "byte_count": 409,
+      "sha256": "a1c4fa14a63c300ce07970ebbb53a5f747458a7655f1413ca77c48b135905018"
+    },
+    {
+      "path": "assets/diagrams/delaying-action-cycle.svg",
+      "byte_count": 1298,
+      "sha256": "5b146277d5361eee949929ed2d036d79735a9cec2fcb6b7094f2e6a2c25fbcc1"
+    },
+    {
+      "path": "assets/diagrams/gateway-boundary.svg",
+      "byte_count": 1206,
+      "sha256": "4d6fcd0432a9104385e63240d096f622ffcbebf5e7fdbcc6570c1b8ccb4ee1b7"
+    },
+    {
+      "path": "assets/diagrams/initiative-through-response.svg",
+      "byte_count": 899,
+      "sha256": "a47e23dbabfc90e06f0cce9b5a0c5f00cb6deb85234ad2cb97e67bd562b3d469"
+    },
+    {
+      "path": "assets/licenses/accessible-pygments-bsd-3-clause.txt",
+      "byte_count": 2889,
+      "sha256": "1373568e642459f19bc05663db8985cd23ad976fde066c9588690456bc17227e"
+    },
+    {
+      "path": "assets/licenses/azazel-apache-2.0.txt",
+      "byte_count": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "assets/licenses/inter-ofl-1.1.txt",
+      "byte_count": 4377,
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "path": "assets/licenses/jetbrains-mono-ofl-1.1.txt",
+      "byte_count": 4399,
+      "sha256": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d"
+    },
+    {
+      "path": "assets/licenses/just-the-docs-mit.txt",
+      "byte_count": 1084,
+      "sha256": "2ca62729bcac3d0b534e7e03b7693d4436e1aec4a6e0f2a766fab8263a3a1b85"
+    },
+    {
+      "path": "assets/licenses/lunr-mit.txt",
+      "byte_count": 1065,
+      "sha256": "ae33f5a0d538cd93de1136a052ffa734b59d6b28e7cfc19e03de1d8b5d9f40ea"
+    },
+    {
+      "path": "assets/licenses/normalize-css-mit.txt",
+      "byte_count": 1098,
+      "sha256": "89a9a9ace8be9e79bdc962823479bf980e4a14777ebe51b37e669f658e6f25ef"
+    },
+    {
+      "path": "assets/images/large-image.jpg",
+      "byte_count": 545267,
+      "sha256": "c14f484d16680faaf9a69089fa4cc2d7bec6aa2c6f7ac1d6e0cb6508aed2d0aa"
+    },
+    {
+      "path": "assets/images/small-image.jpg",
+      "byte_count": 44128,
+      "sha256": "6e9152fc1153b9fb8c0a9ad4f3ccc655f0375078bf4b40589a0ebdc8b740e693"
+    }
+  ],
+  "reviewed_source_tree": "59752f10987550699b1900fb7228f019863ed06d"
+}
