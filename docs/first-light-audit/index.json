@@ -576,17 +576,45 @@
           "architecture": "amd64",
           "disposition": "distribution",
           "evidence": {
+            "artifact_source_inventory": {
+              "path": "evidence/source/Azazel-Edge-01bd24e6a64287efe76e2fe10723243efd422e65.spdx.json.gz",
+              "sha256": "f1112e1c03133e29e422fad4fd8ee4f59261dfcbfec54915d0926bb3c13acfbe"
+            },
             "batch_review": {
               "path": "batch-core.md",
               "sha256": "a672735af587c830390ce6476cef0257c3839fceacd9e603cd18bf3748d18dff"
+            },
+            "gcc_exception": {
+              "path": "evidence/gateway/cf20-gcc-exception.md",
+              "sha256": "9a1280052b2691845cf1b193a5f9ed36b24e2b0b6a3b296e3c535b61576134fe"
+            },
+            "glibc_replay": {
+              "path": "evidence/gateway/cf20-glibc-replacement.json",
+              "sha256": "5fa05c3dafa8ebc179f12965784be83c7034fc689ef5f7d5c3c44ee9b0c6265f"
+            },
+            "glibc_review": {
+              "path": "evidence/gateway/cf20-glibc-replacement.md",
+              "sha256": "6de7369d380259001bfb5dd1324e482bd4a01910e8fe49b9029da48664646cc5"
+            },
+            "installed_loader": {
+              "path": "evidence/gateway/cf20-installed-loader.json",
+              "sha256": "85fbbef8fedb23c3fb61f65ece990db0a9995aa44ea2d2fbdfaebfa324ef8033"
             },
             "native_terms": {
               "path": "evidence/gateway/cf20-edge-native-terms.md",
               "sha256": "160c57e10df64ac37c4847e6df68c41b81eed580d84be3fcef6afb62df60b8a7"
             },
+            "notice_supplement": {
+              "path": "evidence/gateway/cf20-rust-notice-supplement.json",
+              "sha256": "94f10fbfba25365d4b0184b351d66396c6263a13db84ad76fdbdd4b9712dd742"
+            },
             "owner_recipient": {
               "path": "evidence/gateway/cf20-owner-mac-receipt.json",
               "sha256": "e8eef1dfa5633eb70e0f04e11acf492a36cc9c157ca2276f9c7cbfc3ffa42afe"
+            },
+            "recipient_readback": {
+              "path": "evidence/gateway/cf20-edge-recipient-inventory.json",
+              "sha256": "fb9fcbef8d541c97463e5ac82a31bf83b968ea63354283b7b31767d88f9d8546"
             },
             "review": {
               "path": "evidence/gateway/README.md",
@@ -595,9 +623,13 @@
             "source": {
               "path": "evidence/source/Azazel-Edge.spdx.json.gz",
               "sha256": "2d637c64bbc01ac500cc84696e1f2ddfbb3e8fff7b6a2ae8193b2104f104de3a"
+            },
+            "system_library_notice": {
+              "path": "evidence/gateway/cf20-edge-system-library-notice.txt",
+              "sha256": "628e669a96325ad39ba9c6322270a692dfc6855ebd1819cd3b00e68edb0cc1c5"
             }
           },
-          "reason": "The owner verified receipt of the exact Edge wrapper, notices and native-provider source ZIP on their Mac. Complete the remaining native license and installed LGPL conditions and obtain independent profile acceptance tied to the selected source and delivery.",
+          "reason": "The nominated Edge producer, owner ZIP, glibc replacement probe and GCC runtime exception have been reviewed. The original owner ZIP lacks individual Rust dependency notices. Complete supplemental notice delivery, the remaining linked-component licensing and fulfillment records, and independent acceptance for this exact profile.",
           "status": "blocked"
         },
         "edge-core-arm64": {

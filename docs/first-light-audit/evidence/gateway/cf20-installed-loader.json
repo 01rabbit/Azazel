@@ -1,0 +1,157 @@
+{
+  "command": [
+    "/opt/azazel/edge-core/bin/azazel-edge-core",
+    "--health"
+  ],
+  "docker_architecture": "x86_64",
+  "docker_security_options": [
+    "name=seccomp,profile=builtin",
+    "name=rootless",
+    "name=cgroupns"
+  ],
+  "docker_version": "29.9.2",
+  "health_json_equal": true,
+  "modified": {
+    "filesystem_tar_sha256": "666e512fdb7221935fb8afbf3509595ed87b1722cb47e3be3779a24515e4cda0",
+    "health": {
+      "capabilities": [
+        "gateway_observation_v1"
+      ],
+      "capture_service": {
+        "live_origin": "outcome-live-origin/v1",
+        "lock_file": "core-instance.lock",
+        "lock_scope": "release-state-directory",
+        "private_fd": true,
+        "schema_version": "azazel-edge-core/capture-service/v1"
+      },
+      "checks": [
+        {
+          "detail": "AZAZEL_DEFENSE_ENFORCE=false",
+          "name": "enforcement_disabled",
+          "ok": true
+        },
+        {
+          "detail": "AZAZEL_DEFENSE_DRY_RUN=true",
+          "name": "dry_run",
+          "ok": true
+        },
+        {
+          "detail": "AZAZEL_DEFENSE_ENFORCE_LEVEL=advisory",
+          "name": "advisory_level",
+          "ok": true
+        },
+        {
+          "detail": "AZAZEL_DEFENSE_ALLOW_HIGH_IMPACT_AUTO=false",
+          "name": "high_impact_auto_disabled",
+          "ok": true
+        },
+        {
+          "detail": "redirect_policy_source=env_honeypot_fallback",
+          "name": "redirect_policy_not_enforcing",
+          "ok": true
+        }
+      ],
+      "contract": "azazel-edge-core/health/v1",
+      "native_apparmor": {
+        "early_transition": true,
+        "enforced_profile": null,
+        "schema_version": "azazel-edge-core/native-apparmor/v1",
+        "sealed_memfd": true
+      },
+      "observe_only": true,
+      "status": "healthy",
+      "version": "0.2.0"
+    },
+    "health_stdout_sha256": "d3014a8025d882d20efddad32037fdf3ddb85bb073a778f34d11be365945cef9",
+    "libc_banner": "GNU C LibrarY (Debian GLIBC 2.41-12+deb13u5) stable release version 2.41.",
+    "libc_sha256": "f97bb53d7bf67ac3208431277af1dbaf59861ac97bbcec325f30167fef5d358b",
+    "loader_initialization": [
+      "/lib/x86_64-linux-gnu/libc.so.6",
+      "/lib/x86_64-linux-gnu/libgcc_s.so.1",
+      "/lib64/ld-linux-x86-64.so.2"
+    ],
+    "socket_control": "socket and socketpair refused with EPERM"
+  },
+  "modified_banner_byte_file_offset": 1745196,
+  "nomination_inputs_sha256": {
+    "azazel-edge-core-0.2.0-x86_64.release.tar.gz": "8c965735eceb1631a9097af9bd8344e05a8e338e3347b46ef961cd5b52be00eb",
+    "gateway-prereqs-debian13-amd64-wifi.tar": "750609bea877031f05edc7f91bdff6200f5c95bccd248ce26188ad14dcf6b65b",
+    "opt/azazel/edge-core/bin/azazel-edge-core": "f43c861ab6a226f8277cbb5142ab5d6a4d4eaf78ba35e57dba51257c2fd0d833",
+    "usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2": "8642358c60bdf4579911381070c69cc7b1a447809b73d483ce799c4421609d21",
+    "usr/lib/x86_64-linux-gnu/libc.so.6": "cc7377e8816cefadbb4ee083f5387f67a4a883d90bc273160842a6ac075af662",
+    "usr/lib/x86_64-linux-gnu/libgcc_s.so.1": "30c61ab012a4241bed033725a09b61f5fdd3bb7df95ee852d0b096520524c7af"
+  },
+  "options": {
+    "capabilities": [],
+    "explicit_loader": false,
+    "library_path_override": false,
+    "network": "none",
+    "no_new_privileges": true,
+    "read_only": true,
+    "socket_and_socketpair": "EPERM",
+    "uid": 65534
+  },
+  "original": {
+    "filesystem_tar_sha256": "fddc37d1a18e2ce06a9bd709b829ca369d245598aefd643d56434a94343bbe63",
+    "health": {
+      "capabilities": [
+        "gateway_observation_v1"
+      ],
+      "capture_service": {
+        "live_origin": "outcome-live-origin/v1",
+        "lock_file": "core-instance.lock",
+        "lock_scope": "release-state-directory",
+        "private_fd": true,
+        "schema_version": "azazel-edge-core/capture-service/v1"
+      },
+      "checks": [
+        {
+          "detail": "AZAZEL_DEFENSE_ENFORCE=false",
+          "name": "enforcement_disabled",
+          "ok": true
+        },
+        {
+          "detail": "AZAZEL_DEFENSE_DRY_RUN=true",
+          "name": "dry_run",
+          "ok": true
+        },
+        {
+          "detail": "AZAZEL_DEFENSE_ENFORCE_LEVEL=advisory",
+          "name": "advisory_level",
+          "ok": true
+        },
+        {
+          "detail": "AZAZEL_DEFENSE_ALLOW_HIGH_IMPACT_AUTO=false",
+          "name": "high_impact_auto_disabled",
+          "ok": true
+        },
+        {
+          "detail": "redirect_policy_source=env_honeypot_fallback",
+          "name": "redirect_policy_not_enforcing",
+          "ok": true
+        }
+      ],
+      "contract": "azazel-edge-core/health/v1",
+      "native_apparmor": {
+        "early_transition": true,
+        "enforced_profile": null,
+        "schema_version": "azazel-edge-core/native-apparmor/v1",
+        "sealed_memfd": true
+      },
+      "observe_only": true,
+      "status": "healthy",
+      "version": "0.2.0"
+    },
+    "health_stdout_sha256": "d3014a8025d882d20efddad32037fdf3ddb85bb073a778f34d11be365945cef9",
+    "libc_banner": "GNU C Library (Debian GLIBC 2.41-12+deb13u5) stable release version 2.41.",
+    "libc_sha256": "cc7377e8816cefadbb4ee083f5387f67a4a883d90bc273160842a6ac075af662",
+    "loader_initialization": [
+      "/lib/x86_64-linux-gnu/libc.so.6",
+      "/lib/x86_64-linux-gnu/libgcc_s.so.1",
+      "/lib64/ld-linux-x86-64.so.2"
+    ],
+    "socket_control": "socket and socketpair refused with EPERM"
+  },
+  "scope": "unprivileged direct execution at the installed Edge path in an offline disposable Debian filesystem",
+  "socket_control_sha256": "3122920eec198f71270c4d85cfb6b6233d5ee38ed2b843b7a683e503c825a51c"
+}

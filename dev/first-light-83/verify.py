@@ -679,6 +679,15 @@ def verify_profile(root, repo, commit, profile, entry, policy, tree, artifact_di
     require(entry["evidence"]["source"]["path"] == canonical_source,
             f"{label}: source SBOM must use canonical path {canonical_source}")
     verify_source(paths["source"], repo, commit, tree, label)
+    if policy.get("artifact_source_inventory"):
+        producer = policy["artifact_source"]
+        kind = "artifact_source_inventory"
+        require(kind in paths, f"{label}: missing artifact producer source SBOM")
+        producer_path = f"evidence/source/{producer['repository']}-{producer['commit']}.spdx.json.gz"
+        require(entry["evidence"][kind]["path"] == producer_path,
+                f"{label}: artifact producer source SBOM must use canonical path {producer_path}")
+        verify_source(paths[kind], producer["repository"], producer["commit"], producer["tree"],
+                      f"{label}/artifact producer")
     if status == "blocked":
         return f"{label}: {entry['reason']}"
     scope = {
@@ -818,6 +827,10 @@ def verify_profile_policy(spec, label):
     object_keys(spec, required, f"{label} policy", exact=False)
     if "artifact_source" in spec:
         required.add("artifact_source")
+    if "artifact_source_inventory" in spec:
+        require("artifact_source" in spec and spec["artifact_source_inventory"] is True,
+                f"{label}: producer source inventory requires an artifact source pin")
+        required.add("artifact_source_inventory")
     object_keys(spec, required, f"{label} policy")
     nonempty(spec["architecture"], f"{label} policy architecture")
     require(spec["disposition"] in ("distribution", "source-only", "out-of-scope"),

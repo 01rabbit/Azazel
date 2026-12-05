@@ -97,7 +97,10 @@ When the profile policy nominates a historical build producer through
 `artifact_source`, the manifest must carry the identical `artifact_source`
 object with its `repository`, `commit`, and Git `tree`. The artifact
 manifest's review-bound SHA-256 covers that pin. It describes the build
-producer independently of the repository's default source inventory.
+producer independently of the repository's default source inventory. For profiles
+with `artifact_source_inventory` enabled, the index also binds the producer's
+source inventory. Integrity checks its commit and tree, and source replay
+regenerates its file list from the nominated Git commit.
 
 - `delivery.kind` of `indexed` uses `delivery.path` relative to the index
   directory. A separate `shipped_` evidence reference names that exact file.
