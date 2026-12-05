@@ -1,0 +1,684 @@
+{
+  "boot": {
+    "hosted_grants": [
+      {
+        "git_blob": "a67dca8b4f65d6bd351f6b1e333ce2cd84d843a5",
+        "sha256": "3e855ffa704114a51628ef8f0bf3aeb41728adf9d9070e263bf58aa5640b0eb5",
+        "source": "https://raw.githubusercontent.com/actions/checkout/11d5960a326750d5838078e36cf38b85af677262/LICENSE"
+      },
+      {
+        "git_blob": "a426ef259d6c5d705e9c1405075c3b318093c65e",
+        "sha256": "7d070f6b64d9bcc530fe99cc21eaaa4b3c364e0b2d367d7735671fa202a03b32",
+        "source": "https://raw.githubusercontent.com/actions/setup-python/a26af69be951a213d495a4c3e4e4022e16d87065/LICENSE"
+      },
+      {
+        "git_blob": "412aaf1bc1e74259e9a07f02f8fdd06f9adb0136",
+        "sha256": "933c6b13611b145de8fc8016281b2733e4a38c66f431de5bf48ed89b42af164b",
+        "source": "https://raw.githubusercontent.com/astral-sh/setup-uv/37802adc94f370d6bfd71619e3f0bf239e1f3b78/LICENSE"
+      },
+      {
+        "git_blob": "f26bcf4d2de6eb136e31006ca3ab447d5e488adf",
+        "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+        "source": "https://raw.githubusercontent.com/python/cpython/v3.11.18/LICENSE"
+      },
+      {
+        "git_blob": "f26bcf4d2de6eb136e31006ca3ab447d5e488adf",
+        "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+        "source": "https://raw.githubusercontent.com/python/cpython/v3.12.16/LICENSE"
+      },
+      {
+        "git_blob": "014835144877ea9c926d027ece3e1a26290cf481",
+        "sha256": "860e3d7a86b84e6a7012c7a635fc64df475cebc6cce34dfeb73a5982ec58176c",
+        "source": "https://raw.githubusercontent.com/astral-sh/uv/0.13.9/LICENSE-MIT"
+      },
+      {
+        "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "source": "https://raw.githubusercontent.com/astral-sh/uv/0.13.9/LICENSE-APACHE"
+      }
+    ],
+    "job_logs": {
+      "145520267913": "d83066afe7159ea989bf18379ab3ae1321076933c93580c6b19b3ae2e25af280",
+      "145520267971": "74b1be389239ae3e1509cd683752babe1a378af9bd3999d33138511bab2f9c70"
+    },
+    "locked_inputs": {
+      "colorama": {
+        "sdist": {
+          "cargo_locks": [],
+          "notices": {
+            "colorama-0.4.6/LICENSE.txt": "cac35c02686e5d04a5a7140bfb3b36e73aed496656e891102e428886d7930318"
+          },
+          "sha256": "08695f5cb7ed6e0531a20572697297273c47b8cae5a63ffc6d6ed5c201be6e44",
+          "url": "https://files.pythonhosted.org/packages/d8/53/6f443c9a4a8358a93a6792e2acffb9d9d5cb0a5cfd8802644b7b1c9a02e4/colorama-0.4.6.tar.gz"
+        },
+        "version": "0.4.6",
+        "wheel": {
+          "license_metadata": [
+            "License-File: LICENSE.txt"
+          ],
+          "native_objects": {},
+          "notices": {
+            "colorama-0.4.6.dist-info/licenses/LICENSE.txt": "cac35c02686e5d04a5a7140bfb3b36e73aed496656e891102e428886d7930318"
+          },
+          "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+          "source_identical_notice_members": [
+            "colorama-0.4.6.dist-info/licenses/LICENSE.txt"
+          ],
+          "url": "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl"
+        }
+      },
+      "iniconfig": {
+        "sdist": {
+          "cargo_locks": [],
+          "notices": {
+            "iniconfig-2.3.0/LICENSE": "3409fa91f7ace557894632676656e32264fe5ef7581535725dc9a23774551bd4"
+          },
+          "sha256": "c76315c77db068650d49c5b56314774a7804df16fee4402c1f19d6d15d8c4730",
+          "url": "https://files.pythonhosted.org/packages/72/34/14ca021ce8e5dfedc35312d08ba8bf51fdd999c576889fc2c24cb97f4f10/iniconfig-2.3.0.tar.gz"
+        },
+        "version": "2.3.0",
+        "wheel": {
+          "license_metadata": [
+            "License-Expression: MIT",
+            "License-File: LICENSE"
+          ],
+          "native_objects": {},
+          "notices": {
+            "iniconfig-2.3.0.dist-info/licenses/LICENSE": "3409fa91f7ace557894632676656e32264fe5ef7581535725dc9a23774551bd4"
+          },
+          "sha256": "f631c04d2c48c52b84d0d0549c99ff3859c98df65b3101406327ecc7d53fbf12",
+          "source_identical_notice_members": [
+            "iniconfig-2.3.0.dist-info/licenses/LICENSE"
+          ],
+          "url": "https://files.pythonhosted.org/packages/cb/b1/3846dd7f199d53cb17f49cba7e651e9ce294d8497c8c150530ed11865bb8/iniconfig-2.3.0-py3-none-any.whl"
+        }
+      },
+      "packaging": {
+        "sdist": {
+          "cargo_locks": [],
+          "notices": {
+            "packaging-26.3/LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+            "packaging-26.3/LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+            "packaging-26.3/LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+            "packaging-26.3/docs/licenses.rst": "763abb29c53e906e1e8d839deff7cca19c98d1c6c2bbf576ddc7394baeacf9c3"
+          },
+          "sha256": "94edc256424af38762eb31306eed28beb9f0efc50a8837492c9d6fd6004aed79",
+          "url": "https://files.pythonhosted.org/packages/7d/fa/3944b40b07da9ce895c0e6303a5ab7d53da063554f534556b134a54d6093/packaging-26.3.tar.gz"
+        },
+        "version": "26.3",
+        "wheel": {
+          "license_metadata": [
+            "License-Expression: Apache-2.0 OR BSD-2-Clause",
+            "License-File: LICENSE",
+            "License-File: LICENSE.APACHE",
+            "License-File: LICENSE.BSD"
+          ],
+          "native_objects": {},
+          "notices": {
+            "packaging-26.3.dist-info/licenses/LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+            "packaging-26.3.dist-info/licenses/LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+            "packaging-26.3.dist-info/licenses/LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+          },
+          "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+          "source_identical_notice_members": [
+            "packaging-26.3.dist-info/licenses/LICENSE",
+            "packaging-26.3.dist-info/licenses/LICENSE.APACHE",
+            "packaging-26.3.dist-info/licenses/LICENSE.BSD"
+          ],
+          "url": "https://files.pythonhosted.org/packages/63/34/ba1c580383c9eada3711951fef0795c80b829a078d72188184bcab9dd527/packaging-26.3-py3-none-any.whl"
+        }
+      },
+      "pluggy": {
+        "sdist": {
+          "cargo_locks": [],
+          "notices": {
+            "pluggy-1.6.0/LICENSE": "d6b65e6c213a5d0b577911d34d6e5949b9f59d76c238c5071a2f3fc16cfb2606"
+          },
+          "sha256": "7dcc130b76258d33b90f61b658791dede3486c3e6bfb003ee5c9bfb396dd22f3",
+          "url": "https://files.pythonhosted.org/packages/f9/e2/3e91f31a7d2b083fe6ef3fa267035b518369d9511ffab804f839851d2779/pluggy-1.6.0.tar.gz"
+        },
+        "version": "1.6.0",
+        "wheel": {
+          "license_metadata": [
+            "License: MIT",
+            "License-File: LICENSE"
+          ],
+          "native_objects": {},
+          "notices": {
+            "pluggy-1.6.0.dist-info/licenses/LICENSE": "d6b65e6c213a5d0b577911d34d6e5949b9f59d76c238c5071a2f3fc16cfb2606"
+          },
+          "sha256": "e920276dd6813095e9377c0bc5566d94c932c33b27a3e3945d8389c374dd4746",
+          "source_identical_notice_members": [
+            "pluggy-1.6.0.dist-info/licenses/LICENSE"
+          ],
+          "url": "https://files.pythonhosted.org/packages/54/20/4d324d65cc6d9205fabedc306948156824eb9f0ee1633355a8f7ec5c66bf/pluggy-1.6.0-py3-none-any.whl"
+        }
+      },
+      "pytest": {
+        "sdist": {
+          "cargo_locks": [],
+          "notices": {
+            "pytest-8.3.4/LICENSE": "ca836a5f9ecca3b2f350230faa20a48fb8b145653b5568d784862df864706b9b",
+            "pytest-8.3.4/doc/en/license.rst": "45b6addd843b2ed89f9f8f363f61092db2e3c2461e3f178c3c3793648c3c4e07"
+          },
+          "sha256": "965370d062bce11e73868e0335abac31b4d3de0e82f4007408d242b4f8610761",
+          "url": "https://files.pythonhosted.org/packages/05/35/30e0d83068951d90a01852cb1cef56e5d8a09d20c7f511634cc2f7e0372a/pytest-8.3.4.tar.gz"
+        },
+        "version": "8.3.4",
+        "wheel": {
+          "license_metadata": [
+            "License: MIT",
+            "License-File: LICENSE",
+            "License-File: AUTHORS"
+          ],
+          "native_objects": {},
+          "notices": {
+            "pytest-8.3.4.dist-info/LICENSE": "ca836a5f9ecca3b2f350230faa20a48fb8b145653b5568d784862df864706b9b"
+          },
+          "sha256": "50e16d954148559c9a74109af1eaf0c945ba2d8f30f0a3d3335edde19788b6f6",
+          "source_identical_notice_members": [
+            "pytest-8.3.4.dist-info/LICENSE"
+          ],
+          "url": "https://files.pythonhosted.org/packages/11/92/76a1c94d3afee238333bc0a42b82935dd8f9cf8ce9e336ff87ee14d9e1cf/pytest-8.3.4-py3-none-any.whl"
+        }
+      },
+      "ruff": {
+        "sdist": {
+          "cargo_locks": [
+            {
+              "git_sources": [
+                "git+https://github.com/astral-sh/lsp-types.git?rev=3512a9f#3512a9f33eadc5402cfab1b8f7340824c8ca1439",
+                "git+https://github.com/salsa-rs/salsa.git?rev=3c7f1694c9efba751dbeeacfbc93b227586e316a#3c7f1694c9efba751dbeeacfbc93b227586e316a"
+              ],
+              "path": "ruff-0.8.4/Cargo.lock",
+              "registry_records": 411,
+              "sha256": "670e12489f500761ff1c4b490f2519c0fe8ba35734be8f5cc141bd95e8d292a6",
+              "workspace_records": 36
+            }
+          ],
+          "notices": {
+            "ruff-0.8.4/LICENSE": "3209c0b7fb7257c05b16433728c1e974bac40000fef171b8e9e89f095623c954",
+            "ruff-0.8.4/crates/red_knot_vendored/vendor/typeshed/LICENSE": "295f8538c94ae5c3043301cf7cff1c852dab6a786a8ddee471e061b40d5ecabe"
+          },
+          "sha256": "0d5f89f254836799af1615798caa5f80b7f935d7a670fad66c5007928e57ace8",
+          "url": "https://files.pythonhosted.org/packages/34/37/9c02181ef38d55b77d97c68b78e705fd14c0de0e5d085202bb2b52ce5be9/ruff-0.8.4.tar.gz"
+        },
+        "version": "0.8.4",
+        "wheel": {
+          "license_metadata": [
+            "License-File: LICENSE",
+            "License: MIT"
+          ],
+          "native_objects": {
+            "ruff-0.8.4.data/scripts/ruff": {
+              "machine": "Advanced Micro Devices X86-64",
+              "needed": [
+                "libgcc_s.so.1",
+                "librt.so.1",
+                "libpthread.so.0",
+                "libm.so.6",
+                "libdl.so.2",
+                "libc.so.6",
+                "ld-linux-x86-64.so.2"
+              ],
+              "sha256": "ce7b99797145b43d23b732d6050fbbd62e4f9059663cf24218810598753dfb90"
+            }
+          },
+          "notices": {
+            "ruff-0.8.4.dist-info/licenses/LICENSE": "3209c0b7fb7257c05b16433728c1e974bac40000fef171b8e9e89f095623c954"
+          },
+          "sha256": "e5fe710ab6061592521f902fca7ebcb9fabd27bc7c57c764298b1c1f15fff720",
+          "source_identical_notice_members": [
+            "ruff-0.8.4.dist-info/licenses/LICENSE"
+          ],
+          "url": "https://files.pythonhosted.org/packages/06/dd/fa6660c279f4eb320788876d0cff4ea18d9af7d9ed7216d7bd66877468d0/ruff-0.8.4-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+        }
+      },
+      "setuptools": {
+        "sdist": {
+          "cargo_locks": [],
+          "notices": {
+            "setuptools-84.0.0/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+            "setuptools-84.0.0/docs/userguide/license_migration.rst": "49e725dd64d57ea335ba61af755273ad03dbe39b8a689882c49e1c820b295944",
+            "setuptools-84.0.0/setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE": "ade78d04982d69972d444a8e14a94f87a2334dd3855cc80348ea8e240aa0df2d",
+            "setuptools-84.0.0/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+            "setuptools-84.0.0/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE": "458502e12d97bbf64438606a20044aa85eb05fb0a8a807bb35dbec253fd1fc04",
+            "setuptools-84.0.0/setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+            "setuptools-84.0.0/setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE": "9755a18519666e5f0f4cae3daad3d7012bcae48a600b31237d75e9fe134e6683",
+            "setuptools-84.0.0/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE": "5a57cb4db85e2a2dd88c290628908add57e3451449e0a9a71fdfb38776fd759d",
+            "setuptools-84.0.0/setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+            "setuptools-84.0.0/setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+            "setuptools-84.0.0/setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+            "setuptools-84.0.0/setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+            "setuptools-84.0.0/setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE": "29e0fd62e929850e86eb28c3fdccf0cefdf4fa94879011cffb3d0d4bed6d4db6",
+            "setuptools-84.0.0/setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE": "b80816b0d530b8accb4c2211783790984a6e3b61922c2b5ee92f3372ab2742fe",
+            "setuptools-84.0.0/setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt": "30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654",
+            "setuptools-84.0.0/setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE": "5a57cb4db85e2a2dd88c290628908add57e3451449e0a9a71fdfb38776fd759d",
+            "setuptools-84.0.0/setuptools/config/NOTICE": "2dddf08818297a3b89d43d95ff659d8da85741108c9136dfa3a4d856c0623bd8",
+            "setuptools-84.0.0/setuptools/config/_validate_pyproject/NOTICE": "09c9bcea95ca086f8bc5bed174e40bc835b297d40fb5f86bbbb570fe0a5581a7"
+          },
+          "sha256": "f4695c21257f0d9b537ec2692c941d02ee143b7cc1276941349a546573b2ef73",
+          "url": "https://files.pythonhosted.org/packages/6d/44/f5da03a8ef95d369145c5bb53050e7877c9f3d312e128605fd9504829143/setuptools-84.0.0.tar.gz"
+        },
+        "version": "84.0.0",
+        "wheel": {
+          "license_metadata": [
+            "License-Expression: MIT",
+            "License-File: LICENSE"
+          ],
+          "native_objects": {},
+          "notices": {
+            "setuptools-84.0.0.dist-info/licenses/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+            "setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE": "ade78d04982d69972d444a8e14a94f87a2334dd3855cc80348ea8e240aa0df2d",
+            "setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+            "setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE": "458502e12d97bbf64438606a20044aa85eb05fb0a8a807bb35dbec253fd1fc04",
+            "setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+            "setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE": "9755a18519666e5f0f4cae3daad3d7012bcae48a600b31237d75e9fe134e6683",
+            "setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE": "5a57cb4db85e2a2dd88c290628908add57e3451449e0a9a71fdfb38776fd759d",
+            "setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+            "setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+            "setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+            "setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+            "setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE": "29e0fd62e929850e86eb28c3fdccf0cefdf4fa94879011cffb3d0d4bed6d4db6",
+            "setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE": "b80816b0d530b8accb4c2211783790984a6e3b61922c2b5ee92f3372ab2742fe",
+            "setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt": "30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654",
+            "setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE": "5a57cb4db85e2a2dd88c290628908add57e3451449e0a9a71fdfb38776fd759d",
+            "setuptools/config/NOTICE": "2dddf08818297a3b89d43d95ff659d8da85741108c9136dfa3a4d856c0623bd8",
+            "setuptools/config/_validate_pyproject/NOTICE": "09c9bcea95ca086f8bc5bed174e40bc835b297d40fb5f86bbbb570fe0a5581a7"
+          },
+          "sha256": "51a52592b3b99e102b609654876bd65f19f999935166d1352678931132b0c670",
+          "source_identical_notice_members": [
+            "setuptools-84.0.0.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE",
+            "setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE",
+            "setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE",
+            "setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE.APACHE",
+            "setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE.BSD",
+            "setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt",
+            "setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE",
+            "setuptools/config/NOTICE",
+            "setuptools/config/_validate_pyproject/NOTICE"
+          ],
+          "url": "https://files.pythonhosted.org/packages/95/9c/c510029fc6ef33a6275cd2c5d3cecd6613dfd6aa401d57c54f1c18852ccf/setuptools-84.0.0-py3-none-any.whl"
+        }
+      }
+    },
+    "package_ci_run": 47471309414,
+    "ruff_git_source_grants": [
+      {
+        "git_blob": "32781d976c1cf40e492c738d61e7656729686ddf",
+        "sha256": "a11232911aa0d746688b560af367728021184084eeb6328a1922d60925c5eda0",
+        "url": "https://raw.githubusercontent.com/astral-sh/lsp-types/3512a9f33eadc5402cfab1b8f7340824c8ca1439/LICENSE"
+      },
+      {
+        "git_blob": "16fe87b06e802f094b3fbb0894b137bca2b16ef1",
+        "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "url": "https://raw.githubusercontent.com/salsa-rs/salsa/3c7f1694c9efba751dbeeacfbc93b227586e316a/LICENSE-APACHE"
+      },
+      {
+        "git_blob": "31aa79387f27e730e33d871925e152e35e428031",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+        "url": "https://raw.githubusercontent.com/salsa-rs/salsa/3c7f1694c9efba751dbeeacfbc93b227586e316a/LICENSE-MIT"
+      }
+    ],
+    "runner_published_inventory": {
+      "created": "2026-12-04T13:16:12Z",
+      "creation_info": {
+        "created": "2026-12-04T13:16:12Z",
+        "creators": [
+          "Organization: Anchore, Inc",
+          "Tool: syft-1.57.2"
+        ],
+        "licenseListVersion": "3.29"
+      },
+      "document": "/",
+      "internal_inventory": {
+        "id": 813571791,
+        "sha256": "beca18af5e0e11ce7da3cb7243df3a81a5ccd7bc0fcbf0002d7adeb3906e1bbc"
+      },
+      "namespace": "https://anchore.com/syft/dir/-9d1a8e9b-9b51-4d72-9559-62aafbeb7156",
+      "observed_image_version": "20261129.15.1",
+      "observed_runner_version": "20261111.635",
+      "packages": 45849,
+      "packages_without_concluded_license": 45333,
+      "packages_without_declared_license": 35451,
+      "release_url": "https://github.com/actions/runner-images/releases/tag/ubuntu26/20261129.15",
+      "sha256": "cc202ec306998c8f74b4987682a4d3620a875d819138d1ae87fdbbc196882a15",
+      "spdx_version": "SPDX-2.3",
+      "spdx_zip": {
+        "id": 832240151,
+        "sha256": "7a33b1f3af68788ade1dd8653ff0dfaaa1c51d9bb4c8d68061e4d5e5b0f69d6f"
+      }
+    },
+    "source_commit": "96d47a1997e534cbecab1a9f1a105d854c9d77b5",
+    "uv_release_archive": {
+      "archive_payload": [
+        "uv",
+        "uvx"
+      ],
+      "sha256": "a7fbaff2b9a271d85c1bdb540941090fd1ce011797b4abeb48e4dcd39c2471d5",
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.9/uv-x86_64-unknown-linux-gnu.tar.gz"
+    }
+  },
+  "knowledge": {
+    "compose_ci_run": 47476941942,
+    "fabric_110_exact_wheel_matches": {
+      "cffi": {
+        "amd64": "cffi-2.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+        "arm64": "cffi-2.1.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.whl"
+      },
+      "pydantic-core": {
+        "amd64": "pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+        "arm64": "pydantic_core-2.50.5-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.whl"
+      }
+    },
+    "frozen_feed_sources": {
+      "attack_enterprise_20_1": {
+        "original_commit": "a8db2f52eb933c9c99060c123e088b3326d3a607",
+        "original_grant_sha256": "738144f7fb054722a4ef9d3367c51710341dc12fc574c6ac3a41daaaecd8bf5e",
+        "upstream_bundle_sha256": "539a843a7b53ed9749740b2123dddae3726b1a4831841c32aca740b011b910b5"
+      },
+      "feeds_config_sha256": "0c54379e754a4996bcddd6da4e6ff9e9fbc2c027d71dcd17418ecb34aed112df",
+      "lite_policy_sha256": "085f3162aa73df9d627d56aed2ab09267dda023117886c8d10c77986f5ddd44e"
+    },
+    "job_logs": {
+      "amd64": "34766b5981b43aed9fe749b1f0ada76b4a3be69e07d6d2b7b9a664d2218a3e28",
+      "arm64": "726b74cee94c03e50131b12a7f949c16b1782040d3fa478ef8662fe3b4a283f9"
+    },
+    "libyaml": {
+      "defined_symbol_both_architectures": "yaml_get_version",
+      "elf_version_string_both_architectures": "0.2.6",
+      "git_blob": "3d82c281ee8ceb45368153139f5935bd8d39c816",
+      "sha256": "c40112449f254b9753045925248313e9270efa36d226b22d82d4cc6c43c57f29",
+      "url": "https://raw.githubusercontent.com/yaml/libyaml/fc96aa689026e314f2177e69a2903ef045aec571/License",
+      "version": "0.2.6",
+      "wheel_build_workflow": {
+        "git_blob": "19a75bc4d41147fef4ca4ea0893dec643a77fea9",
+        "sha256": "728ada5551aef71ec5f0a9f28a862b8919e582b3496e8793162f59f934c9e1e9",
+        "url": "https://raw.githubusercontent.com/yaml/pyyaml/575f0e87bcc3b95f4df8da4aaddb0bef4e4553fc/.github/workflows/ci.yaml"
+      }
+    },
+    "native_inputs": {
+      "PyNaCl": {
+        "pypi_armhf_cp311_compatible_filename_candidates": [],
+        "sdist": {
+          "cargo_locks": [],
+          "notices": {
+            "pynacl-1.6.2/LICENSE": "d3174ad63e721d4c9dccb8ad4320848992d314369bc46319720b5802c9153fe9",
+            "pynacl-1.6.2/licenses/LICENSE.libsodium.txt": "508a76d186356c0dd807a670ef510964f8724557024796a2c426c6c0e19ab683",
+            "pynacl-1.6.2/src/libsodium/LICENSE": "508a76d186356c0dd807a670ef510964f8724557024796a2c426c6c0e19ab683"
+          },
+          "sha256": "018494d6d696ae03c7e656e5e74cdfd8ea1326962cc401bcf018f1ed8436811c",
+          "url": "https://files.pythonhosted.org/packages/d9/9a/4019b524b03a13438637b11538c82781a5eda427394380381af8f04f467a/pynacl-1.6.2.tar.gz"
+        },
+        "version": "1.6.2",
+        "wheels": {
+          "amd64": {
+            "license_metadata": [
+              "License: Apache-2.0",
+              "License-File: LICENSE",
+              "License-File: licenses/LICENSE.libsodium.txt"
+            ],
+            "native_objects": {
+              "nacl/_sodium.abi3.so": {
+                "machine": "Advanced Micro Devices X86-64",
+                "needed": [
+                  "libc.so.6"
+                ],
+                "sha256": "554206748472a39920ad95a26b6c217ce65439fd58d755a0f05457b3cbfbb57f"
+              }
+            },
+            "notices": {
+              "pynacl-1.6.2.dist-info/licenses/LICENSE": "d3174ad63e721d4c9dccb8ad4320848992d314369bc46319720b5802c9153fe9",
+              "pynacl-1.6.2.dist-info/licenses/licenses/LICENSE.libsodium.txt": "508a76d186356c0dd807a670ef510964f8724557024796a2c426c6c0e19ab683"
+            },
+            "sha256": "c8a231e36ec2cab018c4ad4358c386e36eede0319a0c41fed24f840b1dac59f6",
+            "source_identical_notice_members": [
+              "pynacl-1.6.2.dist-info/licenses/LICENSE",
+              "pynacl-1.6.2.dist-info/licenses/licenses/LICENSE.libsodium.txt"
+            ],
+            "url": "https://files.pythonhosted.org/packages/c9/a8/b917096b1accc9acd878819a49d3d84875731a41eb665f6ebc826b1af99e/pynacl-1.6.2-cp38-abi3-manylinux_2_34_x86_64.whl"
+          },
+          "arm64": {
+            "license_metadata": [
+              "License: Apache-2.0",
+              "License-File: LICENSE",
+              "License-File: licenses/LICENSE.libsodium.txt"
+            ],
+            "native_objects": {
+              "nacl/_sodium.abi3.so": {
+                "machine": "AArch64",
+                "needed": [
+                  "libc.so.6",
+                  "ld-linux-aarch64.so.1"
+                ],
+                "sha256": "1e1731801e98c26de5ec08c20a6116c34d812b6bddf19c72e642a04ef9eab2d9"
+              }
+            },
+            "notices": {
+              "pynacl-1.6.2.dist-info/licenses/LICENSE": "d3174ad63e721d4c9dccb8ad4320848992d314369bc46319720b5802c9153fe9",
+              "pynacl-1.6.2.dist-info/licenses/licenses/LICENSE.libsodium.txt": "508a76d186356c0dd807a670ef510964f8724557024796a2c426c6c0e19ab683"
+            },
+            "sha256": "26bfcd00dcf2cf160f122186af731ae30ab120c18e8375684ec2670dccd28130",
+            "source_identical_notice_members": [
+              "pynacl-1.6.2.dist-info/licenses/LICENSE",
+              "pynacl-1.6.2.dist-info/licenses/licenses/LICENSE.libsodium.txt"
+            ],
+            "url": "https://files.pythonhosted.org/packages/c4/58/fc6e649762b029315325ace1a8c6be66125e42f67416d3dbd47b69563d61/pynacl-1.6.2-cp38-abi3-manylinux_2_34_aarch64.whl"
+          }
+        }
+      },
+      "PyYAML": {
+        "pypi_armhf_cp311_compatible_filename_candidates": [],
+        "sdist": {
+          "cargo_locks": [],
+          "notices": {
+            "pyyaml-6.0.4/LICENSE": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4"
+          },
+          "sha256": "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a",
+          "url": "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz"
+        },
+        "version": "6.0.4",
+        "wheels": {
+          "amd64": {
+            "license_metadata": [
+              "License: MIT",
+              "License-File: LICENSE"
+            ],
+            "native_objects": {
+              "yaml/_yaml.cpython-311-x86_64-linux-gnu.so": {
+                "machine": "Advanced Micro Devices X86-64",
+                "needed": [
+                  "libpthread.so.0",
+                  "libc.so.6"
+                ],
+                "sha256": "8e6b0f30e9f668f35601c640ec23c98754b94ed889aa3c1d720f63005dd6556a"
+              }
+            },
+            "notices": {
+              "pyyaml-6.0.4.dist-info/licenses/LICENSE": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4"
+            },
+            "sha256": "622aa875fa6533f25fedcffe23079357d65a690d462200afed5d8e9d0e01ebee",
+            "source_identical_notice_members": [
+              "pyyaml-6.0.4.dist-info/licenses/LICENSE"
+            ],
+            "url": "https://files.pythonhosted.org/packages/9d/3e/c1c307b6c03e4ea7d86f166f14920ead07aecc35e88d873814d12aa2da66/pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+          },
+          "arm64": {
+            "license_metadata": [
+              "License: MIT",
+              "License-File: LICENSE"
+            ],
+            "native_objects": {
+              "yaml/_yaml.cpython-311-aarch64-linux-gnu.so": {
+                "machine": "AArch64",
+                "needed": [
+                  "libpthread.so.0",
+                  "libc.so.6"
+                ],
+                "sha256": "340f2ba928147f0d876b017e77e3f71dea6d94ac4ccf7e655774bba03a577d33"
+              }
+            },
+            "notices": {
+              "pyyaml-6.0.4.dist-info/licenses/LICENSE": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4"
+            },
+            "sha256": "71bb5b87465d88d1dfc577115af6d435bff9b26f2512936f610c26aa55966028",
+            "source_identical_notice_members": [
+              "pyyaml-6.0.4.dist-info/licenses/LICENSE"
+            ],
+            "url": "https://files.pythonhosted.org/packages/fa/88/d99fc8f2cfb33ab7786fb3f6da90eddc1ed9709196bffcb4a487d7f53844/pyyaml-6.0.4-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl"
+          }
+        }
+      },
+      "cffi": {
+        "pypi_armhf_cp311_compatible_filename_candidates": [],
+        "sdist": {
+          "cargo_locks": [],
+          "notices": {
+            "cffi-2.1.1/LICENSE": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+          },
+          "sha256": "dd31f52ea1086513bb9df30f8fcee9b8918323ae067a3d5b78bc826a000712be",
+          "url": "https://files.pythonhosted.org/packages/9e/ef/008a1939e372c06329a3fce4279c02f328488f3526744906eeec3da7ad5f/cffi-2.1.1.tar.gz"
+        },
+        "version": "2.1.1",
+        "wheels": {
+          "amd64": {
+            "license_metadata": [
+              "License-Expression: MIT-0",
+              "License-File: LICENSE"
+            ],
+            "native_objects": {
+              "_cffi_backend.cpython-311-x86_64-linux-gnu.so": {
+                "machine": "Advanced Micro Devices X86-64",
+                "needed": [
+                  "libpthread.so.0",
+                  "libc.so.6",
+                  "ld-linux-x86-64.so.2"
+                ],
+                "sha256": "192828af4429c83d5cd92c40275ffd3c71459c3dc7a58e43cf4b5c346d78dc8e"
+              }
+            },
+            "notices": {
+              "cffi-2.1.1.dist-info/licenses/LICENSE": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            },
+            "sha256": "34e261f78cb6ceaaa36f42f2613f4380d94d9c759a9c73c769ee6e0247364632",
+            "source_identical_notice_members": [
+              "cffi-2.1.1.dist-info/licenses/LICENSE"
+            ],
+            "url": "https://files.pythonhosted.org/packages/f7/a4/4399daaf8f7dfee9d7c3327fdb0426ee041cc63edc358b93911ceb2bfc7a/cffi-2.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+          },
+          "arm64": {
+            "license_metadata": [
+              "License-Expression: MIT-0",
+              "License-File: LICENSE"
+            ],
+            "native_objects": {
+              "_cffi_backend.cpython-311-aarch64-linux-gnu.so": {
+                "machine": "AArch64",
+                "needed": [
+                  "libpthread.so.0",
+                  "libc.so.6"
+                ],
+                "sha256": "da70f5d8c0ff4f5b09056666febe633b32ad5b31fd781511a1599ec1f6bc90a5"
+              }
+            },
+            "notices": {
+              "cffi-2.1.1.dist-info/licenses/LICENSE": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            },
+            "sha256": "3311ed60d36f83378794e1009ac6258bafbf81f7888b4caa7b35a521e3f95813",
+            "source_identical_notice_members": [
+              "cffi-2.1.1.dist-info/licenses/LICENSE"
+            ],
+            "url": "https://files.pythonhosted.org/packages/ad/66/c19feabb28485b6e0bbaaafa90837a1ef5d302e90f2178bd33f17a49879b/cffi-2.1.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.whl"
+          }
+        }
+      },
+      "pydantic-core": {
+        "pypi_armhf_cp311_compatible_filename_candidates": [
+          "pydantic_core-2.50.5-cp311-cp311-manylinux2014_armv7l.manylinux_2_17_armv7l.whl"
+        ],
+        "sdist": {
+          "cargo_locks": [
+            {
+              "git_sources": [],
+              "path": "pydantic_core-2.50.5/Cargo.lock",
+              "registry_records": 101,
+              "sha256": "1ddf927d1c3788643c4b92a25060ef5bea64d0b081bda7c517193fb531506444",
+              "workspace_records": 1
+            }
+          ],
+          "notices": {
+            "pydantic_core-2.50.5/LICENSE": "2afdd30d54b4d62b6f488a6bcc1546e84ec5061f13f4209c03d012348783795a"
+          },
+          "sha256": "1e740886083ff95530d694e6a3f09ed914bcf92a496d16acd307c6c3484fc36d",
+          "url": "https://files.pythonhosted.org/packages/fb/63/0ceb815a7762576027ce388544c573d440574f95afb1302a2496b96db548/pydantic_core-2.50.5.tar.gz"
+        },
+        "version": "2.50.5",
+        "wheels": {
+          "amd64": {
+            "license_metadata": [
+              "License-File: LICENSE",
+              "License-Expression: MIT"
+            ],
+            "native_objects": {
+              "pydantic_core/_pydantic_core.cpython-311-x86_64-linux-gnu.so": {
+                "machine": "Advanced Micro Devices X86-64",
+                "needed": [
+                  "libgcc_s.so.1",
+                  "librt.so.1",
+                  "libpthread.so.0",
+                  "libdl.so.2",
+                  "libc.so.6",
+                  "ld-linux-x86-64.so.2"
+                ],
+                "sha256": "af9c7da30d2b37cb8ec0efcef162a77a7c5ae7f5ddb482bd6498294b1e0a4a63"
+              }
+            },
+            "notices": {
+              "pydantic_core-2.50.5.dist-info/licenses/LICENSE": "2afdd30d54b4d62b6f488a6bcc1546e84ec5061f13f4209c03d012348783795a"
+            },
+            "sha256": "488319076ec92908b91fc6265ce761f1d78748f69f85518564fd16bf333e1b70",
+            "source_identical_notice_members": [
+              "pydantic_core-2.50.5.dist-info/licenses/LICENSE"
+            ],
+            "url": "https://files.pythonhosted.org/packages/bd/77/9520ca4c8f9bac81c2c4124389a8413c9d0e97e054b1d0c854b71e104297/pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+          },
+          "arm64": {
+            "license_metadata": [
+              "License-File: LICENSE",
+              "License-Expression: MIT"
+            ],
+            "native_objects": {
+              "pydantic_core/_pydantic_core.cpython-311-aarch64-linux-gnu.so": {
+                "machine": "AArch64",
+                "needed": [
+                  "libgcc_s.so.1",
+                  "libpthread.so.0",
+                  "libdl.so.2",
+                  "libc.so.6"
+                ],
+                "sha256": "15c680637e55506c510233f32963e36b09d62cae1215b3b8a434304c29cd94da"
+              }
+            },
+            "notices": {
+              "pydantic_core-2.50.5.dist-info/licenses/LICENSE": "2afdd30d54b4d62b6f488a6bcc1546e84ec5061f13f4209c03d012348783795a"
+            },
+            "sha256": "ba2b34529984a8e3cb1bc62a7687617722695a2cb4e57958de32a0eba128a07a",
+            "source_identical_notice_members": [
+              "pydantic_core-2.50.5.dist-info/licenses/LICENSE"
+            ],
+            "url": "https://files.pythonhosted.org/packages/8f/bd/029b44924c3df7cf74f2127384ed628aa9070df05881582cca17e5a113c8/pydantic_core-2.50.5-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.whl"
+          }
+        }
+      }
+    },
+    "source_commit": "9740013c56459c2fae6008555e70d8ddea523165"
+  }
+}
