@@ -69,6 +69,8 @@ License by repository:
 
 ## Website licenses
 
-The [Azazel documentation license](../assets/licenses/azazel-apache-2.0.txt) is Apache-2.0. The site includes [Just the Docs](../assets/licenses/just-the-docs-mit.txt) and [Lunr](../assets/licenses/lunr-mit.txt) under MIT. The theme includes [accessible-pygments](../assets/licenses/accessible-pygments-bsd-3-clause.txt) under BSD-3-Clause.
+The [Azazel documentation license](../assets/licenses/azazel-apache-2.0.txt) is Apache-2.0. The site includes [Just the Docs](../assets/licenses/just-the-docs-mit.txt) and [Lunr](../assets/licenses/lunr-mit.txt) under MIT. The theme includes [accessible-pygments](../assets/licenses/accessible-pygments-bsd-3-clause.txt) under BSD-3-Clause and [normalize.css 8.0.1](../assets/licenses/normalize-css-mit.txt) by Nicolas Gallagher and Jonathan Neal under MIT.
 
 The site's Google Fonts stylesheets request [Inter](../assets/licenses/inter-ofl-1.1.txt) and [JetBrains Mono](../assets/licenses/jetbrains-mono-ofl-1.1.txt), both under SIL Open Font License 1.1. Google Fonts serves the font binaries.
+
+The Just the Docs example images contain a photo, [Wroclaw University Library digitizing rare archival texts](https://www.flickr.com/photos/97810305@N08/9401451269) by [j_cadmus](https://www.flickr.com/photos/97810305@N08), distributed under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). The theme ships a full-size copy and a resized copy.

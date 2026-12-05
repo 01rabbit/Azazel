@@ -1,0 +1,67 @@
+{
+  "observed_utc_date": "2026-12-05",
+  "forward_source": {
+    "commit": "a13a7e0c31bc1a4cbf286a0dbed194d46e60c35a",
+    "tree": "94e239769681bec141598d39145c3e783dc3e4af",
+    "archive_url": "https://codeload.github.com/01rabbit/Azazel/tar.gz/a13a7e0c31bc1a4cbf286a0dbed194d46e60c35a",
+    "archive_sha256": "c7dbf00e4905bb175486434d92d29f3f46305318147f5b77e5b2a4b53c3f406d",
+    "regular_files_compared_to_git": 498,
+    "symlinks_compared_to_git": 0
+  },
+  "pages": {
+    "run_id": 47504829102,
+    "build_job_id": 145626633648,
+    "build_job_log_sha256": "e01879d0e1734c2f6805f29d2cdbfaee738207bdc58f6772a73a19433d8a627c",
+    "artifact_id": 15926500686,
+    "artifact_zip_sha256": "f30bed0e28dabcc590500cd75191c60e2336dade13a5f63f96631ecc6b2faaf7",
+    "artifact_tar_sha256": "2e15a0074726588cb27fbaa54fa0895897e203b51037b2e0323a8abd8e5c85fc",
+    "regular_files": 96,
+    "live_paths_matching_tar": [
+      "about/credits.html",
+      "assets/branding/azazel-series-banner.svg",
+      "assets/branding/azazel-wordmark.svg",
+      "assets/css/just-the-docs-dark.css",
+      "assets/diagrams/delaying-action-cycle.svg",
+      "assets/diagrams/gateway-boundary.svg",
+      "assets/diagrams/initiative-through-response.svg",
+      "assets/licenses/accessible-pygments-bsd-3-clause.txt",
+      "assets/licenses/azazel-apache-2.0.txt",
+      "assets/licenses/inter-ofl-1.1.txt",
+      "assets/licenses/jetbrains-mono-ofl-1.1.txt",
+      "assets/licenses/just-the-docs-mit.txt",
+      "assets/licenses/lunr-mit.txt",
+      "index.html",
+      "index_ja.html"
+    ],
+    "site_paths_matching_forward_source": [
+      "assets/branding/azazel-series-banner.svg",
+      "assets/branding/azazel-wordmark.svg",
+      "assets/diagrams/delaying-action-cycle.svg",
+      "assets/diagrams/gateway-boundary.svg",
+      "assets/diagrams/initiative-through-response.svg",
+      "assets/licenses/accessible-pygments-bsd-3-clause.txt",
+      "assets/licenses/azazel-apache-2.0.txt",
+      "assets/licenses/inter-ofl-1.1.txt",
+      "assets/licenses/jetbrains-mono-ofl-1.1.txt",
+      "assets/licenses/just-the-docs-mit.txt",
+      "assets/licenses/lunr-mit.txt"
+    ],
+    "site_paths_matching_pinned_theme": [
+      "assets/images/large-image.jpg",
+      "assets/images/small-image.jpg",
+      "assets/js/vendor/lunr.min.js"
+    ],
+    "build_container_digest": "sha256:6791ebfd912185ed59bfb5fb102664fa872496b79f87ff8b9cfba292a7345041",
+    "theme_commit": "d999bae839ff1db571557dcd6330c788ddace9b3",
+    "theme_archive_sha256": "7af697ad8ee1779e93b594f2aa3b387ba8bfeb1d0fa5e45ef5b0cf6815add3ec"
+  },
+  "retired_sha256_absent_from_source_and_pages": {
+    "Azazel_logo.PNG": "9e9ca061e91669e434003d0482c944d6e6ca9efb5b151212ada37fedaa369d80",
+    "azazel-banner.png": "5e68ce67a2e3f53627108959c7527986b458cb8e9d88abc6c6e4fbd33d46036e",
+    "azazel-pi-prototype.jpg": "a7ed2c50be70afa381f99f5658e534cce85123f2111f7eb287ac58b500365fbe",
+    "azazel-zero-prototype.jpg": "7388c594bdc21e3f82068cae41083a878bc777ffddad8a2c643edb558628aa24",
+    "cyber-scapegoat-gateway.png": "270cd978314ece77acf6a8025fd1247032851128cd4857a998e80ccf5cba68bd",
+    "delaying-action.png": "527af24814820eddeff552bc3c2cb9ca18a7b9d802c097e4dd3f92eacf5275bc",
+    "go-no-sen-後の先.png": "fa6359df2a2c96cab987ab1bef756ee16a83ef87643f00793365b0d0bb05f8f7"
+  }
+}

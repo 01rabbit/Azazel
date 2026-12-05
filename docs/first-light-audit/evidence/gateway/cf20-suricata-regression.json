@@ -1,0 +1,31 @@
+{
+  "scope": {
+    "candidate": "Suricata",
+    "decision": "adopted",
+    "nomination_sha256": "b696df90abb5a92ac7960d97a580ef09efded135a88ae31c67ab190ac5fafb48"
+  },
+  "commits": {
+    "Azazel-Edge": "01bd24e6a64287efe76e2fe10723243efd422e65",
+    "Azazel-Nexus": "a4f2249726a81d4ca9ab5e38e418c1b95748c026"
+  },
+  "suites": [
+    {
+      "repository": "Azazel-Edge",
+      "suite": "Debian CI Suricata rule contract and pcap replay, run 47484186391 job 145561899968",
+      "command": "python3 -m pytest -q -rs -p no:cacheprovider tests/test_suricata_rules_v1.py",
+      "passed": 7,
+      "failed": 0,
+      "skipped": 0,
+      "skip_reason": null
+    },
+    {
+      "repository": "Azazel-Nexus",
+      "suite": "Gateway source proof, topology, HIL evidence parsing, dependencies, and delivery with CPython 3.13.5 and pytest 9.2.0",
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:runtime/src:tests/unit:. python3.13 -m pytest -q -p no:cacheprovider tests/unit/test_gateway_source_proof.py tests/unit/test_runtime_gateway_topology.py tests/unit/test_hil_gateway_evidence.py tests/unit/test_runtime_gateway_dependencies.py tests/unit/test_cf20_delivery.py",
+      "passed": 69,
+      "failed": 0,
+      "skipped": 0,
+      "skip_reason": null
+    }
+  ]
+}

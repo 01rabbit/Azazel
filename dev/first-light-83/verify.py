@@ -23,6 +23,10 @@ CANDIDATES = {
     "Zeek", "Suricata", "Sigma", "OpenCTI", "Wazuh", "DFIR-IRIS",
     "Velociraptor", "Falco", "Oxylabs", "YARA-X",
 }
+SURICATA_NOMINATION = {
+    "path": "evidence/gateway/cf20-wifi-nomination.json",
+    "sha256": "b696df90abb5a92ac7960d97a580ef09efded135a88ae31c67ab190ac5fafb48",
+}
 DISTRIBUTION_KINDS = {
     "runtime", "development", "build", "optional", "os", "oci", "native",
     "rules", "data",
@@ -753,9 +757,15 @@ def verify_candidate(root, name, entry, repositories):
     if decision == "pending":
         return f"{name}: {entry['reason']}"
     required = {"design"}
+    scope = {"candidate": name, "decision": decision}
+    nominated_suricata = name == "Suricata" and decision == "adopted"
     if decision == "adopted":
         required.update({"implementation", "regression"})
-    scope = {"candidate": name, "decision": decision}
+    if nominated_suricata:
+        require(entry["evidence"].get("nomination") == SURICATA_NOMINATION,
+                f"{name}: adoption requires the exact owner-nominated CF-20 delivery")
+        required.add("nomination")
+        scope["nomination_sha256"] = SURICATA_NOMINATION["sha256"]
     checks = verify_review(paths, entry["evidence"], scope, name, required)
     expected = {"design"}
     if decision == "adopted":
@@ -766,8 +776,14 @@ def verify_candidate(root, name, entry, repositories):
         implementation = checks["implementation"]
         require(isinstance(implementation, dict) and bool(implementation),
                 f"{name}: expected implementation repositories and commits")
+        if nominated_suricata:
+            nomination = read_json(paths["nomination"])
+            require(implementation == {
+                "Azazel-Edge": nomination["edge_revision"],
+                "Azazel-Nexus": nomination["nexus_revision"],
+            }, f"{name}: implementation must match both nominated Edge and Nexus revisions")
         for repo, commit in implementation.items():
-            require(repo in repositories and repositories[repo]["commit"] == commit,
+            require(repo in repositories and (nominated_suricata or repositories[repo]["commit"] == commit),
                     f"{name}: implementation commit does not match the audit pin for {repo}")
             require(repositories[repo]["classification"] == "active",
                     f"{name}: implementation repository must be active: {repo}")

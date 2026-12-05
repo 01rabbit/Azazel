@@ -321,6 +321,77 @@ class VerifierTests(unittest.TestCase):
         with self.assertRaisesRegex(verify.InvalidEvidence, "implementation commit does not match"):
             self.verify()
 
+    def nominated_candidate(self, name="Suricata", *, change_pins=None, nomination_path=None,
+                            change_nomination=None):
+        nomination_ref = verify.SURICATA_NOMINATION
+        filename = nomination_path or nomination_ref["path"]
+        audit_root = Path(verify.__file__).resolve().parents[2] / verify.DEFAULT_INDEX.parent
+        nomination = (audit_root / nomination_ref["path"]).read_text(encoding="utf-8")
+        pins = {
+            "Azazel-Edge": json.loads(nomination)["edge_revision"],
+            "Azazel-Nexus": json.loads(nomination)["nexus_revision"],
+        }
+        if change_pins:
+            change_pins(pins)
+        if change_nomination:
+            nomination = change_nomination(nomination)
+        (self.root / filename).parent.mkdir(parents=True, exist_ok=True)
+        scope = {"candidate": name, "decision": "adopted"}
+        if name == "Suricata":
+            scope["nomination_sha256"] = nomination_ref["sha256"]
+        artifacts = {
+            "nomination": self.write(filename, nomination),
+            "design": self.write("nomination-design.md", "Fixture design"),
+            "implementation": self.write("nomination-implementation.md", "Fixture implementation"),
+            "regression": self.write("nomination-regression.json", {
+                "scope": scope,
+                "commits": pins,
+                "suites": [{
+                    "repository": repo, "suite": "Gateway regression suite",
+                    "command": "pytest", "passed": 1, "failed": 0, "skipped": 0,
+                    "skip_reason": None,
+                } for repo in pins],
+            }),
+        }
+        review = self.write("nomination-review.json", {
+            "scope": scope, "reviewer": "Fixture reviewer", "result": "accepted", "open_items": [],
+            "artifacts": artifacts,
+            "checks": {"design": "passed", "implementation": pins, "regression": "passed"},
+        })
+        return {"decision": "adopted", "reason": "Fixture adoption", "evidence": {**artifacts, "review": review}}
+
+    def test_suricata_accepts_both_exact_nominated_pins(self):
+        entry = self.nominated_candidate()
+        self.assertIsNone(verify.verify_candidate(self.root, "Suricata", entry, self.index["repositories"]))
+
+    def test_suricata_rejects_an_inactive_implementing_repository(self):
+        entry = self.nominated_candidate()
+        self.index["repositories"]["Azazel-Nexus"]["classification"] = "archived"
+        with self.assertRaisesRegex(verify.InvalidEvidence, "implementation repository must be active"):
+            verify.verify_candidate(self.root, "Suricata", entry, self.index["repositories"])
+
+    def test_suricata_rejects_other_nomination_bytes_or_path(self):
+        for options in ({"change_nomination": lambda text: text + "\n"},
+                        {"nomination_path": "alternate-nomination.json"}):
+            with self.subTest(options=options):
+                entry = self.nominated_candidate(**options)
+                with self.assertRaisesRegex(verify.InvalidEvidence, "exact owner-nominated"):
+                    verify.verify_candidate(self.root, "Suricata", entry, self.index["repositories"])
+
+    def test_suricata_rejects_partial_swapped_or_audit_implementation_pins(self):
+        for change in (lambda pins: pins.pop("Azazel-Nexus"),
+                       lambda pins: pins.update({"Azazel-Nexus": pins["Azazel-Edge"]}),
+                       lambda pins: pins.update({"Azazel-Nexus": self.commit})):
+            with self.subTest(change=change):
+                entry = self.nominated_candidate(change_pins=change)
+                with self.assertRaisesRegex(verify.InvalidEvidence, "both nominated Edge and Nexus"):
+                    verify.verify_candidate(self.root, "Suricata", entry, self.index["repositories"])
+
+    def test_other_candidate_cannot_reuse_nomination_instead_of_audit_pins(self):
+        entry = self.nominated_candidate("Zeek")
+        with self.assertRaisesRegex(verify.InvalidEvidence, "does not match the audit pin"):
+            verify.verify_candidate(self.root, "Zeek", entry, self.index["repositories"])
+
     def accept_profile(self, disposition="distribution"):
         self.profile.update(status="verified", disposition=disposition)
         self.policy["Azazel-Edge"]["profiles"]["amd64"] = dict(self.profile_spec, disposition=disposition)

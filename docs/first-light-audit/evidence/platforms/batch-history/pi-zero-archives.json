@@ -1,0 +1,361 @@
+{
+  "observed_utc_date": "2026-12-05",
+  "azazel_pi": [
+    {
+      "tag": "azazel-pi-eol-2026-05-16",
+      "commit": "f1e71caeb1dac267f21b4bf82b53401998a2b6d4",
+      "archive_url": "https://codeload.github.com/01rabbit/Azazel-Pi/tar.gz/refs/tags/azazel-pi-eol-2026-05-16",
+      "archive_sha256": "4fa5604ee88341f4435e549df2d4ba2035c0e30b2ef930fd840b77726e3f5d54",
+      "regular_files": 251,
+      "symlinks": 0,
+      "named_license_files": {
+        "LICENSE": "492af205012c03356fdf017a6e13fc15e0a12dfd9a685966e4c087532f3a82d4"
+      },
+      "artwork_font_and_document_candidates": [
+        {
+          "path": "fonts/Tamanegi_kaisyo_geki_v7.ttf",
+          "sha256": "b7c15d9483244c3044bb442dc3730fb16c69c10233b53261977f6de3865a2c0b"
+        },
+        {
+          "path": "icons/wifi.png",
+          "sha256": "5c188ce67d983efa646cf080637f22565a6997f7cb0b0fc5e561a78b6fc7c8e8"
+        },
+        {
+          "path": "images/Azazel-Edge_logo.png",
+          "sha256": "c5805a42b258931cee44db1af06313a78add1c7f52ee3c003c858b1d0ad345e8"
+        },
+        {
+          "path": "images/Azazel_logo.PNG",
+          "sha256": "9e9ca061e91669e434003d0482c944d6e6ca9efb5b151212ada37fedaa369d80"
+        },
+        {
+          "path": "images/azazel-edge-prototype.jpg",
+          "sha256": "a7ed2c50be70afa381f99f5658e534cce85123f2111f7eb287ac58b500365fbe"
+        },
+        {
+          "path": "images/azazel_preview.png",
+          "sha256": "c04006b98240b0cb4ba33548b4b7bb7400dd42d55c24a273e1458ec076e4fe34"
+        }
+      ]
+    },
+    {
+      "tag": "v3.2.0",
+      "commit": "78540efe99188d12ac3a79078cd17176f599d705",
+      "archive_url": "https://codeload.github.com/01rabbit/Azazel-Pi/tar.gz/refs/tags/v3.2.0",
+      "archive_sha256": "a46f69f4a7ec7bf7f13de5e287c1d88a4264892053c20f3459fe8db146dd3cc3",
+      "regular_files": 238,
+      "symlinks": 0,
+      "named_license_files": {
+        "LICENSE": "492af205012c03356fdf017a6e13fc15e0a12dfd9a685966e4c087532f3a82d4"
+      },
+      "artwork_font_and_document_candidates": [
+        {
+          "path": "fonts/Tamanegi_kaisyo_geki_v7.ttf",
+          "sha256": "b7c15d9483244c3044bb442dc3730fb16c69c10233b53261977f6de3865a2c0b"
+        },
+        {
+          "path": "icons/wifi.png",
+          "sha256": "5c188ce67d983efa646cf080637f22565a6997f7cb0b0fc5e561a78b6fc7c8e8"
+        },
+        {
+          "path": "images/Azazel_logo.PNG",
+          "sha256": "9e9ca061e91669e434003d0482c944d6e6ca9efb5b151212ada37fedaa369d80"
+        },
+        {
+          "path": "images/azazel-pi-prototype.jpg",
+          "sha256": "a7ed2c50be70afa381f99f5658e534cce85123f2111f7eb287ac58b500365fbe"
+        },
+        {
+          "path": "images/azazel_preview.png",
+          "sha256": "c04006b98240b0cb4ba33548b4b7bb7400dd42d55c24a273e1458ec076e4fe34"
+        }
+      ]
+    },
+    {
+      "tag": "v3.1.0",
+      "commit": "a7a737bdb4dc11ce82e803c55f27881c1e42d7e6",
+      "archive_url": "https://codeload.github.com/01rabbit/Azazel-Pi/tar.gz/refs/tags/v3.1.0",
+      "archive_sha256": "a803be59668a19c84a6001359dfe1b1e0fd6864a39b4076c11a9c377aa26782e",
+      "regular_files": 211,
+      "symlinks": 0,
+      "named_license_files": {
+        "LICENSE": "492af205012c03356fdf017a6e13fc15e0a12dfd9a685966e4c087532f3a82d4"
+      },
+      "artwork_font_and_document_candidates": [
+        {
+          "path": "fonts/Tamanegi_kaisyo_geki_v7.ttf",
+          "sha256": "b7c15d9483244c3044bb442dc3730fb16c69c10233b53261977f6de3865a2c0b"
+        },
+        {
+          "path": "icons/wifi.png",
+          "sha256": "5c188ce67d983efa646cf080637f22565a6997f7cb0b0fc5e561a78b6fc7c8e8"
+        },
+        {
+          "path": "images/Azazel_logo.PNG",
+          "sha256": "9e9ca061e91669e434003d0482c944d6e6ca9efb5b151212ada37fedaa369d80"
+        },
+        {
+          "path": "images/azazel-pi-prototype.jpg",
+          "sha256": "a7ed2c50be70afa381f99f5658e534cce85123f2111f7eb287ac58b500365fbe"
+        },
+        {
+          "path": "images/azazel_preview.png",
+          "sha256": "c04006b98240b0cb4ba33548b4b7bb7400dd42d55c24a273e1458ec076e4fe34"
+        }
+      ]
+    },
+    {
+      "tag": "v3.0.0",
+      "commit": "a2c4ee227e351e36124b7d82df4ab927140124e6",
+      "archive_url": "https://codeload.github.com/01rabbit/Azazel-Pi/tar.gz/refs/tags/v3.0.0",
+      "archive_sha256": "d83704f0ff73c5e9d72874b1db6fe9623a006ba5ca3e4dc6aa5920abc43219df",
+      "regular_files": 202,
+      "symlinks": 0,
+      "named_license_files": {
+        "LICENSE": "492af205012c03356fdf017a6e13fc15e0a12dfd9a685966e4c087532f3a82d4"
+      },
+      "artwork_font_and_document_candidates": [
+        {
+          "path": "fonts/Tamanegi_kaisyo_geki_v7.ttf",
+          "sha256": "b7c15d9483244c3044bb442dc3730fb16c69c10233b53261977f6de3865a2c0b"
+        },
+        {
+          "path": "icons/wifi.png",
+          "sha256": "5c188ce67d983efa646cf080637f22565a6997f7cb0b0fc5e561a78b6fc7c8e8"
+        },
+        {
+          "path": "images/Azazel_logo.PNG",
+          "sha256": "9e9ca061e91669e434003d0482c944d6e6ca9efb5b151212ada37fedaa369d80"
+        },
+        {
+          "path": "images/azazel-pi-prototype.jpg",
+          "sha256": "a7ed2c50be70afa381f99f5658e534cce85123f2111f7eb287ac58b500365fbe"
+        },
+        {
+          "path": "images/azazel_preview.png",
+          "sha256": "c04006b98240b0cb4ba33548b4b7bb7400dd42d55c24a273e1458ec076e4fe34"
+        }
+      ]
+    },
+    {
+      "tag": "v2.2.0",
+      "commit": "f843c4e5baf45aa6f38d01811570215767e3dcf4",
+      "archive_url": "https://codeload.github.com/01rabbit/Azazel-Pi/tar.gz/refs/tags/v2.2.0",
+      "archive_sha256": "9dacfe8ae78dca3457346509c91107d05967534eaa07ed3d424de9c47a73d96e",
+      "regular_files": 201,
+      "symlinks": 0,
+      "named_license_files": {
+        "LICENSE": "492af205012c03356fdf017a6e13fc15e0a12dfd9a685966e4c087532f3a82d4"
+      },
+      "artwork_font_and_document_candidates": [
+        {
+          "path": "fonts/Tamanegi_kaisyo_geki_v7.ttf",
+          "sha256": "b7c15d9483244c3044bb442dc3730fb16c69c10233b53261977f6de3865a2c0b"
+        },
+        {
+          "path": "icons/wifi.png",
+          "sha256": "5c188ce67d983efa646cf080637f22565a6997f7cb0b0fc5e561a78b6fc7c8e8"
+        },
+        {
+          "path": "images/Azazel_logo.PNG",
+          "sha256": "9e9ca061e91669e434003d0482c944d6e6ca9efb5b151212ada37fedaa369d80"
+        },
+        {
+          "path": "images/azazel-pi-prototype.jpg",
+          "sha256": "a7ed2c50be70afa381f99f5658e534cce85123f2111f7eb287ac58b500365fbe"
+        }
+      ]
+    },
+    {
+      "tag": "v2.1.0",
+      "commit": "49218b414316565a784c821015119aa424cfd335",
+      "archive_url": "https://codeload.github.com/01rabbit/Azazel-Pi/tar.gz/refs/tags/v2.1.0",
+      "archive_sha256": "401f44913bfaa8c22888c04119b6cde6c2ba13d3ca6cddadb19b4250156ea423",
+      "regular_files": 189,
+      "symlinks": 0,
+      "named_license_files": {
+        "LICENSE": "492af205012c03356fdf017a6e13fc15e0a12dfd9a685966e4c087532f3a82d4"
+      },
+      "artwork_font_and_document_candidates": [
+        {
+          "path": "fonts/Tamanegi_kaisyo_geki_v7.ttf",
+          "sha256": "b7c15d9483244c3044bb442dc3730fb16c69c10233b53261977f6de3865a2c0b"
+        },
+        {
+          "path": "icons/wifi.png",
+          "sha256": "5c188ce67d983efa646cf080637f22565a6997f7cb0b0fc5e561a78b6fc7c8e8"
+        },
+        {
+          "path": "images/Azazel_logo.PNG",
+          "sha256": "9e9ca061e91669e434003d0482c944d6e6ca9efb5b151212ada37fedaa369d80"
+        },
+        {
+          "path": "images/azazel-pi-prototype.jpg",
+          "sha256": "a7ed2c50be70afa381f99f5658e534cce85123f2111f7eb287ac58b500365fbe"
+        }
+      ]
+    },
+    {
+      "tag": "v2.0.0",
+      "commit": "0a633bc74e2ae1463472d1b37e85ffb2e45caf68",
+      "archive_url": "https://codeload.github.com/01rabbit/Azazel-Pi/tar.gz/refs/tags/v2.0.0",
+      "archive_sha256": "8c1b386d18636566c075174cbf4cf30679bcb5b496bb090275e7f62cd6b15d3a",
+      "regular_files": 174,
+      "symlinks": 0,
+      "named_license_files": {
+        "LICENSE": "492af205012c03356fdf017a6e13fc15e0a12dfd9a685966e4c087532f3a82d4"
+      },
+      "artwork_font_and_document_candidates": [
+        {
+          "path": "fonts/Tamanegi_kaisyo_geki_v7.ttf",
+          "sha256": "b7c15d9483244c3044bb442dc3730fb16c69c10233b53261977f6de3865a2c0b"
+        },
+        {
+          "path": "icons/wifi.png",
+          "sha256": "5c188ce67d983efa646cf080637f22565a6997f7cb0b0fc5e561a78b6fc7c8e8"
+        },
+        {
+          "path": "images/Azazel_logo.PNG",
+          "sha256": "9e9ca061e91669e434003d0482c944d6e6ca9efb5b151212ada37fedaa369d80"
+        },
+        {
+          "path": "images/azazel-pi-prototype.jpg",
+          "sha256": "a7ed2c50be70afa381f99f5658e534cce85123f2111f7eb287ac58b500365fbe"
+        }
+      ]
+    },
+    {
+      "tag": "v1.5.0",
+      "commit": "c00625d837c99daf5c3b0ecec45da3cf14bff3c1",
+      "archive_url": "https://codeload.github.com/01rabbit/Azazel-Pi/tar.gz/refs/tags/v1.5.0",
+      "archive_sha256": "62f2967e55adde3a8e424fafa3820c31f927ba2deb0c211964490e9568e6b020",
+      "regular_files": 145,
+      "symlinks": 0,
+      "named_license_files": {
+        "LICENSE": "492af205012c03356fdf017a6e13fc15e0a12dfd9a685966e4c087532f3a82d4"
+      },
+      "artwork_font_and_document_candidates": [
+        {
+          "path": "fonts/Tamanegi_kaisyo_geki_v7.ttf",
+          "sha256": "b7c15d9483244c3044bb442dc3730fb16c69c10233b53261977f6de3865a2c0b"
+        },
+        {
+          "path": "icons/wifi.png",
+          "sha256": "5c188ce67d983efa646cf080637f22565a6997f7cb0b0fc5e561a78b6fc7c8e8"
+        },
+        {
+          "path": "images/Azazel_logo.PNG",
+          "sha256": "9e9ca061e91669e434003d0482c944d6e6ca9efb5b151212ada37fedaa369d80"
+        },
+        {
+          "path": "images/azazel-pi-prototype.jpg",
+          "sha256": "a7ed2c50be70afa381f99f5658e534cce85123f2111f7eb287ac58b500365fbe"
+        }
+      ]
+    },
+    {
+      "tag": "v1.0.0",
+      "commit": "088eb9bdc22125e29ebc26d43347e791f8241690",
+      "archive_url": "https://codeload.github.com/01rabbit/Azazel-Pi/tar.gz/refs/tags/v1.0.0",
+      "archive_sha256": "c37dc54ce0ad5f2c09841b3912da7b97257bef71b2c0398463adb8be48e36a6a",
+      "regular_files": 45,
+      "symlinks": 0,
+      "named_license_files": {
+        "LICENSE": "492af205012c03356fdf017a6e13fc15e0a12dfd9a685966e4c087532f3a82d4",
+        "mattermost_notifier/config/notice.py": "0471afa56d52abccf2551a775071fe5151cfc241a89af597a854371582e8efcb"
+      },
+      "artwork_font_and_document_candidates": [
+        {
+          "path": "images/Azazel_logo.PNG",
+          "sha256": "9e9ca061e91669e434003d0482c944d6e6ca9efb5b151212ada37fedaa369d80"
+        },
+        {
+          "path": "images/御調子門_logo.png",
+          "sha256": "dbfb932825255e84f78d1d61ad52ab87b539ab65eb281e9b79067083261ddf08"
+        }
+      ]
+    }
+  ],
+  "azazel_zero": {
+    "commit": "51c3739f95e1b56dc1a836e05e2441b957dda507",
+    "archive_url": "https://codeload.github.com/01rabbit/Azazel-Zero/tar.gz/51c3739f95e1b56dc1a836e05e2441b957dda507",
+    "archive_sha256": "4115beb644e7f44c40b2639c7725546d4c9ff6d590ce61f5c4b389c533ad0998",
+    "regular_files": 186,
+    "symlinks": 0,
+    "named_license_files": {},
+    "artwork_font_and_document_candidates": [
+      {
+        "path": "fonts/StardosStencilBold-9mzn.ttf",
+        "sha256": "77d4b32606cddd6b52ec5769812652604270e6b70173aa57600920e18cb9fd11"
+      },
+      {
+        "path": "fonts/Tamanegi_kaisyo_geki_v7.ttf",
+        "sha256": "b7c15d9483244c3044bb442dc3730fb16c69c10233b53261977f6de3865a2c0b"
+      },
+      {
+        "path": "fonts/icbmss20.ttf",
+        "sha256": "8e73f126b732e668173131d0da0fe337012521caba58b931ccdf863b1abb9fe6"
+      },
+      {
+        "path": "icons/epd/danger.png",
+        "sha256": "9230b3fa9102f55bd68b2008ff6c91ab7c71956eaa908d63206fa9f7e1b592c5"
+      },
+      {
+        "path": "icons/epd/warning.png",
+        "sha256": "3408139bc8bc41859cc47ba298254624ba29aa7e0473b313896f5f15c2f59733"
+      },
+      {
+        "path": "icons/epd/wifi_1.png",
+        "sha256": "70e47996dbc95e47b4593f3374f8cab4bf1f5ae2dda523c3f063f93a133a8853"
+      },
+      {
+        "path": "icons/epd/wifi_2.png",
+        "sha256": "3af7ce709dd08e2b60013ceff0eded08c5178429248044492bc8a57249994053"
+      },
+      {
+        "path": "icons/epd/wifi_3.png",
+        "sha256": "14d68f81decf969ba94ad6c4b97caa68b57bdf4a27cdbd580984560ef8ef67e8"
+      },
+      {
+        "path": "icons/epd/wifi_notconnected.png",
+        "sha256": "822420d84fa31012435c738991ea7641ef5f7bedd8743bdaea80723cf267a051"
+      },
+      {
+        "path": "images/Azazel-Gadget_Portable.png",
+        "sha256": "039a3440c116c9725a0c2d5b2f2be946142374b1a463fbebc1b32189c127ca2f"
+      },
+      {
+        "path": "images/Azazel-Gadget_Shield.png",
+        "sha256": "a9d1c26822f578e7d47a2f183e488385df4d8d7d45225ab431376551988ca174"
+      },
+      {
+        "path": "images/Azazel-Gadget_logo.png",
+        "sha256": "4e5b62e51bb5a25810f895b777edb18e911e6b97e03d0b4fb72579ddaf2256b3"
+      },
+      {
+        "path": "images/TUI.png",
+        "sha256": "814129e0e5d5326efa411b5a991abcb7b256607a918362e797c3fc6501839b71"
+      },
+      {
+        "path": "images/WebUI.png",
+        "sha256": "c8a8ed350e613e0c3a23a06f90f2daaac5bc1022ae5c89ab04a1f748d0f6fc01"
+      },
+      {
+        "path": "images/portal_composite.png",
+        "sha256": "5c1ee119758b8ee8fdeffb1bd96fd8c4c385f4d22780fc08c24afa342387ea7b"
+      },
+      {
+        "path": "images/scapegoat_composite.png",
+        "sha256": "a0a590da127569aab65ecd78f8507490dbc000a745335113ec4a3be5a37729df"
+      },
+      {
+        "path": "images/shield_composite.png",
+        "sha256": "54f4b61cf5532e7e469ade32cac4a4390463ba9546e9966d25d484ba2cfecaa5"
+      },
+      {
+        "path": "images/warning_composite.png",
+        "sha256": "8d34ddd5addfd7a6f1a3dc164b74723cd9183498f4050c042e66e3568c3dc050"
+      }
+    ]
+  }
+}
