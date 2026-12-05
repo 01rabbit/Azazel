@@ -458,6 +458,14 @@
           "architecture": "py3-any",
           "disposition": "distribution",
           "evidence": {
+            "build-backend": {
+              "path": "evidence/planes/consumer-closure/fabric-build-backend.json",
+              "sha256": "eabe0a74d7c3044d0c83f247c54751d38f8f523f963475dc12fb186567094ad6"
+            },
+            "consumer-wheel": {
+              "path": "evidence/planes/consumer-closure/fabric-wheel-byte-receipt.json",
+              "sha256": "8cb3c9c4781c9bc0d329fb66f58e9b58169959af2638a511da3177a4f8152d6e"
+            },
             "review": {
               "path": "evidence/planes/README.md",
               "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
@@ -467,7 +475,7 @@
               "sha256": "cc22f9c44602f0c6b9821d5019f0af98c15493e5a04292f01e9a23eb055124f9"
             }
           },
-          "reason": "Resolve the pinned consumer wheel against original grants and build dependencies.",
+          "reason": "Pinned amd64 wheel and build-backend license files match producer sources. Review license obligations, native runtime and final-candidate distribution.",
           "status": "blocked"
         },
         "fabric-release": {
@@ -797,6 +805,10 @@
             "source": {
               "path": "evidence/source/Azazel-Nexus.spdx.json.gz",
               "sha256": "374b74e002c32e0a9ab3e21c5dc17c17c1d5664188c653a7f947227260ce95ce"
+            },
+            "source-delivery": {
+              "path": "evidence/gateway/debian-source-provision.md",
+              "sha256": "32968373321f0f46546e9ac3469805ace04584ae03e82435b63df0d8c2be418c"
             }
           },
           "reason": "Reconcile the Debian Live installation medium's source, firmware, installer and bootloader obligations.",
@@ -861,6 +873,14 @@
             "source": {
               "path": "evidence/source/Azazel-Nexus.spdx.json.gz",
               "sha256": "374b74e002c32e0a9ab3e21c5dc17c17c1d5664188c653a7f947227260ce95ce"
+            },
+            "source-delivery": {
+              "path": "evidence/gateway/debian-source-provision.md",
+              "sha256": "32968373321f0f46546e9ac3469805ace04584ae03e82435b63df0d8c2be418c"
+            },
+            "source-delivery-rehearsal": {
+              "path": "evidence/gateway/debian-uefi-source-receipt.json",
+              "sha256": "0a41326d38173cff0e210c61926924473a6bef6eea1cd6077df249e09ecfe52a"
             }
           },
           "reason": "Signed metadata and verified source-file receipts cover the 248 binary packages. Verify source delivery and retained notices for the admitted distribution.",
@@ -877,6 +897,14 @@
             "source": {
               "path": "evidence/source/Azazel-Nexus.spdx.json.gz",
               "sha256": "374b74e002c32e0a9ab3e21c5dc17c17c1d5664188c653a7f947227260ce95ce"
+            },
+            "source-delivery": {
+              "path": "evidence/gateway/debian-source-provision.md",
+              "sha256": "32968373321f0f46546e9ac3469805ace04584ae03e82435b63df0d8c2be418c"
+            },
+            "source-delivery-rehearsal": {
+              "path": "evidence/gateway/debian-wifi-source-receipt.json",
+              "sha256": "92f437d84d8652d05cc1cdc9a6817610691a2c7d3fc5d417db4961cc1cbb53be"
             }
           },
           "reason": "Signed metadata and verified source-file receipts cover the 257 binary packages. Verify source delivery and retained notices for the admitted distribution.",
