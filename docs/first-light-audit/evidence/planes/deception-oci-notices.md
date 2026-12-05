@@ -13,7 +13,7 @@ Five regular files occur under `usr/share/licenses/` in each image. They matched
 
 ## Alpine APK provenance
 
-The [Alpine APK receipt](deception-oci-alpine-apks.tsv) lists every installed Alpine package separately for `linux/amd64` and `linux/arm64`. On each platform, 37 exact APKs came from the Alpine 3.21 repository and 13 from Alpine virt 3.21.3 and 3.21.4 release ISOs. Each ISO matched Alpine's published SHA-256 before the listed member was read. The repository returned HTTP 404 for the other 13 exact versions on each platform, and the two virt images did not supply APKs with matching installed control checksums. The receipt records observations from 2026-12-05 UTC. Repository availability can change.
+The [Alpine APK receipt](deception-oci-alpine-apks.tsv) lists every installed Alpine package separately for `linux/amd64` and `linux/arm64`. On each platform, 37 exact APKs came from the Alpine 3.21 repository and 13 from Alpine virt 3.21.3 and 3.21.4 release ISOs. Another eight amd64 APKs came from the x86_64 extended 3.21.3 and 3.21.4 ISOs. Each ISO matched Alpine's published SHA-256 before the listed member was read. The standard 3.21.3 and 3.21.4 ISOs for both architectures yielded no further matches. The same release catalog offered extended ISOs for x86_64. All ten immutable filesystem layers of each pinned Deception manifest were inspected, including the inherited base layers. They contained no APK archives, APK indexes or package-cache members. The receipt records observations from 2026-12-05 UTC. Repository availability can change.
 
 For each retrieved APK, compare the byte count and SHA-256 of the whole APK. Split the APK's three concatenated gzip streams into signature, control and payload. The `Q1` prefix followed by the Base64 encoding of the SHA-1 of the compressed control stream matches the checksum from that platform's installed database. The RSA signature in `.SIGN.RSA.<key>` verifies over those compressed control bytes with the corresponding image key under `etc/apk/keys/`. For these APKs, OpenSSL's `dgst -sha1 -verify` checks the signature format. Both image keys also match the checksum-listed copies at the pinned `alpine-keys` packaging commit. The signed `.PKGINFO` matches the installed name, version, origin and packaging commit. It declares either the target architecture or `noarch`. Its `datahash` matches the SHA-256 of the compressed payload stream. This ties the installed package-control identity to the retrieved Alpine signed APK and its declared packaging revision.
 
@@ -52,9 +52,12 @@ Hash each notice directly with `tar -xOf "$arch.tar" "$path" | sha256sum` and co
 
 | Platform | Alpine APK archive identity | nginx.org build linkage still to verify | Recipient delivery |
 | --- | --- | --- | --- |
-| linux/amd64 | 50 of 63 matched, 13 exact archives open | All five packages in the x86_64 APK receipt | Open for all 68 packages |
+| linux/amd64 | 58 of 63 matched, 5 exact archives open | All five packages in the x86_64 APK receipt | Open for all 68 packages |
 | linux/arm64 | 50 of 63 matched, 13 exact archives open | All five packages in the aarch64 APK receipt | Open for all 68 packages |
 
-The open Alpine archive set is identical on both platforms. The APK receipt records the exact versions and platform control checksums for `brotli-libs`, `c-ares`, `ca-certificates`, `curl`, `libcurl`, `libexpat`, `libpng`, `libxml2`, `libxpm`, `libxslt`, `nghttp2-libs`, `tiff`, `xz-libs`.
+The APK receipt records the exact versions and control checksums for the packages still missing. The CDN returned HTTP 404 for each exact archive at its recorded platform URL.
+
+- `linux/amd64`: `libpng`, `libxml2`, `libxpm`, `libxslt`, `tiff`.
+- `linux/arm64`: `brotli-libs`, `c-ares`, `ca-certificates`, `curl`, `libcurl`, `libexpat`, `libpng`, `libxml2`, `libxpm`, `libxslt`, `nghttp2-libs`, `tiff`, `xz-libs`.
 
 Both profile decisions remain blocked. Original-grant review, applicable complete corresponding source and build/installation material, and binary notice fulfillment remain open. Before closure, retain a recipient-side receipt for each exact platform manifest showing its release or delivery URL, retrieval of the applicable notice and source materials or documented offer, and the digests of the files actually received. The stopped exports establish what is present in the image. The upstream retrievals establish review inputs.

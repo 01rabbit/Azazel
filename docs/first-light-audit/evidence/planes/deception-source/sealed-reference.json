@@ -1,0 +1,26 @@
+{
+  "audit_commit": "fe0f44e07b80d2cdbd94a3e2e080415234efaced",
+  "package": {
+    "bytes": 3954,
+    "git_blob": "a4165895df2c173c153261d41c116aead91a7649",
+    "license_sha256": "ca184a24d1c1717ebf4e3af24c9c9c844a567ae969f3801209e09b2202fee23b",
+    "license_url": "https://raw.githubusercontent.com/01rabbit/Azazel-Deception/fe0f44e07b80d2cdbd94a3e2e080415234efaced/LICENSE",
+    "sha256": "6c8e8865f0e9833670fc5d4f6c7a760ec28da703127efe0550cc576cea53a96e",
+    "url": "https://raw.githubusercontent.com/01rabbit/Azazel-Deception/fe0f44e07b80d2cdbd94a3e2e080415234efaced/examples/packages/municipal-linux-v1/package.yaml"
+  },
+  "scope": "public source YAML and hosted canonical payload attestation",
+  "signed_subject": {
+    "bytes": 3656,
+    "name": "reference-package.canonical.json",
+    "sha256": "baca710857669a1901afaf18f32c44f7b0d18a913c11dad6030a40aa8785de53"
+  },
+  "verified_attestation": {
+    "invocation": "https://github.com/01rabbit/Azazel-Deception/actions/runs/31828480886/attempts/1",
+    "predicate_type": "https://slsa.dev/provenance/v1",
+    "runner_environment": "github-hosted",
+    "signer_workflow": "https://github.com/01rabbit/Azazel-Deception/.github/workflows/reference-package.yml@refs/heads/main",
+    "source_ref": "refs/heads/main",
+    "source_revision": "d7699c51d1969701fcdde36f6e8dbfa456f2b3de",
+    "verifier": "GitHub CLI 2.106.1"
+  }
+}
