@@ -23,9 +23,17 @@
           "sha256": "ade78d04982d69972d444a8e14a94f87a2334dd3855cc80348ea8e240aa0df2d",
           "size": 7634,
           "producer_tree_path": "setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE",
-          "producer_blob_oid": "b49c3af060ce6326b8d91b9b73e76456ea0d9d2b"
+          "producer_blob_oid": "b49c3af060ce6326b8d91b9b73e76456ea0d9d2b",
+          "distribution_source_member": "autocommand-2.2.2/LICENSE"
         }
-      ]
+      ],
+      "upstream_sdist": {
+        "index_url": "https://pypi.org/pypi/autocommand/2.2.2/json",
+        "filename": "autocommand-2.2.2.tar.gz",
+        "url": "https://files.pythonhosted.org/packages/5b/18/774bddb96bc0dc0a2b8ac2d2a0e686639744378883da0fc3b96a54192d7a/autocommand-2.2.2.tar.gz",
+        "size": 22894,
+        "sha256": "878de9423c5596491167225c2a455043c3130fb5b7286ac83443d45e74955f34"
+      }
     },
     {
       "name": "backports.tarfile",
@@ -38,9 +46,17 @@
           "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
           "size": 1023,
           "producer_tree_path": "setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE",
-          "producer_blob_oid": "1bb5a44356f00884a71ceeefd24ded6caaba2418"
+          "producer_blob_oid": "1bb5a44356f00884a71ceeefd24ded6caaba2418",
+          "distribution_source_member": "backports_tarfile-1.2.0/LICENSE"
         }
-      ]
+      ],
+      "upstream_sdist": {
+        "index_url": "https://pypi.org/pypi/backports.tarfile/1.2.0/json",
+        "filename": "backports_tarfile-1.2.0.tar.gz",
+        "url": "https://files.pythonhosted.org/packages/86/72/cd9b395f25e290e633655a100af28cb253e4393396264a98bd5f5951d50f/backports_tarfile-1.2.0.tar.gz",
+        "size": 86406,
+        "sha256": "d75e02c268746e1b8144c278978b6e98e85de6ad16f8e4b0844a154557eca991"
+      }
     },
     {
       "name": "importlib_metadata",
@@ -53,9 +69,17 @@
           "sha256": "458502e12d97bbf64438606a20044aa85eb05fb0a8a807bb35dbec253fd1fc04",
           "size": 10278,
           "producer_tree_path": "setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE",
-          "producer_blob_oid": "5c1d8bbc02a6624cf8e957c40e6f761c1575d180"
+          "producer_blob_oid": "5c1d8bbc02a6624cf8e957c40e6f761c1575d180",
+          "distribution_source_member": "importlib_metadata-8.7.1/LICENSE"
         }
-      ]
+      ],
+      "upstream_sdist": {
+        "index_url": "https://pypi.org/pypi/importlib_metadata/8.7.1/json",
+        "filename": "importlib_metadata-8.7.1.tar.gz",
+        "url": "https://files.pythonhosted.org/packages/f3/49/3b30cad09e7771a4982d9975a8cbf64f00d4a1ececb53297f1d9a7be1b10/importlib_metadata-8.7.1.tar.gz",
+        "size": 57107,
+        "sha256": "49fef1ae6440c182052f407c8d34a68f72efc36db9ca90dc0113398f2fdde8bb"
+      }
     },
     {
       "name": "jaraco.context",
@@ -68,9 +92,17 @@
           "sha256": "9755a18519666e5f0f4cae3daad3d7012bcae48a600b31237d75e9fe134e6683",
           "size": 1076,
           "producer_tree_path": "setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE",
-          "producer_blob_oid": "c891f411dc44c70ff121531af2ee189d3da4c871"
+          "producer_blob_oid": "c891f411dc44c70ff121531af2ee189d3da4c871",
+          "distribution_source_member": "jaraco_context-6.1.0/LICENSE"
         }
-      ]
+      ],
+      "upstream_sdist": {
+        "index_url": "https://pypi.org/pypi/jaraco.context/6.1.0/json",
+        "filename": "jaraco_context-6.1.0.tar.gz",
+        "url": "https://files.pythonhosted.org/packages/cb/9c/a788f5bb29c61e456b8ee52ce76dbdd32fd72cd73dd67bc95f42c7a8d13c/jaraco_context-6.1.0.tar.gz",
+        "size": 15850,
+        "sha256": "129a341b0a85a7db7879e22acd66902fda67882db771754574338898b2d5d86f"
+      }
     },
     {
       "name": "jaraco.functools",
@@ -83,9 +115,17 @@
           "sha256": "5a57cb4db85e2a2dd88c290628908add57e3451449e0a9a71fdfb38776fd759d",
           "size": 1076,
           "producer_tree_path": "setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE",
-          "producer_blob_oid": "f60bd572013c6abcb3a82ba9b50d84935de6394f"
+          "producer_blob_oid": "f60bd572013c6abcb3a82ba9b50d84935de6394f",
+          "distribution_source_member": "jaraco_functools-4.4.0/LICENSE"
         }
-      ]
+      ],
+      "upstream_sdist": {
+        "index_url": "https://pypi.org/pypi/jaraco.functools/4.4.0/json",
+        "filename": "jaraco_functools-4.4.0.tar.gz",
+        "url": "https://files.pythonhosted.org/packages/0f/27/056e0638a86749374d6f57d0b0db39f29509cce9313cf91bdc0ac4d91084/jaraco_functools-4.4.0.tar.gz",
+        "size": 19943,
+        "sha256": "da21933b0417b89515562656547a77b4931f98176eb173644c0d35032a33d6bb"
+      }
     },
     {
       "name": "jaraco.text",
@@ -98,9 +138,17 @@
           "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
           "size": 1023,
           "producer_tree_path": "setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE",
-          "producer_blob_oid": "1bb5a44356f00884a71ceeefd24ded6caaba2418"
+          "producer_blob_oid": "1bb5a44356f00884a71ceeefd24ded6caaba2418",
+          "distribution_source_member": "jaraco_text-4.0.0/LICENSE"
         }
-      ]
+      ],
+      "upstream_sdist": {
+        "index_url": "https://pypi.org/pypi/jaraco.text/4.0.0/json",
+        "filename": "jaraco_text-4.0.0.tar.gz",
+        "url": "https://files.pythonhosted.org/packages/4f/00/1b4dbbc5c6dcb87a4278cc229b2b560484bf231bba7922686c5139e5f934/jaraco_text-4.0.0.tar.gz",
+        "size": 17009,
+        "sha256": "5b71fecea69ab6f939d4c906c04fee1eda76500d1641117df6ec45b865f10db0"
+      }
     },
     {
       "name": "more-itertools",
@@ -113,9 +161,17 @@
           "sha256": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
           "size": 1053,
           "producer_tree_path": "setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE",
-          "producer_blob_oid": "0a523bece3e50519653c4d7a38399baa487fefa1"
+          "producer_blob_oid": "0a523bece3e50519653c4d7a38399baa487fefa1",
+          "distribution_source_member": "more_itertools-10.8.0/LICENSE"
         }
-      ]
+      ],
+      "upstream_sdist": {
+        "index_url": "https://pypi.org/pypi/more-itertools/10.8.0/json",
+        "filename": "more_itertools-10.8.0.tar.gz",
+        "url": "https://files.pythonhosted.org/packages/ea/5d/38b681d3fce7a266dd9ab73c66959406d565b3e85f21d5e66e1181d93721/more_itertools-10.8.0.tar.gz",
+        "size": 137431,
+        "sha256": "f638ddf8a1a0d134181275fb5d58b086ead7c6a72429ad725c67503f13ba30bd"
+      }
     },
     {
       "name": "packaging",
@@ -128,23 +184,33 @@
           "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
           "size": 197,
           "producer_tree_path": "setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE",
-          "producer_blob_oid": "6f62d44e4ef733c0e713afcd2371fed7f2b3de67"
+          "producer_blob_oid": "6f62d44e4ef733c0e713afcd2371fed7f2b3de67",
+          "distribution_source_member": "packaging-26.0/LICENSE"
         },
         {
           "member": "setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE.APACHE",
           "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
           "size": 10174,
           "producer_tree_path": "setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE.APACHE",
-          "producer_blob_oid": "f433b1a53f5b830a205fd2df78e2b34974656c7b"
+          "producer_blob_oid": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
+          "distribution_source_member": "packaging-26.0/LICENSE.APACHE"
         },
         {
           "member": "setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE.BSD",
           "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
           "size": 1344,
           "producer_tree_path": "setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE.BSD",
-          "producer_blob_oid": "42ce7b75c92fb01a3f6ed17eea363f756b7da582"
+          "producer_blob_oid": "42ce7b75c92fb01a3f6ed17eea363f756b7da582",
+          "distribution_source_member": "packaging-26.0/LICENSE.BSD"
         }
-      ]
+      ],
+      "upstream_sdist": {
+        "index_url": "https://pypi.org/pypi/packaging/26.0/json",
+        "filename": "packaging-26.0.tar.gz",
+        "url": "https://files.pythonhosted.org/packages/65/ee/299d360cdc32edc7d2cf530f3accf79c4fca01e96ffc950d8a52213bd8e4/packaging-26.0.tar.gz",
+        "size": 143416,
+        "sha256": "00243ae351a257117b6a241061796684b084ed1c516a08c48a3f7e147a9d80b4"
+      }
     },
     {
       "name": "platformdirs",
@@ -157,9 +223,17 @@
           "sha256": "29e0fd62e929850e86eb28c3fdccf0cefdf4fa94879011cffb3d0d4bed6d4db6",
           "size": 1089,
           "producer_tree_path": "setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE",
-          "producer_blob_oid": "f35fed9191b1142ddaada8a96de4a9461c5d796c"
+          "producer_blob_oid": "f35fed9191b1142ddaada8a96de4a9461c5d796c",
+          "distribution_source_member": "platformdirs-4.4.0/LICENSE"
         }
-      ]
+      ],
+      "upstream_sdist": {
+        "index_url": "https://pypi.org/pypi/platformdirs/4.4.0/json",
+        "filename": "platformdirs-4.4.0.tar.gz",
+        "url": "https://files.pythonhosted.org/packages/23/e8/21db9c9987b0e728855bd57bff6984f67952bea55d6f75e055c46b5383e8/platformdirs-4.4.0.tar.gz",
+        "size": 21634,
+        "sha256": "ca753cf4d81dc309bc67b0ea38fd15dc97bc30ce419a7f58d13eb3bf14c4febf"
+      }
     },
     {
       "name": "setuptools",
@@ -172,9 +246,17 @@
           "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
           "size": 1023,
           "producer_tree_path": "LICENSE",
-          "producer_blob_oid": "1bb5a44356f00884a71ceeefd24ded6caaba2418"
+          "producer_blob_oid": "1bb5a44356f00884a71ceeefd24ded6caaba2418",
+          "distribution_source_member": "setuptools-84.0.0/LICENSE"
         }
-      ]
+      ],
+      "upstream_sdist": {
+        "index_url": "https://pypi.org/pypi/setuptools/84.0.0/json",
+        "filename": "setuptools-84.0.0.tar.gz",
+        "url": "https://files.pythonhosted.org/packages/6d/44/f5da03a8ef95d369145c5bb53050e7877c9f3d312e128605fd9504829143/setuptools-84.0.0.tar.gz",
+        "size": 1168449,
+        "sha256": "f4695c21257f0d9b537ec2692c941d02ee143b7cc1276941349a546573b2ef73"
+      }
     },
     {
       "name": "tomli",
@@ -187,9 +269,17 @@
           "sha256": "b80816b0d530b8accb4c2211783790984a6e3b61922c2b5ee92f3372ab2742fe",
           "size": 1072,
           "producer_tree_path": "setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE",
-          "producer_blob_oid": "e859590f886cd78344206af1a8ccb3080d4385e0"
+          "producer_blob_oid": "e859590f886cd78344206af1a8ccb3080d4385e0",
+          "distribution_source_member": "tomli-2.4.0/LICENSE"
         }
-      ]
+      ],
+      "upstream_sdist": {
+        "index_url": "https://pypi.org/pypi/tomli/2.4.0/json",
+        "filename": "tomli-2.4.0.tar.gz",
+        "url": "https://files.pythonhosted.org/packages/82/30/31573e9457673ab10aa432461bee537ce6cef177667deca369efb79df071/tomli-2.4.0.tar.gz",
+        "size": 17477,
+        "sha256": "aa89c3f6c277dd275d8e243ad24f3b5e701491a860d5121f2cdd399fbb31fc9c"
+      }
     },
     {
       "name": "wheel",
@@ -202,9 +292,17 @@
           "sha256": "30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654",
           "size": 1107,
           "producer_tree_path": "setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt",
-          "producer_blob_oid": "a31470f14c5978d5fcc3bc173b8399b6c9a6443f"
+          "producer_blob_oid": "a31470f14c5978d5fcc3bc173b8399b6c9a6443f",
+          "distribution_source_member": "wheel-0.46.3/LICENSE.txt"
         }
-      ]
+      ],
+      "upstream_sdist": {
+        "index_url": "https://pypi.org/pypi/wheel/0.46.3/json",
+        "filename": "wheel-0.46.3.tar.gz",
+        "url": "https://files.pythonhosted.org/packages/89/24/a2eb353a6edac9a0303977c4cb048134959dd2a51b48a269dfc9dde00c8a/wheel-0.46.3.tar.gz",
+        "size": 60605,
+        "sha256": "e3e79874b07d776c40bd6033f8ddf76a7dad46a7b8aa1b2787a83083519a1803"
+      }
     },
     {
       "name": "zipp",
@@ -217,10 +315,18 @@
           "sha256": "5a57cb4db85e2a2dd88c290628908add57e3451449e0a9a71fdfb38776fd759d",
           "size": 1076,
           "producer_tree_path": "setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE",
-          "producer_blob_oid": "f60bd572013c6abcb3a82ba9b50d84935de6394f"
+          "producer_blob_oid": "f60bd572013c6abcb3a82ba9b50d84935de6394f",
+          "distribution_source_member": "zipp-3.23.0/LICENSE"
         }
-      ]
+      ],
+      "upstream_sdist": {
+        "index_url": "https://pypi.org/pypi/zipp/3.23.0/json",
+        "filename": "zipp-3.23.0.tar.gz",
+        "url": "https://files.pythonhosted.org/packages/e3/02/0f2892c661036d50ede074e376733dca2ae7c6eb617489437771209d4180/zipp-3.23.0.tar.gz",
+        "size": 25547,
+        "sha256": "a07157588a12518c9d4034df3fbbee09c814741a33ff63c05fa29d26a2404166"
+      }
     }
   ],
-  "remaining": "Vendored terms require upstream review. Build environment, native runtime dependencies, architecture-specific distribution and final candidate approval remain open."
+  "remaining": "The build backend grant files are compared with the listed release sources. Per-license obligations, build environment, native runtime dependencies, architecture-specific distribution and final candidate approval remain open."
 }

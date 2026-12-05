@@ -460,7 +460,7 @@
           "evidence": {
             "build-backend": {
               "path": "evidence/planes/consumer-closure/fabric-build-backend.json",
-              "sha256": "fe49cb057530e9ba81cc6fe3b907e986c1927a22e8c77efe2f30b8035572561b"
+              "sha256": "eabe0a74d7c3044d0c83f247c54751d38f8f523f963475dc12fb186567094ad6"
             },
             "consumer-wheel": {
               "path": "evidence/planes/consumer-closure/fabric-wheel-byte-receipt.json",
@@ -475,7 +475,7 @@
               "sha256": "cc22f9c44602f0c6b9821d5019f0af98c15493e5a04292f01e9a23eb055124f9"
             }
           },
-          "reason": "Pinned amd64 wheel and build-backend grants are inventoried. Finish upstream vendored-term, native runtime and final-candidate distribution review.",
+          "reason": "Pinned amd64 wheel and build-backend license files match producer sources. Review license obligations, native runtime and final-candidate distribution.",
           "status": "blocked"
         },
         "fabric-release": {
