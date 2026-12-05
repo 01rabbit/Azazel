@@ -1,4 +1,6 @@
 707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82  ./README.md
+273cfcd1f278310451c94eae811424712dc5dac084163d68f72d86b5f395b0a1  ./cf20-debian-internal-handoff.json
+fc42ff18724213db64f7825e6691351f56e57940382ab6cd166fc815d9aee60a  ./cf20-debian-internal-handoff.md
 609e9e10be078ba0c6dda5852c35db7e00a80f88b622dd2affdcd676eeb342fd  ./debian-live-amd64.spdx.json
 eef588e633e25960da21dd3626a0401c9c4c8b4573daa03035cad45b1ba04c74  ./debian-live-boot-installer-receipt.json.gz
 a84bc2412ed53023bead81f8a15fe22a2b9eaa2a0c16739a6473eeb6e563f6cd  ./debian-live-boot-installer.md

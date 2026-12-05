@@ -1022,6 +1022,14 @@
           "architecture": "amd64",
           "disposition": "distribution",
           "evidence": {
+            "internal-recipient-receipt": {
+              "path": "evidence/gateway/cf20-debian-internal-handoff.json",
+              "sha256": "273cfcd1f278310451c94eae811424712dc5dac084163d68f72d86b5f395b0a1"
+            },
+            "internal-recipient-review": {
+              "path": "evidence/gateway/cf20-debian-internal-handoff.md",
+              "sha256": "fc42ff18724213db64f7825e6691351f56e57940382ab6cd166fc815d9aee60a"
+            },
             "review": {
               "path": "evidence/gateway/README.md",
               "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
@@ -1039,13 +1047,21 @@
               "sha256": "0a41326d38173cff0e210c61926924473a6bef6eea1cd6077df249e09ecfe52a"
             }
           },
-          "reason": "Signed metadata and verified source-file receipts cover the 248 binary packages. Verify source delivery and retained notices for the admitted distribution.",
+          "reason": "Exact binary, sources and notices passed internal recipient read-back. Review package grants and verify authorized conveyance and access for the selected distribution.",
           "status": "blocked"
         },
         "nexus-wifi-prereqs": {
           "architecture": "amd64",
           "disposition": "distribution",
           "evidence": {
+            "internal-recipient-receipt": {
+              "path": "evidence/gateway/cf20-debian-internal-handoff.json",
+              "sha256": "273cfcd1f278310451c94eae811424712dc5dac084163d68f72d86b5f395b0a1"
+            },
+            "internal-recipient-review": {
+              "path": "evidence/gateway/cf20-debian-internal-handoff.md",
+              "sha256": "fc42ff18724213db64f7825e6691351f56e57940382ab6cd166fc815d9aee60a"
+            },
             "review": {
               "path": "evidence/gateway/README.md",
               "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
@@ -1063,7 +1079,7 @@
               "sha256": "92f437d84d8652d05cc1cdc9a6817610691a2c7d3fc5d417db4961cc1cbb53be"
             }
           },
-          "reason": "Signed metadata and verified source-file receipts cover the 257 binary packages. Verify source delivery and retained notices for the admitted distribution.",
+          "reason": "Exact binary, sources and notices passed internal recipient read-back. Review package grants and verify authorized conveyance and access for the selected distribution.",
           "status": "blocked"
         }
       }
