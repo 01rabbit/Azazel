@@ -51,3 +51,5 @@ Resolve each open entry with its product owner. Where the exact bytes or an orig
 Once the software readiness command returns 0 on the reviewed candidate, attach that commit, output, digests and references to the First Light worksheet. Hardware-specific proofs remain with the Nexus hardware campaign. [Gateway acceptance #511](https://github.com/01rabbit/Azazel-Nexus/issues/511) · [First Light #478](https://github.com/01rabbit/Azazel-Nexus/issues/478)
 
 The [pre-signing candidate checks](merged-build-rehearsal.md) record the subsequent merged Edge rebuild and Nexus native software baseline.
+
+The [MIO standalone replay](mio-standalone-replay.md) identifies the separate historical incident-response candidate, its newly reproduced wheel and the limits of the original VM evidence.
