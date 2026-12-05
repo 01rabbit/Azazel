@@ -606,7 +606,7 @@
             },
             "notice_supplement": {
               "path": "evidence/gateway/cf20-rust-notice-supplement.json",
-              "sha256": "7add952ab69c2d5cb420b038d04e35c2f00927d3a181bfe07f77f43d5babaaa2"
+              "sha256": "4b44a661cf0aca4c82ba18ed9bafaab47aa7127c8df6daa9c137210fbbdf1893"
             },
             "owner_recipient": {
               "path": "evidence/gateway/cf20-owner-mac-receipt.json",

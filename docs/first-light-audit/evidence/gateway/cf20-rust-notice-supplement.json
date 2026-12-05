@@ -48,7 +48,7 @@
   "recipient_evidence": {
     "date": "2026-12-05",
     "source": "Owner-reported Mac terminal output in the private handoff conversation",
-    "verification": "The owner checked the complete ZIP against its published SHA-256 using shasum -a 256 -c -. The member checksums below were verified by the publisher.",
+    "verification": "The owner checked the complete ZIP against its published SHA-256 using shasum -a 256 -c -. The listed member checksums were verified by the publisher.",
     "result": "cf20-edge-license-supplement.zip: OK"
   }
 }
