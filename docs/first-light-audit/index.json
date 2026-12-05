@@ -298,16 +298,20 @@
           "architecture": "py3-any",
           "disposition": "distribution",
           "evidence": {
+            "replay": {
+              "path": "evidence/planes/deception-source/python-replay.json",
+              "sha256": "5cf6c04ff8a492652f5c62b0baec8a1ace6f6e9c57e1174d97a940d6a5310b6d"
+            },
             "review": {
-              "path": "evidence/planes/README.md",
-              "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
+              "path": "evidence/planes/deception-source/README.md",
+              "sha256": "966d818dda42f366e2a75fd63ed3d4070ff20040a588db0ff9cdea85f3eb4b49"
             },
             "source": {
               "path": "evidence/source/Azazel-Deception.spdx.json.gz",
               "sha256": "baa4a68bcdf0a23d3ef51c7b40349f836c7622a625ede1a5ba8714cfd19e5c62"
             }
           },
-          "reason": "Complete Python dependency/license closure for delivered profile.",
+          "reason": "Obtain the actual delivered wheel or installation set and review its pinned dependency and recipient notice closure.",
           "status": "blocked"
         },
         "deception-reference-oci-amd64": {
@@ -316,7 +320,7 @@
           "evidence": {
             "alpine_apk_provenance": {
               "path": "evidence/planes/deception-oci-alpine-apks.tsv",
-              "sha256": "1fe7d31ff49d2ad5ec505b6df658d8a06cf250f5c6c13d138268341843e7659c"
+              "sha256": "7de8909c77f1b9d601a1be9beb50d52adcede9ec7395597d241f809b39eb75d5"
             },
             "alpine_recipe_inputs": {
               "path": "evidence/planes/deception-oci-alpine-source-inputs.tsv",
@@ -328,7 +332,7 @@
             },
             "notice_replay": {
               "path": "evidence/planes/deception-oci-notices.md",
-              "sha256": "1824e3aae08e52f960df99f255a996f178aa82ac82231684110a3a1bcb21eadb"
+              "sha256": "2a578cd2400042ba0131e653d3b26e77ad5f8378aab5a96e6a54278bd8903fe1"
             },
             "original_notice_hashes": {
               "path": "evidence/planes/deception-oci-source-notices.tsv",
@@ -360,7 +364,7 @@
           "evidence": {
             "alpine_apk_provenance": {
               "path": "evidence/planes/deception-oci-alpine-apks.tsv",
-              "sha256": "1fe7d31ff49d2ad5ec505b6df658d8a06cf250f5c6c13d138268341843e7659c"
+              "sha256": "7de8909c77f1b9d601a1be9beb50d52adcede9ec7395597d241f809b39eb75d5"
             },
             "alpine_recipe_inputs": {
               "path": "evidence/planes/deception-oci-alpine-source-inputs.tsv",
@@ -372,7 +376,7 @@
             },
             "notice_replay": {
               "path": "evidence/planes/deception-oci-notices.md",
-              "sha256": "1824e3aae08e52f960df99f255a996f178aa82ac82231684110a3a1bcb21eadb"
+              "sha256": "2a578cd2400042ba0131e653d3b26e77ad5f8378aab5a96e6a54278bd8903fe1"
             },
             "original_notice_hashes": {
               "path": "evidence/planes/deception-oci-source-notices.tsv",
@@ -402,16 +406,20 @@
           "architecture": "all",
           "disposition": "source-only",
           "evidence": {
+            "replay": {
+              "path": "evidence/planes/deception-source/sealed-reference.json",
+              "sha256": "f86512084d2026dab987b1137bccd566ef732839c2faa9c32705ae1b7970eed7"
+            },
             "review": {
-              "path": "evidence/planes/README.md",
-              "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
+              "path": "evidence/planes/deception-source/README.md",
+              "sha256": "966d818dda42f366e2a75fd63ed3d4070ff20040a588db0ff9cdea85f3eb4b49"
             },
             "source": {
               "path": "evidence/source/Azazel-Deception.spdx.json.gz",
               "sha256": "baa4a68bcdf0a23d3ef51c7b40349f836c7622a625ede1a5ba8714cfd19e5c62"
             }
           },
-          "reason": "Resolve and review sealed package and build inputs for selected profile.",
+          "reason": "Accept the signed reference source scope and review its original grant, source deliverable and build inputs.",
           "status": "blocked"
         }
       }
