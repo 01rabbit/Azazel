@@ -21,9 +21,9 @@ gh attestation verify reference-package.canonical.json \
 
 Verification with the later audit commit substituted as the attestation's source revision failed. The historical workflow used Fabric 0.5.0, while the audit pin uses Fabric 0.10.0. A clean replay from the signing revision and the verified Fabric 0.5.0 release archive produced the identical canonical bytes. The [build-input receipt](sealed-build-inputs.json) records the declared hosted dependencies, the selected local replay environment and the gaps in historical evidence. GitHub returned HTTP 410 for the original job log and all five matching runs' logs, and listed zero retained artifacts for those runs. The available attestation identifies only the Git revision as a resolved dependency. The source-only profile remains blocked on historical build-input provenance or an owner-approved, fully recorded replacement with an accepted review. The standard tier's optional sidecar remains a placeholder. The reference OCI profiles remain blocked under their separate obligations.
 
-## Offline canonical payload replay
+## Canonical payload replay from local inputs
 
-The [input receipt](sealed-offline-inputs.json) pins both source archives and eight wheels by size and SHA-256. Stage each file under the receipt's filename using its listed URL. Use Linux x86_64 with CPython 3.12.14 and the specified bundled pip wheel. The replay checks every input, uses a temporary virtual environment, installs with PyPI indexing and dependency resolution disabled, validates the sealed YAML and checks the SHA-256 and byte length of the generated canonical payload.
+The [input receipt](sealed-replay-inputs.json) pins both source archives and eight wheels by size and SHA-256. Stage each file under the receipt's filename using its listed URL. Use Linux x86_64 with CPython 3.12.14 and the specified bundled pip wheel. The replay checks every input, uses a temporary virtual environment, installs with PyPI indexing and dependency resolution disabled, validates the sealed YAML and checks the SHA-256 and byte length of the generated canonical payload.
 
 ```sh
 python3 -B dev/replay-deception-sealed-source.py \
@@ -31,7 +31,7 @@ python3 -B dev/replay-deception-sealed-source.py \
   --output reference-package.canonical.json
 ```
 
-This records a reproducible build's inputs and exact output. The command produces only a local file. It performs no attestation, publication or runtime activation.
+This records a reproducible build's inputs and exact output. The command produces only a local file. The build backend and imported code retain the host process’s network access. Attestation, publication and runtime activation remain outside this replay.
 
 ## Python candidate
 

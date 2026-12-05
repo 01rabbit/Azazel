@@ -304,7 +304,7 @@
             },
             "review": {
               "path": "evidence/planes/deception-source/README.md",
-              "sha256": "5e18a73722a1f40e1bede9e857f3be8d34d8eb5c38efd44db9af80cf16c16c49"
+              "sha256": "f33cb4e15ddfc0c75127a718d795f1309e42eb8ff492befefbed8f0271d1a604"
             },
             "source": {
               "path": "evidence/source/Azazel-Deception.spdx.json.gz",
@@ -411,7 +411,7 @@
               "sha256": "09b9cf32f16996fffb6cda8fcf487a66d833f8c548d903c316b9be843ac2517b"
             },
             "canonical_replay_inputs": {
-              "path": "evidence/planes/deception-source/sealed-offline-inputs.json",
+              "path": "evidence/planes/deception-source/sealed-replay-inputs.json",
               "sha256": "722f4e64baa61bf72a0b92742baa7dded9448d6b2085f3b63d387593c6d51091"
             },
             "grant_deception_mit": {
@@ -436,7 +436,7 @@
             },
             "review": {
               "path": "evidence/planes/deception-source/README.md",
-              "sha256": "5e18a73722a1f40e1bede9e857f3be8d34d8eb5c38efd44db9af80cf16c16c49"
+              "sha256": "f33cb4e15ddfc0c75127a718d795f1309e42eb8ff492befefbed8f0271d1a604"
             },
             "sbom": {
               "path": "evidence/planes/deception-source/sealed-source.spdx.json",
