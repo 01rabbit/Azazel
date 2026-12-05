@@ -4,7 +4,7 @@ The audit source is Azazel-Deception commit `fe0f44e07b80d2cdbd94a3e2e080415234e
 
 ## Sealed reference source
 
-An independent HTTPS retrieval of the public package YAML matched the Git blob at the audit pin. Using the Deception candidate wheel and Fabric 0.10.0, the installed CLI validated the YAML and reconstructed canonical bytes with SHA-256 `baca710857669a1901afaf18f32c44f7b0d18a913c11dad6030a40aa8785de53`. That digest matched the package's declaration and the subject of the verified GitHub attestation. The package YAML and signer workflow both match the producer revision `d7699c51d1969701fcdde36f6e8dbfa456f2b3de` byte for byte. The repository's MIT grant is recorded separately from the attestation. [Source receipt](sealed-reference.json) · [Signing run](https://github.com/01rabbit/Azazel-Deception/actions/runs/31828480886/attempts/1)
+An independent HTTPS retrieval of the public package YAML matched the Git blob at the audit pin. Using the Deception candidate wheel and Fabric 0.10.0, the installed CLI validated the YAML and reconstructed canonical bytes with SHA-256 `baca710857669a1901afaf18f32c44f7b0d18a913c11dad6030a40aa8785de53`. That digest matched the package's declaration and the subject of the verified GitHub attestation. The package YAML and signer workflow both match the producer revision `d7699c51d1969701fcdde36f6e8dbfa456f2b3de` byte for byte. The [original MIT grant](original-deception-LICENSE.txt) and package YAML were both present in the public commit archive. The [archive receipt](sealed-archive-proof.json) matches those members to the public raw downloads and the two Git pins. The [source SPDX inventory](sealed-source.spdx.json) enumerates the two files in the sealed reference source profile. The [license](sealed-license-findings.json) and [obligation](sealed-obligation-findings.json) findings cover these files in the checked copy. [Source receipt](sealed-reference.json) · [Signing run](https://github.com/01rabbit/Azazel-Deception/actions/runs/31828480886/attempts/1)
 
 The signed semantic payload omits the detached signature locator and declared digest. The YAML's own byte digest is recorded separately. The signing run's Actions artifact listing returned zero retained artifacts on 2026-12-05. The repository's attestation service still returned the signed statement. Replay the verification with the installed Deception CLI and a GitHub CLI that supports attestations. Set `package_yaml` to the received YAML filename.
 
@@ -19,7 +19,19 @@ gh attestation verify reference-package.canonical.json \
   --deny-self-hosted-runners
 ```
 
-Verification with the later audit commit substituted as the attestation's source revision failed. The source-only profile still needs an accepted scope review covering its own MIT grant, source delivery and declared build inputs. The standard tier's optional sidecar remains a placeholder. The reference OCI profiles remain blocked under their separate obligations.
+Verification with the later audit commit substituted as the attestation's source revision failed. The historical workflow used Fabric 0.5.0, while the audit pin uses Fabric 0.10.0. A clean replay from the signing revision and the verified Fabric 0.5.0 release archive produced the identical canonical bytes. The [build-input receipt](sealed-build-inputs.json) records the declared hosted dependencies, the selected local replay environment and the gaps in historical evidence. GitHub returned HTTP 410 for the original job log and all five matching runs' logs, and listed zero retained artifacts for those runs. The available attestation identifies only the Git revision as a resolved dependency. The source-only profile remains blocked on historical build-input provenance or an owner-approved, fully recorded replacement with an accepted review. The standard tier's optional sidecar remains a placeholder. The reference OCI profiles remain blocked under their separate obligations.
+
+## Offline canonical payload replay
+
+The [input receipt](sealed-offline-inputs.json) pins both source archives and eight wheels by size and SHA-256. Stage each file under the receipt's filename using its listed URL. Use Linux x86_64 with CPython 3.12.14 and the specified bundled pip wheel. The replay checks every input, uses a temporary virtual environment, installs with PyPI indexing and dependency resolution disabled, validates the sealed YAML and checks the SHA-256 and byte length of the generated canonical payload.
+
+```sh
+python3 -B dev/replay-deception-sealed-source.py \
+  --directory /path/to/staged-inputs \
+  --output reference-package.canonical.json
+```
+
+This records a reproducible build's inputs and exact output. The command produces only a local file. It performs no attestation, publication or runtime activation.
 
 ## Python candidate
 

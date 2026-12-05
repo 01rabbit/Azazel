@@ -1,0 +1,87 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "creationInfo": {
+    "created": "2026-12-05T04:31:00Z",
+    "creators": [
+      "Organization: Azazel First Light source audit"
+    ]
+  },
+  "dataLicense": "CC0-1.0",
+  "documentDescribes": [
+    "SPDXRef-DeceptionSealedReferenceSource"
+  ],
+  "documentNamespace": "https://github.com/01rabbit/Azazel-Deception/commit/fe0f44e07b80d2cdbd94a3e2e080415234efaced/spdx/deception-sealed-reference-source-v1",
+  "files": [
+    {
+      "SPDXID": "SPDXRef-File-License",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "1a2280504019dec21829ee5c7b45c24113331845"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "ca184a24d1c1717ebf4e3af24c9c9c844a567ae969f3801209e09b2202fee23b"
+        }
+      ],
+      "copyrightText": "Copyright (c) 2026 01rabbit",
+      "fileName": "./LICENSE",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "MIT"
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-File-ReferenceYaml",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "1657f51194c4639aaf6708cebff54b32a89f494e"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "6c8e8865f0e9833670fc5d4f6c7a760ec28da703127efe0550cc576cea53a96e"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "./examples/packages/municipal-linux-v1/package.yaml",
+      "licenseConcluded": "MIT",
+      "licenseInfoInFiles": [
+        "NONE"
+      ]
+    }
+  ],
+  "name": "Azazel-Deception municipal sealed reference source",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-DeceptionSealedReferenceSource",
+      "comment": "This inventory covers the reference package YAML and its accompanying root grant, within the repository source archive.",
+      "copyrightText": "Copyright (c) 2026 01rabbit",
+      "downloadLocation": "https://codeload.github.com/01rabbit/Azazel-Deception/tar.gz/fe0f44e07b80d2cdbd94a3e2e080415234efaced",
+      "filesAnalyzed": true,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "licenseInfoFromFiles": [
+        "MIT"
+      ],
+      "name": "municipal-linux-v1 source files",
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "36734c7fa6d9f743341efcccd26e6cf0d7e0c8e0"
+      },
+      "versionInfo": "0.2.0"
+    }
+  ],
+  "relationships": [
+    {
+      "relatedSpdxElement": "SPDXRef-File-License",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-DeceptionSealedReferenceSource"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-ReferenceYaml",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-DeceptionSealedReferenceSource"
+    }
+  ],
+  "spdxVersion": "SPDX-2.3"
+}

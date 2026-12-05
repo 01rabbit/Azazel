@@ -1,0 +1,33 @@
+{
+  "components": {
+    "SPDXRef-DeceptionSealedReferenceSource": {
+      "evidence": [
+        "proof_licensed_source"
+      ],
+      "reason": "The verified upstream source archive contains both the reference YAML and the original MIT copyright and permission notice. Retain that notice with copies or substantial portions.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-License": {
+      "evidence": [
+        "proof_licensed_source"
+      ],
+      "reason": "The verified upstream source archive contains both the reference YAML and the original MIT copyright and permission notice. Retain that notice with copies or substantial portions.",
+      "status": "satisfied"
+    },
+    "SPDXRef-File-ReferenceYaml": {
+      "evidence": [
+        "proof_licensed_source"
+      ],
+      "reason": "The verified upstream source archive contains both the reference YAML and the original MIT copyright and permission notice. Retain that notice with copies or substantial portions.",
+      "status": "satisfied"
+    }
+  },
+  "scope": {
+    "architecture": "all",
+    "commit": "fe0f44e07b80d2cdbd94a3e2e080415234efaced",
+    "disposition": "source-only",
+    "profile": "deception-sealed-reference",
+    "repository": "Azazel-Deception",
+    "status": "blocked"
+  }
+}

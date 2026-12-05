@@ -1,0 +1,30 @@
+{
+  "components": {
+    "SPDXRef-DeceptionSealedReferenceSource": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_deception_mit"
+      ]
+    },
+    "SPDXRef-File-License": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_deception_mit"
+      ]
+    },
+    "SPDXRef-File-ReferenceYaml": {
+      "conclusion": "MIT",
+      "grants": [
+        "grant_deception_mit"
+      ]
+    }
+  },
+  "scope": {
+    "architecture": "all",
+    "commit": "fe0f44e07b80d2cdbd94a3e2e080415234efaced",
+    "disposition": "source-only",
+    "profile": "deception-sealed-reference",
+    "repository": "Azazel-Deception",
+    "status": "blocked"
+  }
+}

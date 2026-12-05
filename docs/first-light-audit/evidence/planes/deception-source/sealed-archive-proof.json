@@ -1,0 +1,21 @@
+{
+  "archive_bytes": 2269356,
+  "archive_sha256": "04c077a04f9ca1d26d9c2d53bf857bc638e9a2e2cffa8d2fb5ba1eb51a438ece",
+  "commit": "fe0f44e07b80d2cdbd94a3e2e080415234efaced",
+  "evidence_scope": "The listed members were checked independently against pinned Git bytes and public raw downloads. The archive also contains other repository files outside the sealed reference profile.",
+  "reviewed_members": {
+    "LICENSE": {
+      "archive_member": "Azazel-Deception-fe0f44e07b80d2cdbd94a3e2e080415234efaced/LICENSE",
+      "bytes": 1065,
+      "git_blob": "6a77556a3d3cc28cff0acb42174f7cff2d5c7764",
+      "sha256": "ca184a24d1c1717ebf4e3af24c9c9c844a567ae969f3801209e09b2202fee23b"
+    },
+    "examples/packages/municipal-linux-v1/package.yaml": {
+      "archive_member": "Azazel-Deception-fe0f44e07b80d2cdbd94a3e2e080415234efaced/examples/packages/municipal-linux-v1/package.yaml",
+      "bytes": 3954,
+      "git_blob": "a4165895df2c173c153261d41c116aead91a7649",
+      "sha256": "6c8e8865f0e9833670fc5d4f6c7a760ec28da703127efe0550cc576cea53a96e"
+    }
+  },
+  "url": "https://codeload.github.com/01rabbit/Azazel-Deception/tar.gz/fe0f44e07b80d2cdbd94a3e2e080415234efaced"
+}
