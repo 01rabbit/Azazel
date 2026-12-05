@@ -314,13 +314,21 @@
           "architecture": "amd64",
           "disposition": "distribution",
           "evidence": {
+            "alpine_apk_provenance": {
+              "path": "evidence/planes/deception-oci-alpine-apks.tsv",
+              "sha256": "1fe7d31ff49d2ad5ec505b6df658d8a06cf250f5c6c13d138268341843e7659c"
+            },
+            "alpine_recipe_inputs": {
+              "path": "evidence/planes/deception-oci-alpine-source-inputs.tsv",
+              "sha256": "bc2f3d923a9e1d99c6d3d5b8d2e968853e60f235f8aead8e6ec8530be899e558"
+            },
             "nginx_apk_provenance": {
               "path": "evidence/planes/deception-oci-nginx-apks.tsv",
               "sha256": "ac0037f891067635e902da2959494352ba236f7959e12cfe243d9830b4678546"
             },
             "notice_replay": {
               "path": "evidence/planes/deception-oci-notices.md",
-              "sha256": "ed586bee36f6a7a9d4f11eb558d5c52da819b1024e2fc0e8c1044c98f639d6c1"
+              "sha256": "1824e3aae08e52f960df99f255a996f178aa82ac82231684110a3a1bcb21eadb"
             },
             "original_notice_hashes": {
               "path": "evidence/planes/deception-oci-source-notices.tsv",
@@ -350,13 +358,21 @@
           "architecture": "arm64",
           "disposition": "distribution",
           "evidence": {
+            "alpine_apk_provenance": {
+              "path": "evidence/planes/deception-oci-alpine-apks.tsv",
+              "sha256": "1fe7d31ff49d2ad5ec505b6df658d8a06cf250f5c6c13d138268341843e7659c"
+            },
+            "alpine_recipe_inputs": {
+              "path": "evidence/planes/deception-oci-alpine-source-inputs.tsv",
+              "sha256": "bc2f3d923a9e1d99c6d3d5b8d2e968853e60f235f8aead8e6ec8530be899e558"
+            },
             "nginx_apk_provenance": {
               "path": "evidence/planes/deception-oci-nginx-apks.tsv",
               "sha256": "ac0037f891067635e902da2959494352ba236f7959e12cfe243d9830b4678546"
             },
             "notice_replay": {
               "path": "evidence/planes/deception-oci-notices.md",
-              "sha256": "ed586bee36f6a7a9d4f11eb558d5c52da819b1024e2fc0e8c1044c98f639d6c1"
+              "sha256": "1824e3aae08e52f960df99f255a996f178aa82ac82231684110a3a1bcb21eadb"
             },
             "original_notice_hashes": {
               "path": "evidence/planes/deception-oci-source-notices.tsv",

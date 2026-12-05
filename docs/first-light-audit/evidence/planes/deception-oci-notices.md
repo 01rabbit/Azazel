@@ -11,6 +11,12 @@ For 63 APKs the installed database includes a packaging commit. All 53 distinct 
 
 Five regular files occur under `usr/share/licenses/` in each image. They matched the five package-specific original COPYRIGHT files byte for byte in [nginx/pkg-oss 1.27.5-1](https://github.com/nginx/pkg-oss/tree/45a3cf7729d8fd7bc52c81e4c73b1a5abc5260fa/docs), including the distinct notice for the njs module. Each file maps to `docs/<package>.copyright` there. The [nginx 1.27.5 LICENSE](https://github.com/nginx/nginx/blob/6ac8b69f06bc10d5503f636da888fa70095b151c/LICENSE) and [njs 0.8.10 LICENSE](https://github.com/nginx/njs/blob/9d3e71ca656b920e3e63b0e647aca8e91669d29a/LICENSE) are distinct release documents. A matching packaging notice establishes notice identity only.
 
+## Alpine APK provenance
+
+The [Alpine APK receipt](deception-oci-alpine-apks.tsv) lists every installed Alpine package separately for `linux/amd64` and `linux/arm64`. On each platform, 37 exact APKs came from the Alpine 3.21 repository and 13 from Alpine virt 3.21.3 and 3.21.4 release ISOs. Each ISO matched Alpine's published SHA-256 before the listed member was read. The repository returned HTTP 404 for the other 13 exact versions on each platform, and the two virt images did not supply APKs with matching installed control checksums. The receipt records observations from 2026-12-05 UTC. Repository availability can change.
+
+For each retrieved APK, compare the byte count and SHA-256 of the whole APK. Split the APK's three concatenated gzip streams into signature, control and payload. The `Q1` prefix followed by the Base64 encoding of the SHA-1 of the compressed control stream matches the checksum from that platform's installed database. The RSA signature in `.SIGN.RSA.<key>` verifies over those compressed control bytes with the corresponding image key under `etc/apk/keys/`. For these APKs, OpenSSL's `dgst -sha1 -verify` checks the signature format. Both image keys also match the checksum-listed copies at the pinned `alpine-keys` packaging commit. The signed `.PKGINFO` matches the installed name, version, origin and packaging commit. It declares either the target architecture or `noarch`. Its `datahash` matches the SHA-256 of the compressed payload stream. This ties the installed package-control identity to the retrieved Alpine signed APK and its declared packaging revision.
+
 ## nginx.org APK provenance
 
 The [APK receipt](deception-oci-nginx-apks.tsv) records five nginx.org packages for each platform. The archived nginx.org Alpine 3.21 mainline APKs identify the matching name, version and architecture in their control metadata. For each APK, SHA-1 of its compressed control stream, encoded as Base64 with the `Q1` prefix, equals the installed control checksum. The RSA signature verifies over that compressed stream using each export's `etc/apk/keys/nginx_signing.rsa.pub`. SHA-256 of the compressed payload stream equals `datahash` in `.PKGINFO`. The whole-archive SHA-256, source URL and signing-key digest are recorded separately. The exact producer build revision and linkage to its complete source inputs remain open for all five packages on each platform.
@@ -22,6 +28,8 @@ The [source-input ledger](deception-oci-source-inputs.tsv) lists all 72 files in
 - AOM 3.11.0 supplies a two-clause copyright grant in LICENSE and a separate Alliance for Open Media Patent License 1.0. Its original files provide the reviewer with the terms behind the scanner's custom expression.
 - BusyBox 1.37.0 LICENSE specifies GPL version 2 only. This replay includes its 68 recipe inputs. Fulfillment still requires the applicable complete corresponding source, build/installation material and an actual delivery route.
 - XZ 5.6.3 COPYING attributes 0BSD to liblzma and identifies other licenses for distinct components. Compare the specific files and build of the shipped xz-libs subpackage against that mapping before assigning its redistribution obligations.
+
+The [additional Alpine input receipt](deception-oci-alpine-source-inputs.tsv) covers the other 50 Alpine origins on both platforms. For 49 origins, retrieve 131 checksum-listed files using the listed URLs and verify byte counts and SHA-512 digests against the pinned APKBUILDs. The successful retrievals comprised 78 files from the exact aports tree and 53 from Alpine's v3.21 distfiles cache. The pinned `alpine-base` recipe for `alpine-release` has no external source or checksum list. Along with the previous three-origin receipt, the combined coverage is 203 checksum-listed files across 52 origins. This checks the declared inputs and recipe bytes. Review generated or fetched build-time material, complete corresponding source and original grants separately.
 
 ## Offline comparison
 
@@ -42,13 +50,11 @@ Hash each notice directly with `tar -xOf "$arch.tar" "$path" | sha256sum` and co
 
 ## Open distribution work
 
-| Platform | Alpine inputs still to verify | nginx.org build linkage still to verify | Recipient delivery |
+| Platform | Alpine APK archive identity | nginx.org build linkage still to verify | Recipient delivery |
 | --- | --- | --- | --- |
-| linux/amd64 | 50 origins listed below, using the amd64 control checksums | All five packages in the x86_64 APK receipt | Open for all 68 packages |
-| linux/arm64 | 50 origins listed below, using the arm64 control checksums | All five packages in the aarch64 APK receipt | Open for all 68 packages |
+| linux/amd64 | 50 of 63 matched, 13 exact archives open | All five packages in the x86_64 APK receipt | Open for all 68 packages |
+| linux/arm64 | 50 of 63 matched, 13 exact archives open | All five packages in the aarch64 APK receipt | Open for all 68 packages |
 
-The open Alpine origin set is identical on both platforms. Each entry maps to the exact commit and recipe in the package ledger.
-
-`alpine-base`, `alpine-baselayout`, `alpine-keys`, `apk-tools`, `brotli`, `bzip2`, `c-ares`, `ca-certificates`, `curl`, `dav1d`, `expat`, `fontconfig`, `freetype`, `gd`, `geoip`, `gettext`, `libavif`, `libbsd`, `libedit`, `libgcrypt`, `libgpg-error`, `libice`, `libidn2`, `libjpeg-turbo`, `libmd`, `libpng`, `libpsl`, `libsm`, `libunistring`, `libwebp`, `libx11`, `libxau`, `libxcb`, `libxdmcp`, `libxext`, `libxml2`, `libxpm`, `libxslt`, `libxt`, `musl`, `ncurses`, `nghttp2`, `openssl`, `pax-utils`, `pcre2`, `tiff`, `tzdata`, `util-linux`, `zlib`, `zstd`.
+The open Alpine archive set is identical on both platforms. The APK receipt records the exact versions and platform control checksums for `brotli-libs`, `c-ares`, `ca-certificates`, `curl`, `libcurl`, `libexpat`, `libpng`, `libxml2`, `libxpm`, `libxslt`, `nghttp2-libs`, `tiff`, `xz-libs`.
 
 Both profile decisions remain blocked. Original-grant review, applicable complete corresponding source and build/installation material, and binary notice fulfillment remain open. Before closure, retain a recipient-side receipt for each exact platform manifest showing its release or delivery URL, retrieval of the applicable notice and source materials or documented offer, and the digests of the files actually received. The stopped exports establish what is present in the image. The upstream retrievals establish review inputs.
