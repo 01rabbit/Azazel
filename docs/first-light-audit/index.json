@@ -314,6 +314,26 @@
           "architecture": "amd64",
           "disposition": "distribution",
           "evidence": {
+            "nginx_apk_provenance": {
+              "path": "evidence/planes/deception-oci-nginx-apks.tsv",
+              "sha256": "ac0037f891067635e902da2959494352ba236f7959e12cfe243d9830b4678546"
+            },
+            "notice_replay": {
+              "path": "evidence/planes/deception-oci-notices.md",
+              "sha256": "ed586bee36f6a7a9d4f11eb558d5c52da819b1024e2fc0e8c1044c98f639d6c1"
+            },
+            "original_notice_hashes": {
+              "path": "evidence/planes/deception-oci-source-notices.tsv",
+              "sha256": "f56c6647db16d9cb030ff436b3a9d1a68c6ec7f258a1180c5c8df1ea4089c19f"
+            },
+            "package_origins": {
+              "path": "evidence/planes/deception-oci-package-sources.tsv",
+              "sha256": "544948e47a69fa763e4b4c61c30738eeeb7ce4cb8158641aa55c4433b09c9a83"
+            },
+            "recipe_inputs": {
+              "path": "evidence/planes/deception-oci-source-inputs.tsv",
+              "sha256": "0dc450858b2d4672cce13464c026080855d027e7758154c50ce510151830ad79"
+            },
             "review": {
               "path": "evidence/planes/README.md",
               "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
@@ -330,6 +350,26 @@
           "architecture": "arm64",
           "disposition": "distribution",
           "evidence": {
+            "nginx_apk_provenance": {
+              "path": "evidence/planes/deception-oci-nginx-apks.tsv",
+              "sha256": "ac0037f891067635e902da2959494352ba236f7959e12cfe243d9830b4678546"
+            },
+            "notice_replay": {
+              "path": "evidence/planes/deception-oci-notices.md",
+              "sha256": "ed586bee36f6a7a9d4f11eb558d5c52da819b1024e2fc0e8c1044c98f639d6c1"
+            },
+            "original_notice_hashes": {
+              "path": "evidence/planes/deception-oci-source-notices.tsv",
+              "sha256": "f56c6647db16d9cb030ff436b3a9d1a68c6ec7f258a1180c5c8df1ea4089c19f"
+            },
+            "package_origins": {
+              "path": "evidence/planes/deception-oci-package-sources.tsv",
+              "sha256": "544948e47a69fa763e4b4c61c30738eeeb7ce4cb8158641aa55c4433b09c9a83"
+            },
+            "recipe_inputs": {
+              "path": "evidence/planes/deception-oci-source-inputs.tsv",
+              "sha256": "0dc450858b2d4672cce13464c026080855d027e7758154c50ce510151830ad79"
+            },
             "review": {
               "path": "evidence/planes/README.md",
               "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
