@@ -856,11 +856,11 @@
           "evidence": {
             "firmware-grant-receipt": {
               "path": "evidence/gateway/debian-live-original-grants.json.gz",
-              "sha256": "857b461b5186d154120078ffd0bd6571484422d1da272cad9e968ed2ae625747"
+              "sha256": "23e3a9524b698e0f5385b0b2bdbd105e51b8fab76227aa3863d8e5a228c5a37f"
             },
             "firmware-grant-review": {
               "path": "evidence/gateway/debian-live-original-grants.md",
-              "sha256": "413f39580d4479299f121052968457c2976f42c985df4c3e1f21f7ca4c4cf67c"
+              "sha256": "98d1781c18dffbd9571c6b5b0fd25861545739120e24de95f02f77da34113d8b"
             },
             "review": {
               "path": "evidence/gateway/README.md",
@@ -875,7 +875,7 @@
               "sha256": "32968373321f0f46546e9ac3469805ace04584ae03e82435b63df0d8c2be418c"
             }
           },
-          "reason": "Verify the remaining firmware grants, Intel microcode packaging correspondence, installer and bootloader inputs, and authorized source and notice delivery.",
+          "reason": "Verify the remaining firmware grants, installer and bootloader inputs, and authorized source and notice delivery.",
           "status": "blocked"
         },
         "nexus-gateway-cp313": {

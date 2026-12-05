@@ -1,8 +1,8 @@
 707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82  ./README.md
 609e9e10be078ba0c6dda5852c35db7e00a80f88b622dd2affdcd676eeb342fd  ./debian-live-amd64.spdx.json
 e77d0673d3b15701afe052b4cc33ee81705ef4b539e0e9a6f94c2e25b69a3220  ./debian-live-extra-source.sha256
-857b461b5186d154120078ffd0bd6571484422d1da272cad9e968ed2ae625747  ./debian-live-original-grants.json.gz
-413f39580d4479299f121052968457c2976f42c985df4c3e1f21f7ca4c4cf67c  ./debian-live-original-grants.md
+23e3a9524b698e0f5385b0b2bdbd105e51b8fab76227aa3863d8e5a228c5a37f  ./debian-live-original-grants.json.gz
+98d1781c18dffbd9571c6b5b0fd25861545739120e24de95f02f77da34113d8b  ./debian-live-original-grants.md
 5ed90bfbdecbf703f97e8d6fce4e1d2ddfe4b8b7bc07a487f37bcc96780fe25b  ./debian-prereqs-corresponding-source.json
 121e3e7fb17bce59451c04d78ec78ecfbff8cb4ceebcb339dbbaec76c0b640f9  ./debian-prereqs-source-retrieval.json
 32968373321f0f46546e9ac3469805ace04584ae03e82435b63df0d8c2be418c  ./debian-source-provision.md
