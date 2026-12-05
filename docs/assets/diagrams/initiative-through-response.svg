@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 146" role="img" aria-labelledby="title desc">
+  <title id="title">Initiative through response</title>
+  <desc id="desc">A meaningful signal precedes local judgment. A proportionate response follows that judgment.</desc>
+  <rect width="720" height="146" rx="12" fill="#101923"/>
+  <path d="M99 61h520m-12-10 12 10-12 10" fill="none" stroke="#83bcf0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#83bcf0" stroke="#101923" stroke-width="4">
+    <circle cx="119" cy="61" r="11"/>
+    <circle cx="360" cy="61" r="11"/>
+    <circle cx="601" cy="61" r="11"/>
+  </g>
+  <g fill="#f3f7fa" font-family="sans-serif" font-size="18" text-anchor="middle">
+    <text x="119" y="106">Meaningful signal</text>
+    <text x="360" y="106">Local judgment</text>
+    <text x="601" y="106">Proportionate response</text>
+  </g>
+</svg>

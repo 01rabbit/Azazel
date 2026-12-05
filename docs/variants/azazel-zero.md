@@ -9,4 +9,4 @@ Focus: laptop surrogate gateway, e-paper UI, minimal Suricata/OpenCanary, gadget
 
 See also: [Products Index](../products/README.md) | [Naming Convention](../specs/naming.md)
 
-![Azazel-Gadget Prototype](../assets/images/azazel-zero-prototype.jpg)
+The predecessor repository retains the historical [Azazel-Zero project record](https://github.com/01rabbit/Azazel-Zero/tree/51c3739f95e1b56dc1a836e05e2441b957dda507).

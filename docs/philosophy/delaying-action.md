@@ -6,7 +6,7 @@ Back to: [Philosophy Index](README.md) | Related: [Deception and Delay](../conce
 
 Delaying action is a deliberate operation to slow and shape adversary movement while preserving defender capability.
 
-![Delaying Action](../assets/images/delaying-action.png)
+![Observe, score, delay, redirect when needed, then reassess](../assets/diagrams/delaying-action-cycle.svg)
 
 In Azazel, this means:
 

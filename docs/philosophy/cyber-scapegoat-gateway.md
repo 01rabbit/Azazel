@@ -6,7 +6,7 @@ Back to: [Philosophy Index](README.md) | Related: [Product Map](../products/prod
 
 A Cyber Scapegoat Gateway is a defensive gateway role that can intentionally absorb hostile interaction and attract attacker focus away from high-value systems.
 
-![Cyber Scapegoat Gateway](../assets/images/cyber-scapegoat-gateway.png)
+![Traffic reaches a defensive gateway with separate protected-system and bounded-decoy paths](../assets/diagrams/gateway-boundary.svg)
 
 ## What It Is Not
 
