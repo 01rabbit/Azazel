@@ -543,7 +543,7 @@
               "sha256": "cc22f9c44602f0c6b9821d5019f0af98c15493e5a04292f01e9a23eb055124f9"
             }
           },
-          "reason": "The 16 release ZIP/TAR pairs match canonical tagged files. Resolve the TBD terms of v0.1.0–v0.4.0 and the provenance and grants of the bundled artwork before redistribution.",
+          "reason": "The 16 release ZIP/TAR pairs match canonical tagged files. Resolve the TBD terms of v0.1.0\u2013v0.4.0 and the provenance and grants of the bundled artwork before redistribution.",
           "status": "blocked"
         }
       }
@@ -882,16 +882,20 @@
           "architecture": "arm64",
           "disposition": "source-only",
           "evidence": {
+            "lab-package-replay": {
+              "path": "evidence/gateway/nexus-offline-cp313-arm64.json",
+              "sha256": "747f3c3774f0f8c4b83340f9f66fa74ca9b2eea0b107d558593e067c73c2f28a"
+            },
             "review": {
-              "path": "evidence/gateway/README.md",
-              "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
+              "path": "evidence/gateway/nexus-offline-cp313-arm64.md",
+              "sha256": "927896f3ec2d4f5e7a3f11d0477265042095420b5bc57a81a3ae40d1ff7f9ff2"
             },
             "source": {
               "path": "evidence/source/Azazel-Nexus.spdx.json.gz",
               "sha256": "374b74e002c32e0a9ab3e21c5dc17c17c1d5664188c653a7f947227260ce95ce"
             }
           },
-          "reason": "Resolve artifact bytes for the architecture-specific offline lock; test logs identify a different profile.",
+          "reason": "Native CPython 3.13 ARM64 software installation passed at merged Nexus #517. The full archive and Nexus runtime wheel are unavailable for independent byte inspection, and the OCI and native source and notice review remains open.",
           "status": "blocked"
         },
         "nexus-tools-and-optional": {
