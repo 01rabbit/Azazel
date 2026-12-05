@@ -7,12 +7,16 @@
           "path": "cf20-wifi-adoption.md",
           "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
         },
+        "decision_packet": {
+          "path": "cf20-adoption-decisions.md",
+          "sha256": "2bb29b56425042f64c799395a00d74d83e4a430cc2b697505a7a2b3cf8ca198d"
+        },
         "review": {
           "path": "adoption.md",
           "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
         }
       },
-      "reason": "The shipped MIO wheel passes local case and reporting tests; decide whether additional case interchange is required."
+      "reason": "Ratify reuse of the tested MIO wheel\u2019s bounded local case workflow without a new case interchange format or external application before First Light."
     },
     "Falco": {
       "decision": "pending",
@@ -21,12 +25,16 @@
           "path": "cf20-wifi-adoption.md",
           "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
         },
+        "decision_packet": {
+          "path": "cf20-adoption-decisions.md",
+          "sha256": "2bb29b56425042f64c799395a00d74d83e4a430cc2b697505a7a2b3cf8ca198d"
+        },
         "review": {
           "path": "adoption.md",
           "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
         }
       },
-      "reason": "Decide whether an uncovered isolation anomaly requires a new increment; physical withdrawal timing belongs to Deception."
+      "reason": "Ratify the existing gateway observation-withdrawal checks and Deception-owned isolation monitoring without a new monitoring increment or resident Falco before First Light."
     },
     "OpenCTI": {
       "decision": "pending",
@@ -35,12 +43,16 @@
           "path": "cf20-wifi-adoption.md",
           "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
         },
+        "decision_packet": {
+          "path": "cf20-adoption-decisions.md",
+          "sha256": "2bb29b56425042f64c799395a00d74d83e4a430cc2b697505a7a2b3cf8ca198d"
+        },
         "review": {
           "path": "adoption.md",
           "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
         }
       },
-      "reason": "Decide whether additional STIX mappings, markings or relationships are required in the owning product."
+      "reason": "Ratify reuse of the existing STIX subset in Knowledge without a new STIX mapping, CTI feed or OpenCTI application for this nomination."
     },
     "Oxylabs": {
       "decision": "rejected",
@@ -63,12 +75,16 @@
           "path": "cf20-wifi-adoption.md",
           "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
         },
+        "decision_packet": {
+          "path": "cf20-adoption-decisions.md",
+          "sha256": "2bb29b56425042f64c799395a00d74d83e4a430cc2b697505a7a2b3cf8ca198d"
+        },
         "review": {
           "path": "adoption.md",
           "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
         }
       },
-      "reason": "Decide the necessary first-party rule fields and operators beyond the existing matcher and reference ingestion."
+      "reason": "Ratify reuse of the first-party rule subset in its owning profiles without a new rule field, pySigma or external rule corpus before First Light."
     },
     "Suricata": {
       "decision": "pending",
@@ -77,12 +93,24 @@
           "path": "cf20-wifi-adoption.md",
           "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
         },
+        "decision_packet": {
+          "path": "cf20-adoption-decisions.md",
+          "sha256": "2bb29b56425042f64c799395a00d74d83e4a430cc2b697505a7a2b3cf8ca198d"
+        },
+        "nomination": {
+          "path": "evidence/gateway/cf20-wifi-nomination.json",
+          "sha256": "b696df90abb5a92ac7960d97a580ef09efded135a88ae31c67ab190ac5fafb48"
+        },
+        "regression": {
+          "path": "evidence/gateway/cf20-suricata-regression.json",
+          "sha256": "cef4acad37ceebce6671d1afb0492a8d17a8f433bc98944f41150cd9ef94d434"
+        },
         "review": {
           "path": "adoption.md",
           "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
         }
       },
-      "reason": "The nominated Debian volume contains the existing IDS; decide whether to require any additional session projection for this stage."
+      "reason": "Ratify adoption of the existing packaged Suricata gateway observer for I0\u2013I3 without a new increment. The exact nominated Edge and Nexus software regression record is ready."
     },
     "Velociraptor": {
       "decision": "pending",
@@ -91,12 +119,16 @@
           "path": "cf20-wifi-adoption.md",
           "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
         },
+        "decision_packet": {
+          "path": "cf20-adoption-decisions.md",
+          "sha256": "2bb29b56425042f64c799395a00d74d83e4a430cc2b697505a7a2b3cf8ca198d"
+        },
         "review": {
           "path": "adoption.md",
           "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
         }
       },
-      "reason": "Decide whether external producer or tenant-aware evidence ingress is required beyond the tested local import."
+      "reason": "Ratify reuse of the tested MIO wheel\u2019s bounded static evidence import without a new external collector, record format or live ingress before First Light."
     },
     "Wazuh": {
       "decision": "pending",
@@ -105,12 +137,16 @@
           "path": "cf20-wifi-adoption.md",
           "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
         },
+        "decision_packet": {
+          "path": "cf20-adoption-decisions.md",
+          "sha256": "2bb29b56425042f64c799395a00d74d83e4a430cc2b697505a7a2b3cf8ca198d"
+        },
         "review": {
           "path": "adoption.md",
           "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
         }
       },
-      "reason": "Decide whether a SOC read-model or endpoint-ingress delta belongs in this delivery."
+      "reason": "Ratify Nexus incident status/UI and audit as sufficient for I0\u2013I3, with endpoint forwarding optional in its owning profile and richer SOC presentation tracked in Edge #548."
     },
     "YARA-X": {
       "decision": "pending",
@@ -119,12 +155,16 @@
           "path": "cf20-wifi-adoption.md",
           "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
         },
+        "decision_packet": {
+          "path": "cf20-adoption-decisions.md",
+          "sha256": "2bb29b56425042f64c799395a00d74d83e4a430cc2b697505a7a2b3cf8ca198d"
+        },
         "review": {
           "path": "adoption.md",
           "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
         }
       },
-      "reason": "The library remains on hold; confirm exclusion for this candidate or select a version and complete dependency, performance and distribution review."
+      "reason": "Ratify excluding the upstream library from this nomination for lack of a required file or rule gap. The general library hold remains in Azazel #83."
     },
     "Zeek": {
       "decision": "pending",
@@ -133,12 +173,16 @@
           "path": "cf20-wifi-adoption.md",
           "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
         },
+        "decision_packet": {
+          "path": "cf20-adoption-decisions.md",
+          "sha256": "2bb29b56425042f64c799395a00d74d83e4a430cc2b697505a7a2b3cf8ca198d"
+        },
         "review": {
           "path": "adoption.md",
           "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
         }
       },
-      "reason": "Decide whether an additional session field requires a new feed before First Light; the replay adapter has no live producer."
+      "reason": "Ratify that the existing EVE alert path meets the pilot observation scope. Carry any demonstrated session-observation gap in Edge #547."
     }
   },
   "repositories": {
@@ -150,6 +194,10 @@
           "architecture": "web",
           "disposition": "distribution",
           "evidence": {
+            "batch_review": {
+              "path": "batch-history.md",
+              "sha256": "8ca738d7795271268ece6687ec48ed8365609cb51fa039cfa5ce3b9d744de00e"
+            },
             "review": {
               "path": "evidence/platforms/README.md",
               "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
@@ -159,13 +207,17 @@
               "sha256": "f4c0bb4d46cd83acf230b84d028d5169ffef72ff9e03b78a8b58efcef3852932"
             }
           },
-          "reason": "The published site and its build were inspected; verify the rebuilt site includes the pinned theme and notices and resolve ownership of project artwork.",
+          "reason": "The deployed forward build at a13a7e0 matched the pinned theme and verified notices and retired artwork bytes. The current audit still pins the historical site. Nominate and verify the post-merge artifact with the original normalize.css notice, theme photo attribution and reviewed build and browser dependencies.",
           "status": "blocked"
         },
         "azazel-source": {
           "architecture": "all",
           "disposition": "source-only",
           "evidence": {
+            "batch_review": {
+              "path": "batch-history.md",
+              "sha256": "8ca738d7795271268ece6687ec48ed8365609cb51fa039cfa5ce3b9d744de00e"
+            },
             "review": {
               "path": "evidence/platforms/README.md",
               "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
@@ -175,7 +227,7 @@
               "sha256": "f4c0bb4d46cd83acf230b84d028d5169ffef72ff9e03b78a8b58efcef3852932"
             }
           },
-          "reason": "Scope and attribution of the series logo, published assets and inherited brand sources require evidence.",
+          "reason": "Merged #118 and #119 replaced or omitted the seven retired artwork blobs, and the public forward source archive matched Git with none of those blobs. Nominate and inventory the exact forward source under the audit policy. The currently pinned historical source includes artwork with unresolved rights.",
           "status": "blocked"
         }
       }
@@ -188,6 +240,10 @@
           "architecture": "linux-amd64",
           "disposition": "source-only",
           "evidence": {
+            "batch_review": {
+              "path": "batch-products.md",
+              "sha256": "7b37bc141481b67aac7771b8e4bb7f7c5a67647d4115ad1d2dee424a1c6c2217"
+            },
             "review": {
               "path": "evidence/platforms/README.md",
               "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
@@ -197,7 +253,7 @@
               "sha256": "20f460acce0dd0e1f320cac8c7298c70c254d6a930c91f23678782b9cdde9bfa"
             }
           },
-          "reason": "Resolve the hosted builder, dev dependency notices and the selected PEP 517 setuptools backend for wheel/sdist builds, if such a Boot artifact is produced. Neither Boot source closure qualifies a packaged installation.",
+          "reason": "Finish the runner license inventory and Ruff's actual compiled dependency, original notice and compiler/build provenance review. Merged CI identifies the exact runner, actions, interpreter, development resolution and setuptools 84.0.0 backend. It needs scope-bound review for promotion from the earlier audit pin.",
           "status": "blocked"
         },
         "boot-retired-media": {
@@ -334,6 +390,10 @@
           "architecture": "py3-any",
           "disposition": "distribution",
           "evidence": {
+            "batch_review": {
+              "path": "batch-products.md",
+              "sha256": "7b37bc141481b67aac7771b8e4bb7f7c5a67647d4115ad1d2dee424a1c6c2217"
+            },
             "replay": {
               "path": "evidence/planes/deception-source/python-replay.json",
               "sha256": "5cf6c04ff8a492652f5c62b0baec8a1ace6f6e9c57e1174d97a940d6a5310b6d"
@@ -347,7 +407,7 @@
               "sha256": "baa4a68bcdf0a23d3ef51c7b40349f836c7622a625ede1a5ba8714cfd19e5c62"
             }
           },
-          "reason": "Obtain the actual delivered wheel or installation set and review its pinned dependency and recipient notice closure.",
+          "reason": "Obtain an approved recipient channel and the exact wheel or installation set, with pinned native obligations including the actual PyYAML and LibYAML, the resolved Fabric build and recipient notices. The reproducible local build carries the Deception MIT notice.",
           "status": "blocked"
         },
         "deception-reference-oci-amd64": {
@@ -362,6 +422,10 @@
               "path": "evidence/planes/deception-oci-alpine-source-inputs.tsv",
               "sha256": "bc2f3d923a9e1d99c6d3d5b8d2e968853e60f235f8aead8e6ec8530be899e558"
             },
+            "batch_review": {
+              "path": "batch-products.md",
+              "sha256": "7b37bc141481b67aac7771b8e4bb7f7c5a67647d4115ad1d2dee424a1c6c2217"
+            },
             "nginx_apk_provenance": {
               "path": "evidence/planes/deception-oci-nginx-apks.tsv",
               "sha256": "ac0037f891067635e902da2959494352ba236f7959e12cfe243d9830b4678546"
@@ -391,7 +455,7 @@
               "sha256": "baa4a68bcdf0a23d3ef51c7b40349f836c7622a625ede1a5ba8714cfd19e5c62"
             }
           },
-          "reason": "Review original terms, source fulfillment and licenses for the actual image packages.",
+          "reason": "Recover five missing exact Alpine APKs, establish producer build/source linkage for five nginx.org APKs, finish original-term review, and verify delivery of notices and applicable complete corresponding source for the exact amd64 manifest.",
           "status": "blocked"
         },
         "deception-reference-oci-arm64": {
@@ -406,6 +470,10 @@
               "path": "evidence/planes/deception-oci-alpine-source-inputs.tsv",
               "sha256": "bc2f3d923a9e1d99c6d3d5b8d2e968853e60f235f8aead8e6ec8530be899e558"
             },
+            "batch_review": {
+              "path": "batch-products.md",
+              "sha256": "7b37bc141481b67aac7771b8e4bb7f7c5a67647d4115ad1d2dee424a1c6c2217"
+            },
             "nginx_apk_provenance": {
               "path": "evidence/planes/deception-oci-nginx-apks.tsv",
               "sha256": "ac0037f891067635e902da2959494352ba236f7959e12cfe243d9830b4678546"
@@ -435,13 +503,17 @@
               "sha256": "baa4a68bcdf0a23d3ef51c7b40349f836c7622a625ede1a5ba8714cfd19e5c62"
             }
           },
-          "reason": "Review original terms, source fulfillment and licenses for the actual image packages.",
+          "reason": "Recover 13 missing exact Alpine APKs, establish producer build/source linkage for five nginx.org APKs, finish original-term review, and verify delivery of notices and applicable complete corresponding source for the exact arm64 manifest.",
           "status": "blocked"
         },
         "deception-sealed-reference": {
           "architecture": "all",
           "disposition": "source-only",
           "evidence": {
+            "batch_review": {
+              "path": "batch-products.md",
+              "sha256": "7b37bc141481b67aac7771b8e4bb7f7c5a67647d4115ad1d2dee424a1c6c2217"
+            },
             "build_input_replay": {
               "path": "evidence/planes/deception-source/sealed-build-inputs.json",
               "sha256": "09b9cf32f16996fffb6cda8fcf487a66d833f8c548d903c316b9be843ac2517b"
@@ -483,7 +555,7 @@
               "sha256": "baa4a68bcdf0a23d3ef51c7b40349f836c7622a625ede1a5ba8714cfd19e5c62"
             }
           },
-          "reason": "The public source and grant are verified. Obtain accepted build-input evidence and scope review for the sealed reference.",
+          "reason": "Recover the original signer job's actual runner, action, interpreter and package/build inputs, or obtain owner acceptance of a fully recorded replacement signing run and scope review. The original job logs expired and the attestation resolves the Git revision only.",
           "status": "blocked"
         }
       }
@@ -496,6 +568,10 @@
           "architecture": "amd64",
           "disposition": "distribution",
           "evidence": {
+            "batch_review": {
+              "path": "batch-core.md",
+              "sha256": "a672735af587c830390ce6476cef0257c3839fceacd9e603cd18bf3748d18dff"
+            },
             "review": {
               "path": "evidence/gateway/README.md",
               "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
@@ -505,13 +581,17 @@
               "sha256": "2d637c64bbc01ac500cc84696e1f2ddfbb3e8fff7b6a2ae8193b2104f104de3a"
             }
           },
-          "reason": "Verify companion notices travel with exact signed package, including native Rust components.",
+          "reason": "The selected 01bd24e6 Edge slot authenticates under the approved issuer and its separately pinned wrapper covers all 49 notices. Complete the selected release's native licensing and recipient obligations and obtain an independent profile review tied to that exact source and delivery.",
           "status": "blocked"
         },
         "edge-core-arm64": {
           "architecture": "arm64",
           "disposition": "source-only",
           "evidence": {
+            "batch_review": {
+              "path": "batch-core.md",
+              "sha256": "a672735af587c830390ce6476cef0257c3839fceacd9e603cd18bf3748d18dff"
+            },
             "review": {
               "path": "evidence/gateway/README.md",
               "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
@@ -521,13 +601,17 @@
               "sha256": "2d637c64bbc01ac500cc84696e1f2ddfbb3e8fff7b6a2ae8193b2104f104de3a"
             }
           },
-          "reason": "Review actual platform-specific package and the original license closure before distribution.",
+          "reason": "Public releases carry only generated source archives. Capture an independently reviewed ARM64 Core package, target build inputs, linked native inventory and original notices if an ARM64 binary is to be conveyed.",
           "status": "blocked"
         },
         "edge-raspberry-pi-standalone": {
           "architecture": "Pi-arm64",
           "disposition": "distribution",
           "evidence": {
+            "batch_review": {
+              "path": "batch-core.md",
+              "sha256": "a672735af587c830390ce6476cef0257c3839fceacd9e603cd18bf3748d18dff"
+            },
             "review": {
               "path": "evidence/gateway/README.md",
               "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
@@ -537,13 +621,17 @@
               "sha256": "2d637c64bbc01ac500cc84696e1f2ddfbb3e8fff7b6a2ae8193b2104f104de3a"
             }
           },
-          "reason": "Resolve exact Raspberry Pi OS, optional software and rule/data redistribution obligations.",
+          "reason": "Edge #630 read-back verified the delivered font and notice in installer staging, source and Pages. Freeze the actual Raspberry Pi OS Trixie ARM64 image, package and optional input set, and verify original terms, installed outputs and source and notice access for the complete standalone distribution.",
           "status": "blocked"
         },
         "edge-tagged-source": {
           "architecture": "all",
           "disposition": "distribution",
           "evidence": {
+            "batch_review": {
+              "path": "batch-core.md",
+              "sha256": "a672735af587c830390ce6476cef0257c3839fceacd9e603cd18bf3748d18dff"
+            },
             "published-archives": {
               "path": "evidence/tagged-archives.json",
               "sha256": "70a08e5c3614422a95181f4100ad559fe4ed1de0c9c2d9564c67fde037ad889c"
@@ -557,7 +645,7 @@
               "sha256": "2d637c64bbc01ac500cc84696e1f2ddfbb3e8fff7b6a2ae8193b2104f104de3a"
             }
           },
-          "reason": "Tagged source archives are hash-checked. Verify inherited font grants and their source notices.",
+          "reason": "Each of v0.1.0 through v0.1.2 contains two copies of the now-traced Stardos font without its OFL text and contains the legacy ICBM font. The new notice delivery does not amend these public tag bytes. Obtain a reviewed disposition for those archives and any required original notices.",
           "status": "blocked"
         }
       }
@@ -570,6 +658,10 @@
           "architecture": "linux-amd64-arm64",
           "disposition": "source-only",
           "evidence": {
+            "batch_review": {
+              "path": "batch-core.md",
+              "sha256": "a672735af587c830390ce6476cef0257c3839fceacd9e603cd18bf3748d18dff"
+            },
             "libffi-notice": {
               "path": "evidence/fabric-dev/libffi-LICENSE.txt",
               "sha256": "67894089811f93fca47a76f85e017da6f8582d4ba0905963c6e0f1ad6df7a195"
@@ -599,13 +691,17 @@
               "sha256": "cc22f9c44602f0c6b9821d5019f0af98c15493e5a04292f01e9a23eb055124f9"
             }
           },
-          "reason": "Reviewed six wheel sets, native linkage, original crate grant files and hosted-run metadata. Verified local CFFI notice staging. Resolve final recipient conveyance, remaining native/toolchain grants and immutable build scope.",
+          "reason": "Six development wheel sets, native linkage and local libffi notice staging are verified. Pin the actual hosted install backend and runner image, complete compiler and Rust input provenance and remaining original grants, and prove fulfillment for the selected dev environment.",
           "status": "blocked"
         },
         "fabric-nexus-wheel": {
           "architecture": "py3-any",
           "disposition": "distribution",
           "evidence": {
+            "batch_review": {
+              "path": "batch-core.md",
+              "sha256": "a672735af587c830390ce6476cef0257c3839fceacd9e603cd18bf3748d18dff"
+            },
             "build-backend": {
               "path": "evidence/planes/consumer-closure/fabric-build-backend.json",
               "sha256": "eabe0a74d7c3044d0c83f247c54751d38f8f523f963475dc12fb186567094ad6"
@@ -631,13 +727,17 @@
               "sha256": "cc22f9c44602f0c6b9821d5019f0af98c15493e5a04292f01e9a23eb055124f9"
             }
           },
-          "reason": "Pinned wheel and build-backend license files match producer sources. Native linkage is recorded for both locks. Resolve remaining runtime obligations and exact candidate distribution.",
+          "reason": "The nominated Wi-Fi gateway contains the exact audited Fabric wheel and all five historical runtime wheels. Close the Pydantic Core publisher build scope and verify that the corresponding Rust notices and other required materials accompany this exact delivery.",
           "status": "blocked"
         },
         "fabric-release": {
           "architecture": "source",
           "disposition": "distribution",
           "evidence": {
+            "batch_review": {
+              "path": "batch-core.md",
+              "sha256": "a672735af587c830390ce6476cef0257c3839fceacd9e603cd18bf3748d18dff"
+            },
             "published-archives": {
               "path": "evidence/tagged-archives.json",
               "sha256": "70a08e5c3614422a95181f4100ad559fe4ed1de0c9c2d9564c67fde037ad889c"
@@ -659,7 +759,7 @@
               "sha256": "cc22f9c44602f0c6b9821d5019f0af98c15493e5a04292f01e9a23eb055124f9"
             }
           },
-          "reason": "The 16 release ZIP/TAR pairs match canonical tagged files. Resolve the TBD terms of v0.1.0\u2013v0.4.0 and the provenance and grants of the bundled artwork before redistribution.",
+          "reason": "All 16 public archive pairs have verified bytes. Historical v0.1.0 through v0.4.0 terms and banner grants remain unresolved in those archives. The owner retired them from forward delivery. The replacement source, wheel and sdist were read back after #92. Review original grant coverage and obligations for the intended distribution.",
           "status": "blocked"
         }
       }
@@ -672,6 +772,10 @@
           "architecture": "web",
           "disposition": "distribution",
           "evidence": {
+            "batch_review": {
+              "path": "batch-products.md",
+              "sha256": "7b37bc141481b67aac7771b8e4bb7f7c5a67647d4115ad1d2dee424a1c6c2217"
+            },
             "review": {
               "path": "evidence/platforms/README.md",
               "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
@@ -681,13 +785,17 @@
               "sha256": "fad2442aa92c25b5334c6afa26045630f6492a2caa90b47cd30204f9a6d9d368"
             }
           },
-          "reason": "Resolve web assets, generated site and build environment.",
+          "reason": "Resolve browser-delivered Tailwind, Font Awesome and Google Fonts variants to actual resources and grants. Finish reviewing web asset provenance and hosted build inputs for the latest verified Pages archive.",
           "status": "blocked"
         },
         "gadget-pi-default-arm64": {
           "architecture": "arm64",
           "disposition": "distribution",
           "evidence": {
+            "batch_review": {
+              "path": "batch-products.md",
+              "sha256": "7b37bc141481b67aac7771b8e4bb7f7c5a67647d4115ad1d2dee424a1c6c2217"
+            },
             "review": {
               "path": "evidence/platforms/README.md",
               "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
@@ -697,13 +805,17 @@
               "sha256": "fad2442aa92c25b5334c6afa26045630f6492a2caa90b47cd30204f9a6d9d368"
             }
           },
-          "reason": "Confirm exact OS and installed software and resolve inherited asset notices.",
+          "reason": "Nominate the exact arm64 Pi OS and APT snapshot plus the installed output. Verify Suricata rule inputs and generated output, default service state, runtime notices and rights to inherited installed paths.",
           "status": "blocked"
         },
         "gadget-pi-default-armhf": {
           "architecture": "armhf",
           "disposition": "distribution",
           "evidence": {
+            "batch_review": {
+              "path": "batch-products.md",
+              "sha256": "7b37bc141481b67aac7771b8e4bb7f7c5a67647d4115ad1d2dee424a1c6c2217"
+            },
             "review": {
               "path": "evidence/platforms/README.md",
               "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
@@ -713,13 +825,17 @@
               "sha256": "fad2442aa92c25b5334c6afa26045630f6492a2caa90b47cd30204f9a6d9d368"
             }
           },
-          "reason": "Confirm exact OS and installed software and resolve inherited asset notices.",
+          "reason": "Nominate the exact armhf Pi OS and APT snapshot plus the installed output. Verify armhf availability, Suricata rule inputs and generated output, default service state, runtime notices and rights to inherited installed paths.",
           "status": "blocked"
         },
         "gadget-pi-optional-arm64": {
           "architecture": "arm64",
           "disposition": "distribution",
           "evidence": {
+            "batch_review": {
+              "path": "batch-products.md",
+              "sha256": "7b37bc141481b67aac7771b8e4bb7f7c5a67647d4115ad1d2dee424a1c6c2217"
+            },
             "review": {
               "path": "evidence/platforms/README.md",
               "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
@@ -729,13 +845,17 @@
               "sha256": "fad2442aa92c25b5334c6afa26045630f6492a2caa90b47cd30204f9a6d9d368"
             }
           },
-          "reason": "Resolve optional backend and download versions, runtime assets and the OS closure.",
+          "reason": "Select the arm64 feature combinations and capture the actual install or cache. Pin and review their optional APT and pip inputs, Waveshare source, fonts, OpenCanary, WebUI/Caddy, ntfy and portal viewer where selected.",
           "status": "blocked"
         },
         "gadget-pi-optional-armhf": {
           "architecture": "armhf",
           "disposition": "distribution",
           "evidence": {
+            "batch_review": {
+              "path": "batch-products.md",
+              "sha256": "7b37bc141481b67aac7771b8e4bb7f7c5a67647d4115ad1d2dee424a1c6c2217"
+            },
             "review": {
               "path": "evidence/platforms/README.md",
               "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
@@ -745,13 +865,17 @@
               "sha256": "fad2442aa92c25b5334c6afa26045630f6492a2caa90b47cd30204f9a6d9d368"
             }
           },
-          "reason": "Resolve optional backend and download versions, runtime assets and the OS closure.",
+          "reason": "Select the armhf feature combinations and capture the actual install or cache. Verify armhf optional/native availability, pin the selected backend, asset and download inputs, and meet their original-term obligations.",
           "status": "blocked"
         },
         "gadget-python-dev-ci": {
           "architecture": "linux-amd64",
           "disposition": "source-only",
           "evidence": {
+            "batch_review": {
+              "path": "batch-products.md",
+              "sha256": "7b37bc141481b67aac7771b8e4bb7f7c5a67647d4115ad1d2dee424a1c6c2217"
+            },
             "review": {
               "path": "evidence/platforms/README.md",
               "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
@@ -761,13 +885,17 @@
               "sha256": "fad2442aa92c25b5334c6afa26045630f6492a2caa90b47cd30204f9a6d9d368"
             }
           },
-          "reason": "Resolve test/build tools to an immutable environment and original notices.",
+          "reason": "Pin and finish exact wheel/native, build backend and toolchain provenance and notices for the observed test stack and hosted runner.",
           "status": "blocked"
         },
         "gadget-release-source": {
           "architecture": "all",
           "disposition": "distribution",
           "evidence": {
+            "batch_review": {
+              "path": "batch-products.md",
+              "sha256": "7b37bc141481b67aac7771b8e4bb7f7c5a67647d4115ad1d2dee424a1c6c2217"
+            },
             "published-archives": {
               "path": "evidence/tagged-archives.json",
               "sha256": "70a08e5c3614422a95181f4100ad559fe4ed1de0c9c2d9564c67fde037ad889c"
@@ -781,13 +909,17 @@
               "sha256": "fad2442aa92c25b5334c6afa26045630f6492a2caa90b47cd30204f9a6d9d368"
             }
           },
-          "reason": "Published tag archive bytes are inventoried. Substantiate inherited licenses before redistribution.",
+          "reason": "Resolve inherited rights and original font terms for both exact historical archives. The older archive also lacks a license member. Follow the owner's historical disposition where rights remain unavailable.",
           "status": "blocked"
         },
         "gadget-source": {
           "architecture": "all",
           "disposition": "source-only",
           "evidence": {
+            "batch_review": {
+              "path": "batch-products.md",
+              "sha256": "7b37bc141481b67aac7771b8e4bb7f7c5a67647d4115ad1d2dee424a1c6c2217"
+            },
             "review": {
               "path": "evidence/platforms/README.md",
               "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
@@ -797,7 +929,7 @@
               "sha256": "fad2442aa92c25b5334c6afa26045630f6492a2caa90b47cd30204f9a6d9d368"
             }
           },
-          "reason": "Substantiate rights to the original Zero snapshot and bundled third-party fonts.",
+          "reason": "Establish Zero-derived source and asset grants, or verify replacements and exclusion in a nominated forward tree. All 102 tracked inherited runtime and installer paths remain in the latest merge.",
           "status": "blocked"
         }
       }
@@ -810,6 +942,10 @@
           "architecture": "arm64",
           "disposition": "distribution",
           "evidence": {
+            "batch_review": {
+              "path": "batch-products.md",
+              "sha256": "7b37bc141481b67aac7771b8e4bb7f7c5a67647d4115ad1d2dee424a1c6c2217"
+            },
             "review": {
               "path": "evidence/planes/README.md",
               "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
@@ -819,13 +955,17 @@
               "sha256": "844a5a8b2e6c9f867ecc1dc81082b30d2496f6cbd57dc037d48ab7a9c2b873cb"
             }
           },
-          "reason": "Resolve OCI base, feed redistribution, selected data bundles and ARM availability.",
+          "reason": "Obtain the exact recipient OCI image with OS/base and native closure, and the selected signed feed bundle with input-to-output lineage, original terms and notices. Current arm64 CI supplies smoke inventories.",
           "status": "blocked"
         },
         "knowledge-pi-feeds-bundles-armhf": {
           "architecture": "armhf",
           "disposition": "distribution",
           "evidence": {
+            "batch_review": {
+              "path": "batch-products.md",
+              "sha256": "7b37bc141481b67aac7771b8e4bb7f7c5a67647d4115ad1d2dee424a1c6c2217"
+            },
             "review": {
               "path": "evidence/planes/README.md",
               "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
@@ -835,13 +975,17 @@
               "sha256": "844a5a8b2e6c9f867ecc1dc81082b30d2496f6cbd57dc037d48ab7a9c2b873cb"
             }
           },
-          "reason": "Resolve OCI base, feed redistribution, selected data bundles and ARM availability.",
+          "reason": "Resolve exact armhf base and native builds. The Python 3.11 wheel survey found compatible armv7l wheels for Pydantic Core only among the four observed native distributions. Verify the built recipient image and selected signed data lineage, terms and notices.",
           "status": "blocked"
         },
         "knowledge-python": {
           "architecture": "py3-any",
           "disposition": "distribution",
           "evidence": {
+            "batch_review": {
+              "path": "batch-products.md",
+              "sha256": "7b37bc141481b67aac7771b8e4bb7f7c5a67647d4115ad1d2dee424a1c6c2217"
+            },
             "review": {
               "path": "evidence/planes/README.md",
               "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
@@ -851,7 +995,7 @@
               "sha256": "844a5a8b2e6c9f867ecc1dc81082b30d2496f6cbd57dc037d48ab7a9c2b873cb"
             }
           },
-          "reason": "Verify optional and native dependencies and complete the fixed candidate notice review.",
+          "reason": "Nominate the recipient wheel or install set with its exact optional/native dependencies and verify delivered original notices. The observed Compose closure needs separate LibYAML 0.2.6 and libffi 3.4.6 notices if reused.",
           "status": "blocked"
         }
       }
@@ -924,6 +1068,10 @@
           "architecture": "linux-arm64-amd64",
           "disposition": "source-only",
           "evidence": {
+            "batch_review": {
+              "path": "batch-core.md",
+              "sha256": "a672735af587c830390ce6476cef0257c3839fceacd9e603cd18bf3748d18dff"
+            },
             "review": {
               "path": "evidence/planes/README.md",
               "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
@@ -933,7 +1081,7 @@
               "sha256": "dbbc95da180237d4c87484a52116b36872de467657457aa8a1ad36a50811c437"
             }
           },
-          "reason": "Resolve remaining historical standalone candidate and CI inputs.",
+          "reason": "The pinned main workflow has two successful source jobs and no uploaded package. The separately rebuilt IR wheel has verified embedded texts. Original VM wheel and acceptance manifest, guest and hosted input closure, and an exact reviewed standalone recipient delivery remain unresolved.",
           "status": "blocked"
         }
       }
@@ -946,6 +1094,10 @@
           "architecture": "arm64",
           "disposition": "source-only",
           "evidence": {
+            "batch_review": {
+              "path": "batch-core.md",
+              "sha256": "a672735af587c830390ce6476cef0257c3839fceacd9e603cd18bf3748d18dff"
+            },
             "review": {
               "path": "evidence/gateway/README.md",
               "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
@@ -955,13 +1107,17 @@
               "sha256": "374b74e002c32e0a9ab3e21c5dc17c17c1d5664188c653a7f947227260ce95ce"
             }
           },
-          "reason": "Resolve the real-process test image's OS, Python dependencies and builder obligations.",
+          "reason": "The retained CPython 3.12 run logs pass 513 plus 4 tests and the baseline OCI layers have a 467-package inventory. Resolve the exact test-installed wheels and native grants plus builder and assembled CI filesystem. The CPython 3.13 lab has separate evidence.",
           "status": "blocked"
         },
         "nexus-debian-live": {
           "architecture": "amd64",
           "disposition": "distribution",
           "evidence": {
+            "batch_review": {
+              "path": "batch-core.md",
+              "sha256": "a672735af587c830390ce6476cef0257c3839fceacd9e603cd18bf3748d18dff"
+            },
             "boot-installer-receipt": {
               "path": "evidence/gateway/debian-live-boot-installer-receipt.json.gz",
               "sha256": "eef588e633e25960da21dd3626a0401c9c4c8b4573daa03035cad45b1ba04c74"
@@ -999,13 +1155,17 @@
               "sha256": "32968373321f0f46546e9ac3469805ace04584ae03e82435b63df0d8c2be418c"
             }
           },
-          "reason": "Verify the remaining firmware grants and generated installer package correspondence, and record authorized source and notice delivery.",
+          "reason": "The audited Debian 13.8 ISO has verified boot artifacts and 175 real installer package versions. A separate ISO conveyance still needs generated-member correspondence, unresolved firmware grants including Intel ISH and the Broadcom WC121 text, and authorized source, notice and agreement delivery.",
           "status": "blocked"
         },
         "nexus-gateway-cp313": {
           "architecture": "amd64",
           "disposition": "distribution",
           "evidence": {
+            "batch_review": {
+              "path": "batch-core.md",
+              "sha256": "a672735af587c830390ce6476cef0257c3839fceacd9e603cd18bf3748d18dff"
+            },
             "review": {
               "path": "evidence/gateway/README.md",
               "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
@@ -1015,13 +1175,17 @@
               "sha256": "374b74e002c32e0a9ab3e21c5dc17c17c1d5664188c653a7f947227260ce95ce"
             }
           },
-          "reason": "Reconcile wheel/native libraries and paired notices with the actual signed candidate.",
+          "reason": "The nominated outer Nexus archive is unsigned and its embedded Edge manifest authenticates. Exact wheel read-back confirms the new Nexus runtime ELF and retained PyYAML and Pydantic Core ELFs. Complete build and native provenance, pair the required non-Edge notices with this exact delivery, and obtain the required release identity and profile review.",
           "status": "blocked"
         },
         "nexus-offline-cp313-arm64": {
           "architecture": "arm64",
           "disposition": "source-only",
           "evidence": {
+            "batch_review": {
+              "path": "batch-core.md",
+              "sha256": "a672735af587c830390ce6476cef0257c3839fceacd9e603cd18bf3748d18dff"
+            },
             "lab-package-replay": {
               "path": "evidence/gateway/nexus-offline-cp313-arm64.json",
               "sha256": "747f3c3774f0f8c4b83340f9f66fa74ca9b2eea0b107d558593e067c73c2f28a"
@@ -1035,13 +1199,17 @@
               "sha256": "374b74e002c32e0a9ab3e21c5dc17c17c1d5664188c653a7f947227260ce95ce"
             }
           },
-          "reason": "Native CPython 3.13 ARM64 software installation passed at merged Nexus #517. The full archive and Nexus runtime wheel are unavailable for independent byte inspection, and the OCI and native source and notice review remains open.",
+          "reason": "The protected-main software install confirms eleven manifest wheel records and ten independently held wheel files. Obtain the exact outer archive and native Nexus runtime wheel and audit both OCI environments and remaining native sources and notices for that lab profile.",
           "status": "blocked"
         },
         "nexus-tools-and-optional": {
           "architecture": "linux",
           "disposition": "source-only",
           "evidence": {
+            "batch_review": {
+              "path": "batch-core.md",
+              "sha256": "a672735af587c830390ce6476cef0257c3839fceacd9e603cd18bf3748d18dff"
+            },
             "review": {
               "path": "evidence/gateway/README.md",
               "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
@@ -1051,13 +1219,17 @@
               "sha256": "374b74e002c32e0a9ab3e21c5dc17c17c1d5664188c653a7f947227260ce95ce"
             }
           },
-          "reason": "Resolve opt-in tools, external inputs and candidate build environment per selected configuration.",
+          "reason": "The CF-20 Wi-Fi nomination verifies empty Knowledge and model slots and a separately conveyed Debian volume. The broader source-only profile needs immutable build inputs and resolved terms for each selected optional tool, rule feed, model, data source or other external input.",
           "status": "blocked"
         },
         "nexus-uefi-prereqs": {
           "architecture": "amd64",
           "disposition": "distribution",
           "evidence": {
+            "batch_review": {
+              "path": "batch-core.md",
+              "sha256": "a672735af587c830390ce6476cef0257c3839fceacd9e603cd18bf3748d18dff"
+            },
             "internal-recipient-receipt": {
               "path": "evidence/gateway/cf20-debian-internal-handoff.json",
               "sha256": "273cfcd1f278310451c94eae811424712dc5dac084163d68f72d86b5f395b0a1"
@@ -1083,13 +1255,17 @@
               "sha256": "0a41326d38173cff0e210c61926924473a6bef6eea1cd6077df249e09ecfe52a"
             }
           },
-          "reason": "Exact binary, sources and notices passed internal recipient read-back. Review package grants and verify authorized conveyance and access for the selected distribution.",
+          "reason": "Internal recipient read-back resolved all 248 package copyrights, 484 source files and six extra Built-Using files. The UEFI assembly has a draft nomination. Review applicable package grants and verify authorized recipient access if this exact volume is selected.",
           "status": "blocked"
         },
         "nexus-wifi-prereqs": {
           "architecture": "amd64",
           "disposition": "distribution",
           "evidence": {
+            "batch_review": {
+              "path": "batch-core.md",
+              "sha256": "a672735af587c830390ce6476cef0257c3839fceacd9e603cd18bf3748d18dff"
+            },
             "internal-recipient-receipt": {
               "path": "evidence/gateway/cf20-debian-internal-handoff.json",
               "sha256": "273cfcd1f278310451c94eae811424712dc5dac084163d68f72d86b5f395b0a1"
@@ -1115,7 +1291,7 @@
               "sha256": "92f437d84d8652d05cc1cdc9a6817610691a2c7d3fc5d417db4961cc1cbb53be"
             }
           },
-          "reason": "Exact binary, sources and notices passed internal recipient read-back. Review package grants and verify authorized conveyance and access for the selected distribution.",
+          "reason": "The selected Wi-Fi volume matches the nomination and internal read-back resolved all 257 package copyrights, 504 source files and six extra Built-Using files. Review the original package grants and confirm that actual release recipients can obtain the exact binary, corresponding sources and notices by the authorized conveyance method.",
           "status": "blocked"
         }
       }
@@ -1128,6 +1304,10 @@
           "architecture": "all",
           "disposition": "distribution",
           "evidence": {
+            "batch_review": {
+              "path": "batch-history.md",
+              "sha256": "8ca738d7795271268ece6687ec48ed8365609cb51fa039cfa5ce3b9d744de00e"
+            },
             "published-archives": {
               "path": "evidence/tagged-archives.json",
               "sha256": "70a08e5c3614422a95181f4100ad559fe4ed1de0c9c2d9564c67fde037ad889c"
@@ -1141,13 +1321,17 @@
               "sha256": "cdd4e2bc7dcf4154f5f739f4cf97d6bd71053c1662f2d1c89e9bd81d61dee243"
             }
           },
-          "reason": "Published archive hashes were checked. Resolve asset origins and any missing notices at each distributed revision.",
+          "reason": "All nine historical public source TARs match their Git trees and contain the original MIT text. Eight also contain Tamanegi and each retains historical artwork. The original rights search is closed and these archives are retired from new First Light delivery. Existing public archive rights remain unresolved.",
           "status": "blocked"
         },
         "pi-archive-source": {
           "architecture": "all",
           "disposition": "source-only",
           "evidence": {
+            "batch_review": {
+              "path": "batch-history.md",
+              "sha256": "8ca738d7795271268ece6687ec48ed8365609cb51fa039cfa5ce3b9d744de00e"
+            },
             "review": {
               "path": "evidence/platforms/README.md",
               "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
@@ -1157,7 +1341,7 @@
               "sha256": "cdd4e2bc7dcf4154f5f739f4cf97d6bd71053c1662f2d1c89e9bd81d61dee243"
             }
           },
-          "reason": "Establish grant for bundled Tamanegi font and historical external content.",
+          "reason": "The archived Pi source carries MIT for the project and retains the Tamanegi font and historical artwork with unresolved rights. The original records search is closed. Omit those bytes from future deliveries and retain the EOL tree as historical evidence.",
           "status": "blocked"
         },
         "pi-retired-runtime": {
@@ -1190,6 +1374,10 @@
           "architecture": "all",
           "disposition": "source-only",
           "evidence": {
+            "batch_review": {
+              "path": "batch-history.md",
+              "sha256": "8ca738d7795271268ece6687ec48ed8365609cb51fa039cfa5ce3b9d744de00e"
+            },
             "review": {
               "path": "evidence/platforms/README.md",
               "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
@@ -1199,7 +1387,7 @@
               "sha256": "44897936a63406f3692b659dac5cfafe785d42ee9004ee6987752ae7284fb104"
             }
           },
-          "reason": "Original tree contains no project license. Verify rights holder and third-party asset origins.",
+          "reason": "The public archive matches all 186 Git files and lacks a project license or named notice. The original records search is closed and this tree is historical only. Rights remain unresolved for the archive and any surviving files require a successor-specific replacement or rights record.",
           "status": "blocked"
         }
       }

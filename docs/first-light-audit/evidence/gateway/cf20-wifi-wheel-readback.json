@@ -1,0 +1,234 @@
+{
+  "nexus_archive": {
+    "sha256": "59659ad4666ec9604cc186554d10b84ff655d55f58203f8609fefd65b76a280e",
+    "size": 6893669
+  },
+  "nexus_source_commit": "a4f2249726a81d4ca9ab5e38e418c1b95748c026",
+  "nexus_source_license": {
+    "sha256": "7d7632c025bdddd85c7d81bfadfaf5aa35dcb7a5a9cebae905cc85be98845d80",
+    "size": 1082
+  },
+  "scope": "Nominated CF-20 Wi-Fi bundle wheel/RECORD/notice/native read-back",
+  "wheels": {
+    "annotated-types": {
+      "license_members": {
+        "annotated_types-0.8.0.dist-info/licenses/LICENSE": {
+          "sha256": "fe1049884b1a0d9342901e88e07f32925d24b3121d9972b6a6805fb9824b095d",
+          "size": 1083
+        }
+      },
+      "matches_audited_consumer_wheel": true,
+      "metadata_license_expression": "MIT",
+      "native_members": {},
+      "path": "wheels/annotated_types-0.8.0-py3-none-any.whl",
+      "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+      "size": 13427,
+      "verified_record_members": 7,
+      "version": "0.8.0"
+    },
+    "azazel-fabric": {
+      "license_members": {
+        "azazel_fabric-0.10.0.dist-info/licenses/LICENSE": {
+          "sha256": "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b",
+          "size": 1083
+        }
+      },
+      "matches_audited_consumer_wheel": true,
+      "metadata_license_expression": null,
+      "native_members": {},
+      "path": "wheels/azazel_fabric-0.10.0-py3-none-any.whl",
+      "sha256": "b22356fd672cd60471606d3a7b73ccdba99091e680fedd854381a29d76e21424",
+      "size": 174346,
+      "verified_record_members": 77,
+      "version": "0.10.0"
+    },
+    "azazel-mio": {
+      "license_members": {
+        "azazel_mio-0.1.0.dev20261108+gitguidance8.dist-info/licenses/LICENSE": {
+          "sha256": "d062326d342dbd0c8b87adade05a1b0c79426acf25e853bbfaa72d872de6b369",
+          "size": 1081
+        },
+        "azazel_mio-0.1.0.dev20261108+gitguidance8.dist-info/licenses/LICENSES/edge-tactical-scorer-MIT.txt": {
+          "sha256": "9353c0b60ebfa3474c0ddc908eaf16fd980d00f5e77d87e58758884c3297e505",
+          "size": 1287
+        }
+      },
+      "matches_audited_consumer_wheel": true,
+      "metadata_license_expression": "MIT",
+      "native_members": {},
+      "path": "wheels/azazel_mio-0.1.0.dev20261108+gitguidance8-py3-none-any.whl",
+      "sha256": "9268474f1504d709b489fc3bd697ca62f7d867da7f1cd5bb586459272ff47188",
+      "size": 184674,
+      "verified_record_members": 40,
+      "version": "0.1.0.dev20261108+gitguidance8"
+    },
+    "azazel-nexus": {
+      "license_members": {
+        "azazel_nexus-0.0.1.dev0.dist-info/licenses/LICENSE": {
+          "sha256": "7d7632c025bdddd85c7d81bfadfaf5aa35dcb7a5a9cebae905cc85be98845d80",
+          "size": 1082
+        }
+      },
+      "metadata_license_expression": null,
+      "native_members": {},
+      "path": "wheels/azazel_nexus-0.0.1.dev0-py3-none-any.whl",
+      "sha256": "c8a0cd78f2c457b309a6695f7f40687979850b79a4db6211343ffd4bc95ee946",
+      "size": 628481,
+      "verified_record_members": 139,
+      "version": "0.0.1.dev0"
+    },
+    "azazel-nexus-runtime": {
+      "license_members": {},
+      "metadata_license_expression": null,
+      "native_members": {
+        "azazel_nexus_runtime/_bootstrap_deadline.cpython-313-x86_64-linux-gnu.so": {
+          "compiler_comment": [
+            "GCC: (Debian 14.2.0-19) 14.2.0"
+          ],
+          "machine": "Advanced Micro Devices X86-64",
+          "matches_historical_native_member": false,
+          "needed": [
+            "libc.so.6"
+          ],
+          "sha256": "7c6241e38e82f42b8a5093c6b56230f76e5fef0d834897ec4fcdcf0a4cff2bbb",
+          "size": 32072
+        }
+      },
+      "path": "wheels/azazel_nexus_runtime-0.0.1.dev0-cp313-cp313-linux_x86_64.whl",
+      "sha256": "e818a95c0927c57376456b7725f7161343b149458f32bf27e2e7826e00d00972",
+      "size": 597410,
+      "verified_record_members": 143,
+      "version": "0.0.1.dev0"
+    },
+    "dbus-next": {
+      "license_members": {
+        "dbus_next-0.2.3.dist-info/LICENSE": {
+          "sha256": "c454ab6b8e0653a8eab828a8cbaaa368a1bbfba982178bb18b6177e311eae4cc",
+          "size": 1055
+        }
+      },
+      "metadata_license_expression": null,
+      "native_members": {},
+      "path": "wheels/dbus_next-0.2.3-py3-none-any.whl",
+      "sha256": "58948f9aff9db08316734c0be2a120f6dc502124d9642f55e90ac82ffb16a18b",
+      "size": 57885,
+      "verified_record_members": 30,
+      "version": "0.2.3"
+    },
+    "pydantic": {
+      "license_members": {
+        "pydantic-2.13.5.dist-info/licenses/LICENSE": {
+          "sha256": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3",
+          "size": 1129
+        }
+      },
+      "matches_audited_consumer_wheel": true,
+      "metadata_license_expression": "MIT",
+      "native_members": {},
+      "path": "wheels/pydantic-2.13.5-py3-none-any.whl",
+      "sha256": "346a034f080da3755d8e9cb5e00e8b07de1d39e4f6e2c87d8ab7cafa0b269a73",
+      "size": 472589,
+      "verified_record_members": 111,
+      "version": "2.13.5"
+    },
+    "pydantic-core": {
+      "license_members": {
+        "pydantic_core-2.46.5.dist-info/licenses/LICENSE": {
+          "sha256": "2afdd30d54b4d62b6f488a6bcc1546e84ec5061f13f4209c03d012348783795a",
+          "size": 1080
+        }
+      },
+      "matches_audited_consumer_wheel": true,
+      "metadata_license_expression": "MIT",
+      "native_members": {
+        "pydantic_core/_pydantic_core.cpython-313-x86_64-linux-gnu.so": {
+          "compiler_comment": [
+            "GCC: (GNU) 10.2.1 20210130 (Red Hat 10.2.1-11)",
+            "Linker: LLD 22.1.8 (/checkout/src/llvm-project/llvm 52ed14fcd56afc30f9cccd8ca8ce237c2eef7e04)",
+            "rustc version 1.98.0 (88d9e12ae 2026-08-18)",
+            "GCC: (GNU) 4.8.5 20150623 (Red Hat 4.8.5-44)"
+          ],
+          "machine": "Advanced Micro Devices X86-64",
+          "matches_historical_native_member": true,
+          "needed": [
+            "libgcc_s.so.1",
+            "librt.so.1",
+            "libpthread.so.0",
+            "libdl.so.2",
+            "libc.so.6",
+            "ld-linux-x86-64.so.2"
+          ],
+          "sha256": "c63bccc94fa837683c2bc9f006f3dbe87f0252893135e055e12b7bf8213228ad",
+          "size": 4692808
+        }
+      },
+      "path": "wheels/pydantic_core-2.46.5-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "sha256": "6f7b393a8b3da82f5c1fc0751e6d01ac6c55b93c18226a60bdfba4a724efafd1",
+      "size": 2066633,
+      "verified_record_members": 10,
+      "version": "2.46.5"
+    },
+    "pyyaml": {
+      "license_members": {
+        "pyyaml-6.0.3.dist-info/licenses/LICENSE": {
+          "sha256": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4",
+          "size": 1101
+        }
+      },
+      "metadata_license_expression": null,
+      "native_members": {
+        "yaml/_yaml.cpython-313-x86_64-linux-gnu.so": {
+          "compiler_comment": [
+            "GCC: (GNU) 14.2.1 20250110 (Red Hat 14.2.1-7)",
+            "GCC: (GNU) 10.2.1 20210130 (Red Hat 10.2.1-11)"
+          ],
+          "machine": "Advanced Micro Devices X86-64",
+          "matches_historical_native_member": true,
+          "needed": [
+            "libpthread.so.0",
+            "libc.so.6"
+          ],
+          "sha256": "3f91601d7da50f3d1521e807f04820be198ccaedc2a89094d69031cf8928d8af",
+          "size": 2653048
+        }
+      },
+      "path": "wheels/pyyaml-6.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "sha256": "0f29edc409a6392443abf94b9cf89ce99889a1dd5376d94316ae5145dfedd5d6",
+      "size": 801626,
+      "verified_record_members": 24,
+      "version": "6.0.3"
+    },
+    "typing-extensions": {
+      "license_members": {
+        "typing_extensions-4.16.0.dist-info/licenses/LICENSE": {
+          "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+          "size": 13936
+        }
+      },
+      "matches_audited_consumer_wheel": true,
+      "metadata_license_expression": "PSF-2.0",
+      "native_members": {},
+      "path": "wheels/typing_extensions-4.16.0-py3-none-any.whl",
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+      "size": 45571,
+      "verified_record_members": 5,
+      "version": "4.16.0"
+    },
+    "typing-inspection": {
+      "license_members": {
+        "typing_inspection-0.4.4.dist-info/licenses/LICENSE": {
+          "sha256": "804b59b25f2c31bd278f9202a19ae49a3945aa2664387e2d0a128c7cacc61ec3",
+          "size": 1090
+        }
+      },
+      "matches_audited_consumer_wheel": true,
+      "metadata_license_expression": "MIT",
+      "native_members": {},
+      "path": "wheels/typing_inspection-0.4.4-py3-none-any.whl",
+      "sha256": "65b8397ba37ccbce054456aaccddfc91e6e3083c92824df348d96ca832f3f147",
+      "size": 14750,
+      "verified_record_members": 9,
+      "version": "0.4.4"
+    }
+  }
+}

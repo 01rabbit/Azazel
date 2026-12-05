@@ -1,7 +1,8 @@
-"""Verify the forward illustrations in a Git or Pages TAR stream."""
+"""Verify forward platform assets and credits in a TAR stream."""
 
 import argparse
 import hashlib
+import re
 import sys
 import tarfile
 
@@ -18,12 +19,40 @@ ILLUSTRATIONS = {
     "initiative-through-response.svg": "a47e23dbabfc90e06f0cce9b5a0c5f00cb6deb85234ad2cb97e67bd562b3d469",
 }
 
+NORMALIZE_NOTICE = "assets/licenses/normalize-css-mit.txt"
+NORMALIZE_SHA256 = "89a9a9ace8be9e79bdc962823479bf980e4a14777ebe51b37e669f658e6f25ef"
+PHOTO_CREDITS = (
+    (b"Wroclaw University Library digitizing rare archival texts",
+     b"https://www.flickr.com/photos/97810305@N08/9401451269"),
+    (b"j_cadmus", b"https://www.flickr.com/photos/97810305@N08"),
+    (b"CC BY 2.0", b"https://creativecommons.org/licenses/by/2.0/"),
+)
+
 
 def verify(archive, prefix):
     expected = {f"{prefix}assets/diagrams/{name}": digest for name, digest in ILLUSTRATIONS.items()}
+    expected[f"{prefix}{NORMALIZE_NOTICE}"] = NORMALIZE_SHA256
+    credits = f"{prefix}about/credits.md" if prefix else "about/credits.html"
+    if prefix:
+        notice_link = rb"\]\(\.\./" + re.escape(NORMALIZE_NOTICE.encode()) + rb"\)"
+    else:
+        notice_link = rb'href="(?:\.\./|/Azazel/|/)' + re.escape(NORMALIZE_NOTICE.encode()) + rb'"'
     seen = set()
     for member in archive:
         path = member.name.removeprefix("./")
+        if path == credits:
+            if not member.isfile() or path in seen:
+                raise ValueError(f"{path}: expected one regular member")
+            with archive.extractfile(member) as data:
+                content = re.sub(rb"<!--.*?(?:-->|$)", b"", data.read(), flags=re.DOTALL)
+            if not re.search(notice_link, content):
+                raise ValueError(f"{path}: missing normalize.css license link")
+            for label, url in PHOTO_CREDITS:
+                link = b"[%s](%s)" % (label, url) if prefix else b'<a href="%s">%s</a>' % (url, label)
+                if link not in content:
+                    raise ValueError(f"{path}: missing theme photo credit for {label.decode()}")
+            seen.add(path)
+            continue
         if path in expected:
             if path in seen or not member.isfile():
                 raise ValueError(f"{path}: expected one regular member")
@@ -35,9 +64,9 @@ def verify(archive, prefix):
         if digest == RETIRED.get(member.size):
             raise ValueError(f"{path}: retired illustration bytes in archive")
         if path in expected and digest != expected[path]:
-            raise ValueError(f"{path}: incorrect illustration digest")
-    if missing := expected.keys() - seen:
-        raise ValueError(f"Missing illustrations: {', '.join(sorted(missing))}")
+            raise ValueError(f"{path}: incorrect asset digest")
+    if missing := (expected.keys() | {credits}) - seen:
+        raise ValueError(f"Missing expected files: {', '.join(sorted(missing))}")
 
 
 def main():

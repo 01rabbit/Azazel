@@ -1,0 +1,104 @@
+{
+  "edge_revision": "01bd24e6a64287efe76e2fe10723243efd422e65",
+  "elf_objects": {
+    "azazel-edge-core": {
+      "interpreter": "/lib64/ld-linux-x86-64.so.2",
+      "needed": [
+        "ld-linux-x86-64.so.2",
+        "libc.so.6",
+        "libgcc_s.so.1"
+      ],
+      "sha256": "f43c861ab6a226f8277cbb5142ab5d6a4d4eaf78ba35e57dba51257c2fd0d833",
+      "version_needs": {
+        "ld-linux-x86-64.so.2": [
+          "GLIBC_2.3"
+        ],
+        "libc.so.6": [
+          "GLIBC_2.14",
+          "GLIBC_2.15",
+          "GLIBC_2.16",
+          "GLIBC_2.17",
+          "GLIBC_2.18",
+          "GLIBC_2.2.5",
+          "GLIBC_2.25",
+          "GLIBC_2.28",
+          "GLIBC_2.29",
+          "GLIBC_2.3",
+          "GLIBC_2.3.4",
+          "GLIBC_2.30",
+          "GLIBC_2.32",
+          "GLIBC_2.33",
+          "GLIBC_2.34",
+          "GLIBC_2.39",
+          "GLIBC_2.9"
+        ],
+        "libgcc_s.so.1": [
+          "GCC_3.0",
+          "GCC_3.3",
+          "GCC_4.2.0"
+        ]
+      }
+    },
+    "ld-linux-x86-64.so.2": {
+      "interpreter": null,
+      "needed": [],
+      "sha256": "8642358c60bdf4579911381070c69cc7b1a447809b73d483ce799c4421609d21",
+      "version_needs": {}
+    },
+    "libc.so.6": {
+      "interpreter": "/lib64/ld-linux-x86-64.so.2",
+      "needed": [
+        "ld-linux-x86-64.so.2"
+      ],
+      "sha256": "cc7377e8816cefadbb4ee083f5387f67a4a883d90bc273160842a6ac075af662",
+      "version_needs": {
+        "ld-linux-x86-64.so.2": [
+          "GLIBC_2.2.5",
+          "GLIBC_2.3",
+          "GLIBC_2.35",
+          "GLIBC_PRIVATE"
+        ]
+      }
+    },
+    "libgcc_s.so.1": {
+      "interpreter": null,
+      "needed": [
+        "ld-linux-x86-64.so.2",
+        "libc.so.6"
+      ],
+      "sha256": "30c61ab012a4241bed033725a09b61f5fdd3bb7df95ee852d0b096520524c7af",
+      "version_needs": {
+        "ld-linux-x86-64.so.2": [
+          "GLIBC_2.3"
+        ],
+        "libc.so.6": [
+          "GLIBC_2.14",
+          "GLIBC_2.2.5",
+          "GLIBC_2.3.2",
+          "GLIBC_2.34",
+          "GLIBC_2.35"
+        ]
+      }
+    }
+  },
+  "nexus_revision": "a4f2249726a81d4ca9ab5e38e418c1b95748c026",
+  "providers": {
+    "ld-linux-x86-64.so.2": {
+      "deb_member": "repo/pool/main/g/glibc/libc6_2.41-12+deb13u5_amd64.deb",
+      "deb_sha256": "b59b0625cd1a791375d40dab23a4d5d3d0641e3d0a773501becdc3725b7f99cf",
+      "path": "./usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2"
+    },
+    "libc.so.6": {
+      "deb_member": "repo/pool/main/g/glibc/libc6_2.41-12+deb13u5_amd64.deb",
+      "deb_sha256": "b59b0625cd1a791375d40dab23a4d5d3d0641e3d0a773501becdc3725b7f99cf",
+      "path": "./usr/lib/x86_64-linux-gnu/libc.so.6"
+    },
+    "libgcc_s.so.1": {
+      "deb_member": "repo/pool/main/g/gcc-14/libgcc-s1_14.2.0-19_amd64.deb",
+      "deb_sha256": "3c71917b490d1a17aed43196a2787a256ecf060526cdb20216a74bedc061b150",
+      "path": "./usr/lib/x86_64-linux-gnu/libgcc_s.so.1"
+    }
+  },
+  "volume_sha256": "750609bea877031f05edc7f91bdff6200f5c95bccd248ce26188ad14dcf6b65b",
+  "wrapper_sha256": "8c965735eceb1631a9097af9bd8344e05a8e338e3347b46ef961cd5b52be00eb"
+}
