@@ -584,6 +584,10 @@
               "path": "evidence/gateway/cf20-edge-native-terms.md",
               "sha256": "160c57e10df64ac37c4847e6df68c41b81eed580d84be3fcef6afb62df60b8a7"
             },
+            "owner_recipient": {
+              "path": "evidence/gateway/cf20-owner-mac-receipt.json",
+              "sha256": "e8eef1dfa5633eb70e0f04e11acf492a36cc9c157ca2276f9c7cbfc3ffa42afe"
+            },
             "review": {
               "path": "evidence/gateway/README.md",
               "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
@@ -593,7 +597,7 @@
               "sha256": "2d637c64bbc01ac500cc84696e1f2ddfbb3e8fff7b6a2ae8193b2104f104de3a"
             }
           },
-          "reason": "The selected 01bd24e6 Edge slot authenticates under the approved issuer and its separately pinned wrapper covers all 49 notices. Complete the selected release's native licensing and recipient obligations and obtain an independent profile review tied to that exact source and delivery.",
+          "reason": "The owner verified receipt of the exact Edge wrapper, notices and native-provider source ZIP on their Mac. Complete the remaining native license and installed LGPL conditions and obtain independent profile acceptance tied to the selected source and delivery.",
           "status": "blocked"
         },
         "edge-core-arm64": {
