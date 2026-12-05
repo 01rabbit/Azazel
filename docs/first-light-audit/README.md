@@ -9,6 +9,7 @@ permalink: /first-light-audit/
 
 | Review | Evidence and outstanding work |
 | --- | --- |
+| Nominated CF-20 Wi-Fi tool review | [Issue requirements, actual packages, tested behavior and remaining decisions](cf20-wifi-adoption.md) |
 | Gateway and installation media | Actual Nexus amd64 bundle, nested Edge executable, wheel files, Debian prerequisites, Debian Live media, and arm64 test base. Record source fulfillment, native library closure, final issuer and exact artifact delivery before release. [Gateway audit](https://github.com/01rabbit/Azazel/tree/main/docs/first-light-audit/evidence/gateway) |
 | Fabric, Knowledge, MIO and Deception | Consumer and locally built wheels, native dependencies, Knowledge data rights, and both architectures of the published Deception reference image. Package-level license metadata requires reconciliation with original terms. [Plane audits](https://github.com/01rabbit/Azazel/tree/main/docs/first-light-audit/evidence/planes) |
 | Azazel, Boot, Gadget, Pi and Zero | Source origins, published artifacts and explicit exclusions. Inherited historical assets remain relevant in current products. [Platform audits](https://github.com/01rabbit/Azazel/tree/main/docs/first-light-audit/evidence/platforms) · [Exact Stardos origin and deployed notices](stardos-and-notice-delivery.md) |
