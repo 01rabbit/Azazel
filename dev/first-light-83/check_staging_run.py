@@ -1,9 +1,10 @@
 """Verify the requested Actions artifact belongs to the reviewed staging run."""
 
 import re
+import subprocess
 import sys
 
-from release_review import BASE, REPOSITORY, SHA, github, require
+from release_review import BASE, REPOSITORY, SHA, ReviewRefused, github, require
 
 
 def validate(run_id, artifact_id, commit, api=github):
@@ -20,6 +21,17 @@ def validate(run_id, artifact_id, commit, api=github):
         and run["status"] == "completed" and run["conclusion"] == "success",
         "a successful staging dispatch on the reviewed main commit is required",
     )
+    require(run["run_attempt"] == 1, "a fresh staging dispatch is required")
+    jobs = api(f"{BASE}/actions/runs/{run_id}/attempts/1/jobs")["jobs"]
+    require(
+        any(
+            job["name"] == "stage" and job["conclusion"] == "success"
+            and any(step["name"] == "Publish the verified delivery" and step["conclusion"] == "success"
+                    for step in job["steps"])
+            for job in jobs
+        ),
+        "staging dispatch did not publish a verified delivery",
+    )
     artifact = api(f"{BASE}/actions/artifacts/{artifact_id}")
     require(
         artifact["id"] == int(artifact_id) and artifact["expired"] is False
@@ -29,5 +41,17 @@ def validate(run_id, artifact_id, commit, api=github):
     )
 
 
+def main(args):
+    try:
+        validate(*args)
+    except ReviewRefused as error:
+        print(f"Delivery selection refused: {error}", file=sys.stderr)
+        return 1
+    except (KeyError, TypeError, ValueError, OSError, subprocess.SubprocessError):
+        print("Delivery selection refused: GitHub staging evidence unavailable or malformed", file=sys.stderr)
+        return 1
+    return 0
+
+
 if __name__ == "__main__":
-    validate(*sys.argv[1:])
+    sys.exit(main(sys.argv[1:]))

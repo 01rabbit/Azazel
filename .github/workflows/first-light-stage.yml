@@ -4,7 +4,10 @@ on:
   pull_request:
     paths:
       - .github/workflows/first-light-stage.yml
+      - dev/first-light-83/check_staging_run.py
       - dev/first-light-83/rebuild-staged-mio.sh
+      - dev/first-light-83/release_review.py
+      - dev/first-light-83/test_check_staging_run.py
   workflow_dispatch:
     inputs:
       review_pr:
@@ -47,6 +50,22 @@ jobs:
           persist-credentials: false
       - name: Rebuild and verify the complete staged inventory
         run: PATH=/usr/bin:/bin bash dev/first-light-83/rebuild-staged-mio.sh "$GITHUB_WORKSPACE/nexus-builder" "$RUNNER_TEMP/delivery"
+      - name: Require separate publication authorization for this main tip
+        if: github.event_name == 'workflow_dispatch' && inputs.publish
+        shell: bash
+        run: |
+          if [[ "$GITHUB_RUN_ATTEMPT" != "1" || "$AUTHORIZED_COMMIT" != "$GITHUB_SHA" ]]; then
+            echo "Publication requires a new dispatch and separate authorization for this exact commit."
+            exit 1
+          fi
+          main_sha=$(gh api "repos/$GITHUB_REPOSITORY/branches/main" --jq '.commit.sha')
+          if [[ "$main_sha" != "$GITHUB_SHA" ]]; then
+            echo "Publication requires the current protected main tip."
+            exit 1
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AUTHORIZED_COMMIT: ${{ vars.FIRST_LIGHT_PUBLICATION_COMMIT }}
       - name: Publish the verified delivery
         id: publish
         if: github.event_name == 'workflow_dispatch' && inputs.publish
