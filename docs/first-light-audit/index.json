@@ -3,32 +3,44 @@
     "DFIR-IRIS": {
       "decision": "pending",
       "evidence": {
+        "candidate_review": {
+          "path": "cf20-wifi-adoption.md",
+          "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
+        },
         "review": {
           "path": "adoption.md",
           "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
         }
       },
-      "reason": "See the candidate-specific recommendation and remaining design decision in adoption.md."
+      "reason": "The shipped MIO wheel passes local case and reporting tests; decide whether additional case interchange is required."
     },
     "Falco": {
       "decision": "pending",
       "evidence": {
+        "candidate_review": {
+          "path": "cf20-wifi-adoption.md",
+          "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
+        },
         "review": {
           "path": "adoption.md",
           "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
         }
       },
-      "reason": "See the candidate-specific recommendation and remaining design decision in adoption.md."
+      "reason": "Decide whether an uncovered isolation anomaly requires a new increment; physical withdrawal timing belongs to Deception."
     },
     "OpenCTI": {
       "decision": "pending",
       "evidence": {
+        "candidate_review": {
+          "path": "cf20-wifi-adoption.md",
+          "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
+        },
         "review": {
           "path": "adoption.md",
           "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
         }
       },
-      "reason": "See the candidate-specific recommendation and remaining design decision in adoption.md."
+      "reason": "Decide whether additional STIX mappings, markings or relationships are required in the owning product."
     },
     "Oxylabs": {
       "decision": "rejected",
@@ -47,62 +59,86 @@
     "Sigma": {
       "decision": "pending",
       "evidence": {
+        "candidate_review": {
+          "path": "cf20-wifi-adoption.md",
+          "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
+        },
         "review": {
           "path": "adoption.md",
           "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
         }
       },
-      "reason": "See the candidate-specific recommendation and remaining design decision in adoption.md."
+      "reason": "Decide the necessary first-party rule fields and operators beyond the existing matcher and reference ingestion."
     },
     "Suricata": {
       "decision": "pending",
       "evidence": {
+        "candidate_review": {
+          "path": "cf20-wifi-adoption.md",
+          "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
+        },
         "review": {
           "path": "adoption.md",
           "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
         }
       },
-      "reason": "See the candidate-specific recommendation and remaining design decision in adoption.md."
+      "reason": "The nominated Debian volume contains the existing IDS; decide whether to require any additional session projection for this stage."
     },
     "Velociraptor": {
       "decision": "pending",
       "evidence": {
+        "candidate_review": {
+          "path": "cf20-wifi-adoption.md",
+          "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
+        },
         "review": {
           "path": "adoption.md",
           "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
         }
       },
-      "reason": "See the candidate-specific recommendation and remaining design decision in adoption.md."
+      "reason": "Decide whether external producer or tenant-aware evidence ingress is required beyond the tested local import."
     },
     "Wazuh": {
       "decision": "pending",
       "evidence": {
+        "candidate_review": {
+          "path": "cf20-wifi-adoption.md",
+          "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
+        },
         "review": {
           "path": "adoption.md",
           "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
         }
       },
-      "reason": "See the candidate-specific recommendation and remaining design decision in adoption.md."
+      "reason": "Decide whether a SOC read-model or endpoint-ingress delta belongs in this delivery."
     },
     "YARA-X": {
       "decision": "pending",
       "evidence": {
+        "candidate_review": {
+          "path": "cf20-wifi-adoption.md",
+          "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
+        },
         "review": {
           "path": "adoption.md",
           "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
         }
       },
-      "reason": "See the candidate-specific recommendation and remaining design decision in adoption.md."
+      "reason": "The library remains on hold; confirm exclusion for this candidate or select a version and complete dependency, performance and distribution review."
     },
     "Zeek": {
       "decision": "pending",
       "evidence": {
+        "candidate_review": {
+          "path": "cf20-wifi-adoption.md",
+          "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
+        },
         "review": {
           "path": "adoption.md",
           "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
         }
       },
-      "reason": "See the candidate-specific recommendation and remaining design decision in adoption.md."
+      "reason": "Decide whether an additional session field requires a new feed before First Light; the replay adapter has no live producer."
     }
   },
   "repositories": {

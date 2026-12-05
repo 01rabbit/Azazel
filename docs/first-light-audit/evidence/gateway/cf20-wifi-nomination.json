@@ -1,0 +1,29 @@
+{
+  "debian_profile": "debian-wifi-amd64",
+  "edge_revision": "01bd24e6a64287efe76e2fe10723243efd422e65",
+  "files": {
+    "debian": {
+      "name": "gateway-prereqs-debian13-amd64-wifi.tar",
+      "sha256": "750609bea877031f05edc7f91bdff6200f5c95bccd248ce26188ad14dcf6b65b"
+    },
+    "debian_receipt": {
+      "name": "debian-wifi-amd64-recipient.json",
+      "sha256": "2f305e8a8dbe4678b891c40c43c652a4fe3199acb5e9452ea4e365429d4cb43b"
+    },
+    "edge_notices": {
+      "name": "azazel-edge-core-0.2.0-x86_64.release.tar.gz",
+      "sha256": "8c965735eceb1631a9097af9bd8344e05a8e338e3347b46ef961cd5b52be00eb"
+    },
+    "nexus": {
+      "name": "nexus-a4f2249-qa-signed-edge.tar.gz",
+      "sha256": "59659ad4666ec9604cc186554d10b84ff655d55f58203f8609fefd65b76a280e"
+    }
+  },
+  "nexus_revision": "a4f2249726a81d4ca9ab5e38e418c1b95748c026",
+  "nexus_wheels": {
+    "azazel-nexus": "c8a0cd78f2c457b309a6695f7f40687979850b79a4db6211343ffd4bc95ee946",
+    "azazel-nexus-runtime": "e818a95c0927c57376456b7725f7161343b149458f32bf27e2e7826e00d00972"
+  },
+  "schema": "azazel-nexus/cf20-forward-delivery/v1",
+  "target": "debian-13-x86_64-cp313"
+}
