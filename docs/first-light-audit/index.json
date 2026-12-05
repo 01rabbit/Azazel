@@ -914,16 +914,20 @@
           "architecture": "arm64",
           "disposition": "source-only",
           "evidence": {
+            "lab-package-replay": {
+              "path": "evidence/gateway/nexus-offline-cp313-arm64.json",
+              "sha256": "747f3c3774f0f8c4b83340f9f66fa74ca9b2eea0b107d558593e067c73c2f28a"
+            },
             "review": {
-              "path": "evidence/gateway/README.md",
-              "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
+              "path": "evidence/gateway/nexus-offline-cp313-arm64.md",
+              "sha256": "cd29417273994b1e594f2f2ff3eefe1e4a17bb5b2c7a7adb6aadb22448ead80c"
             },
             "source": {
               "path": "evidence/source/Azazel-Nexus.spdx.json.gz",
               "sha256": "374b74e002c32e0a9ab3e21c5dc17c17c1d5664188c653a7f947227260ce95ce"
             }
           },
-          "reason": "Resolve artifact bytes for the architecture-specific offline lock; test logs identify a different profile.",
+          "reason": "Native CPython 3.13 ARM64 software installation passed at merged Nexus #517. The full archive and Nexus runtime wheel are unavailable for independent byte inspection, and the OCI and native source and notice review remains open.",
           "status": "blocked"
         },
         "nexus-tools-and-optional": {
