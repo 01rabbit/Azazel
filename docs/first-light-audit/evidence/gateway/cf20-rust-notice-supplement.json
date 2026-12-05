@@ -4,7 +4,7 @@
   "sha256": "6767c6dabf7e2fbd62d21fa3b9e23bc0cc6faa4db06abdadab9073cc6849be06",
   "edge_source": "01bd24e6a64287efe76e2fe10723243efd422e65",
   "original_owner_zip": "dcdaa48f85b8c7e826d4ea17e748c970e9d4d7b21fba4a382922ba5882996fa3",
-  "state": "prepared; recipient read-back pending",
+  "state": "owner confirmed receipt on Mac",
   "member_sha256": {
     "README.md": "7e2f16c2bd4b836ef19487928dafb64a16a40c1dcd4dd2f882b33ea986951a5d",
     "attributions/libyaml-translated-original-MIT.txt": "c40112449f254b9753045925248313e9270efa36d226b22d82d4cc6c43c57f29",
@@ -44,5 +44,11 @@
     "rust-original/LICENSE-MIT": "b71bd43a069ca0641a9ecfe585ca7b3c53b5cc1608f8b68321168698e28b5ea1",
     "rust-original/library/compiler-builtins/LICENSE.txt": "ab6eec6caf0fa5775e411c7a8bc6a45c4ef2956b0980b157ab74fc5cd62a928b",
     "rust-original/library-Cargo.lock": "45e36114b9fbeb1a778c470ea4e3a6e31b9ac2029de0d9a7077abac757ec0b29"
+  },
+  "recipient_evidence": {
+    "date": "2026-12-05",
+    "source": "Owner-reported Mac terminal output in the private handoff conversation",
+    "verification": "The owner checked the complete ZIP against its published SHA-256 using shasum -a 256 -c -. The member checksums below were verified by the publisher.",
+    "result": "cf20-edge-license-supplement.zip: OK"
   }
 }

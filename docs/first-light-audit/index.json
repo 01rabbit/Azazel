@@ -606,7 +606,7 @@
             },
             "notice_supplement": {
               "path": "evidence/gateway/cf20-rust-notice-supplement.json",
-              "sha256": "94f10fbfba25365d4b0184b351d66396c6263a13db84ad76fdbdd4b9712dd742"
+              "sha256": "7add952ab69c2d5cb420b038d04e35c2f00927d3a181bfe07f77f43d5babaaa2"
             },
             "owner_recipient": {
               "path": "evidence/gateway/cf20-owner-mac-receipt.json",
@@ -629,7 +629,7 @@
               "sha256": "628e669a96325ad39ba9c6322270a692dfc6855ebd1819cd3b00e68edb0cc1c5"
             }
           },
-          "reason": "The nominated Edge producer, owner ZIP, glibc replacement probe and GCC runtime exception have been reviewed. The original owner ZIP lacks individual Rust dependency notices. Complete supplemental notice delivery, the remaining linked-component licensing and fulfillment records, and independent acceptance for this exact profile.",
+          "reason": "The nominated Edge producer, owner ZIP, glibc replacement probe and GCC runtime exception have been reviewed. The original owner ZIP lacks individual Rust dependency notices. The owner confirmed receipt of the matching notice supplement. Complete the remaining linked-component licensing and fulfillment records and independent acceptance for this exact profile.",
           "status": "blocked"
         },
         "edge-core-arm64": {
