@@ -1,7 +1,7 @@
 """Regression checks for the offline Debian recipient verification path."""
 
 import hashlib
-import importlib.util
+import runpy
 from pathlib import Path
 import subprocess
 import sys
@@ -12,9 +12,7 @@ from unittest.mock import patch
 
 GATEWAY = Path(__file__).resolve().parents[2] / "docs/first-light-audit/evidence/gateway"
 SCRIPT = GATEWAY / "fetch-debian-prereqs-source.py"
-spec = importlib.util.spec_from_file_location("fetch_sources", SCRIPT)
-fetch_sources = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(fetch_sources)
+verify_delivery = runpy.run_path(str(SCRIPT))["verify_delivery"]
 
 
 class OfflineDelivery(unittest.TestCase):
@@ -35,12 +33,12 @@ class OfflineDelivery(unittest.TestCase):
         (self.root / "reviewed-artifacts.sha256").write_text(
             f"{digest}  pilot-prereqs-uefi-amd64-v2.tar\n"
         )
-        pin = patch.object(fetch_sources, "MANIFEST", self.root / "manifest.json")
+        pin = patch.dict(verify_delivery.__globals__, MANIFEST=self.root / "manifest.json")
         pin.start()
         self.addCleanup(pin.stop)
 
     def verify(self):
-        fetch_sources.verify_delivery("debian-uefi-amd64", self.binary, self.delivery, self.tasks)
+        verify_delivery("debian-uefi-amd64", self.binary, self.delivery, self.tasks)
 
     def test_valid_volume_and_source(self):
         self.verify()
