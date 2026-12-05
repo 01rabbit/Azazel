@@ -5,6 +5,8 @@ nav_exclude: true
 
 # Tool requirements for the nominated CF-20 Wi-Fi candidate
 
+The recommendations below record the proposal before approval. For the nominated candidate, use the [ratified adoption decisions](attestations/cf20-first-light-owner-decision.json) and the [internal start worksheet](cf20-internal-start.md).
+
 The owner selected the exact Wi-Fi delivery for the CF-20. Its nomination pins Nexus `a4f2249726a81d4ca9ab5e38e418c1b95748c026`, Edge `01bd24e6a64287efe76e2fe10723243efd422e65`, both locally built Nexus wheels and four delivery files. The nomination SHA-256 is `b696df90abb5a92ac7960d97a580ef09efded135a88ae31c67ab190ac5fafb48`. Verification of the four files and the signed Edge manifest passed under the approved issuer in software. The owner comment selects these bytes. Individual feature decisions follow the adoption process in #83. [Owner nomination](https://github.com/01rabbit/Azazel-Nexus/pull/519#pullrequestreview-6201858137) · [Exact nomination](https://github.com/01rabbit/Azazel/blob/main/docs/first-light-audit/evidence/gateway/cf20-wifi-nomination.json) · [Issuer approval](https://github.com/01rabbit/Azazel-Edge/issues/424#issuecomment-7432992339)
 
 ## Findings and recommended dispositions for this delivery
