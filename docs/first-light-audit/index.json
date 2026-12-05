@@ -442,6 +442,14 @@
           "architecture": "linux-amd64-arm64",
           "disposition": "source-only",
           "evidence": {
+            "python-dev-replay": {
+              "path": "evidence/fabric-dev/python-distributions.json.gz",
+              "sha256": "0f168c2837cc7389d8caac027266c602ce8f2254c8da0feb054aa8081a9d325f"
+            },
+            "python-dev-review": {
+              "path": "evidence/fabric-dev/README.md",
+              "sha256": "a0887afa1dd770805f0f628f9c4190eb7fc3c8594b63620817097d0ab6b2c8b0"
+            },
             "review": {
               "path": "evidence/planes/README.md",
               "sha256": "f58effeb215f518f781de3f9a92fbb5958e4160215bd8a8b81d0ecdcc60a172d"
@@ -451,7 +459,7 @@
               "sha256": "cc22f9c44602f0c6b9821d5019f0af98c15493e5a04292f01e9a23eb055124f9"
             }
           },
-          "reason": "Close dev, optional and packaging tools beyond representative wheel resolution.",
+          "reason": "Resolved six Python development/extra wheel sets and matched notice files to upstream sdists. Close linked native and vendored component attribution, runner/build inputs and redistribution obligations.",
           "status": "blocked"
         },
         "fabric-nexus-wheel": {
