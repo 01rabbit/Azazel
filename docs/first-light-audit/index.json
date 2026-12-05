@@ -878,6 +878,14 @@
               "path": "evidence/gateway/debian-live-original-grants.md",
               "sha256": "98d1781c18dffbd9571c6b5b0fd25861545739120e24de95f02f77da34113d8b"
             },
+            "firmware-nonfree-receipt": {
+              "path": "evidence/gateway/debian-live-firmware-nonfree-receipt.json.gz",
+              "sha256": "ae2873f0aa6f2075c262d47bcc36a68d433f5f816d4d76454235a940a2f71f41"
+            },
+            "firmware-nonfree-review": {
+              "path": "evidence/gateway/debian-live-firmware-nonfree.md",
+              "sha256": "5b25bbcadaf05d456cdfe949ad446c4a8061840f8a638f338f2237a38ade75b1"
+            },
             "review": {
               "path": "evidence/gateway/README.md",
               "sha256": "707e2ead8bb66b7fef1cf571ff5782d1ecbfb9072f3a5acdbdc9918c871b8b82"
