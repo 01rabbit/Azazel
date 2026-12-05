@@ -131,6 +131,37 @@ with no symlinks or other file types. An empty plan permits an absent or
 empty staging directory. Integrity can run without external artifacts. Readiness is blocked while staged bytes
 are missing. The verifier performs no network retrieval.
 
+### Stage the MIO wheel for a protected-main run
+
+The manual **First Light delivery staging** workflow reproduces today's only
+staged file from the public, immutable MIO source with the pinned Nexus
+builder and hash-locked build backend. It checks the rebuilt directory
+against the complete reviewed inventory, including byte length and SHA-256.
+The indexed receipt retains the separately verified private bundle's original
+provenance. The workflow never retrieves that bundle. An expanded or changed
+staging plan requires an updated producer before using this route.
+
+Dispatch `first-light-stage.yml` on protected `main` with the merged audit
+PR number (`review_pr`) and the reviewed merge SHA (`audit_commit`). Default
+dispatches and PR checks only rebuild and verify the wheel. When public
+Actions storage is authorized for this exact rebuilt distribution, select
+`publish` on the manual dispatch. Its summary records the immutable
+`artifact_id`, producing `artifact_run`, and commit. Use those two IDs with
+the same PR and SHA in `first-light-audit.yml` before the 30-day expiry.
+The release check accepts only IDs produced by this staging workflow on that
+exact main commit. Previously nominated IDs from other workflows must be
+replaced by a new staging dispatch. The existing local private handoff remains
+available. Release readiness verifies the downloaded bytes again. If the artifact expires,
+repeat the staging dispatch for the current reviewed candidate. A staging
+success does not satisfy the remaining readiness checks.
+
+For a local rehearsal with Python 3 and venv, run
+`bash dev/first-light-83/rebuild-staged-mio.sh NEXUS_CHECKOUT NEW_DIRECTORY`
+with the Nexus checkout at `00739e750ca5746864042a5f9cfdc8d7170f9482`.
+It archives the pinned builder source and uses a temporary build directory.
+Use a Python linked to classic zlib, as in the Ubuntu 24.04 runner:
+zlib-ng compression can change the wheel digest.
+
 The distribution SBOM's `documentDescribes` must contain exactly the
 artifact package IDs. Each root package `name` and `SHA256` checksum match
 the delivery manifest. Every SPDX package and file must be reachable from

@@ -1,0 +1,63 @@
+name: First Light delivery staging
+
+on:
+  pull_request:
+    paths:
+      - .github/workflows/first-light-stage.yml
+      - dev/first-light-83/rebuild-staged-mio.sh
+  workflow_dispatch:
+    inputs:
+      review_pr:
+        description: Merged audit PR for this exact main commit
+        required: true
+        type: string
+      audit_commit:
+        description: Full reviewed main merge commit
+        required: true
+        type: string
+      publish:
+        description: Publish the verified rebuilt wheel as a public Actions artifact
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  stage:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify reviewed protected main before staging
+        if: github.event_name == 'workflow_dispatch'
+        run: python3 -B dev/first-light-83/release_review.py "$REVIEW_PR" "$AUDIT_COMMIT"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REVIEW_PR: ${{ inputs.review_pr }}
+          AUDIT_COMMIT: ${{ inputs.audit_commit }}
+      - name: Check out reviewed public Nexus builder
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: 01rabbit/Azazel-Nexus
+          ref: 00739e750ca5746864042a5f9cfdc8d7170f9482
+          path: nexus-builder
+          persist-credentials: false
+      - name: Rebuild and verify the complete staged inventory
+        run: PATH=/usr/bin:/bin bash dev/first-light-83/rebuild-staged-mio.sh "$GITHUB_WORKSPACE/nexus-builder" "$RUNNER_TEMP/delivery"
+      - name: Publish the verified delivery
+        id: publish
+        if: github.event_name == 'workflow_dispatch' && inputs.publish
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: first-light-delivery-${{ github.sha }}
+          path: ${{ runner.temp }}/delivery/
+          if-no-files-found: error
+          retention-days: 30
+      - name: Record immutable release inputs
+        if: steps.publish.outcome == 'success'
+        run: echo "artifact_run=$GITHUB_RUN_ID artifact_id=$ARTIFACT_ID audit_commit=$GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"
+        env:
+          ARTIFACT_ID: ${{ steps.publish.outputs.artifact-id }}
