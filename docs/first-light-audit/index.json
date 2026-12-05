@@ -576,6 +576,10 @@
           "architecture": "amd64",
           "disposition": "distribution",
           "evidence": {
+            "archive_findings": {
+              "path": "evidence/gateway/cf20-edge-aggregate-findings.md",
+              "sha256": "0d4d5d97be6671b4d3130122748fe4fe111570a49d6d118af9d6821fbeb85b3d"
+            },
             "artifact_source_inventory": {
               "path": "evidence/source/Azazel-Edge-01bd24e6a64287efe76e2fe10723243efd422e65.spdx.json.gz",
               "sha256": "f1112e1c03133e29e422fad4fd8ee4f59261dfcbfec54915d0926bb3c13acfbe"
@@ -583,6 +587,10 @@
             "batch_review": {
               "path": "batch-core.md",
               "sha256": "a672735af587c830390ce6476cef0257c3839fceacd9e603cd18bf3748d18dff"
+            },
+            "compilation_findings": {
+              "path": "evidence/gateway/cf20-rust-compilation-findings.md",
+              "sha256": "5e6f38343aed438825ff461a6eaff83d8ec2832bb26512a8a4b40dda19c6e93f"
             },
             "gcc_exception": {
               "path": "evidence/gateway/cf20-gcc-exception.md",
@@ -627,9 +635,13 @@
             "system_library_notice": {
               "path": "evidence/gateway/cf20-edge-system-library-notice.txt",
               "sha256": "628e669a96325ad39ba9c6322270a692dfc6855ebd1819cd3b00e68edb0cc1c5"
+            },
+            "template_findings": {
+              "path": "evidence/gateway/cf20-rust-template-findings.md",
+              "sha256": "4818976bacd3f04419c625a47d48f4deccc905696381cf23c91c2ad244102e67"
             }
           },
-          "reason": "The nominated Edge producer, owner ZIP, glibc replacement probe and GCC runtime exception have been reviewed. The original owner ZIP lacks individual Rust dependency notices. The owner confirmed receipt of the matching notice supplement. Complete the remaining linked-component licensing and fulfillment records and independent acceptance for this exact profile.",
+          "reason": "The original Edge delivery and supplement have both been received. Reproduction of the standalone ISC license text is supported by its publisher. Eight of the nine previously unresolved file or archive conclusions remain open, including three standalone texts, the complete Rust copyright document, the ELF and three enclosing archives. Complete the component and distribution obligations and independent profile review.",
           "status": "blocked"
         },
         "edge-core-arm64": {
