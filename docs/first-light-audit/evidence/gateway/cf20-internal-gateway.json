@@ -1,0 +1,153 @@
+{
+  "debian_wifi_prerequisites_sha256": "750609bea877031f05edc7f91bdff6200f5c95bccd248ce26188ad14dcf6b65b",
+  "edge_manifest_digest": "sha256:79dd1eb07ec71ad1f731cad62f33209e66bc235ae50666ae1b3c8bedc4e8189c",
+  "edge_revision": "01bd24e6a64287efe76e2fe10723243efd422e65",
+  "environment": {
+    "independently_enrolled_module_sha256": "f5ec643fd7758859f8966f10c4a933fc0aad3e53d8890372c1db76a1bce27266",
+    "physical_cf20_qualification": false,
+    "secure_boot_and_integrity_on_each": true,
+    "topology": "isolated wired WAN, dedicated protected Ethernet, protected WPA2-PSK/CCMP AP on br0",
+    "type": "two independent disposable QEMU guests",
+    "virtual_radio_only_egress_normalization": true
+  },
+  "gate": {
+    "grant_boot_grants": 7,
+    "hil_preflight": "HIL_PREFLIGHT_READY",
+    "start_boot_grants": 7
+  },
+  "initial_trace": [
+    {
+      "acquisition_epoch_sha256": "24f82e7f8fdc494f0982a1e6d47ca63bcb67b94dc14a9e176fdf71e18ee0c5ed",
+      "audit_correlated": true,
+      "edge_dry_run": true,
+      "evidence_digest": "sha256:63b271ff39e48f890178fbde424dd56f9baa1a03f740b561896fc01396e8f365",
+      "gateway_epoch_bound": true,
+      "incident_correlated": true,
+      "incident_reference_sha256": "b03c1a8ae6394e918d881df7386fd16c9c59085087b0cd6c59225487286bd43c",
+      "operator_and_ui_agree": true,
+      "role": "virtual_ap",
+      "suricata_alert": true
+    },
+    {
+      "acquisition_epoch_sha256": "24f82e7f8fdc494f0982a1e6d47ca63bcb67b94dc14a9e176fdf71e18ee0c5ed",
+      "audit_correlated": true,
+      "edge_dry_run": true,
+      "evidence_digest": "sha256:9dd461b26951db97f948ce93f27eb0cf92b868c5d645b0ac1ee0aa7a274e88fc",
+      "gateway_epoch_bound": true,
+      "incident_correlated": true,
+      "incident_reference_sha256": "85c75ceb4a2b919b0943946480c6c9a9758a97d994779850b39f3548012283e0",
+      "operator_and_ui_agree": true,
+      "role": "wired",
+      "suricata_alert": true
+    }
+  ],
+  "local_supporting_log_sha256": {
+    "commissioning.log": "0ef37a79c0f28a297f701654b3d2eb11a0cb1ffffe7322ea069445887762ea1e",
+    "enrolled-ap.log": "8050069a8585e370d8125cee1c030fce0410b69126d5710da9e641b286e71abf",
+    "enrolled-station.log": "8050069a8585e370d8125cee1c030fce0410b69126d5710da9e641b286e71abf",
+    "guest-nomination.log": "41f5240a5cdc329eb5c897deb385693387ad1acf670d9e91da89c8ce63ee2659",
+    "integrated-trace.log": "0d141c304a4595482f3d014c4ccee380a2afda47ebdfe5ea9125c3f2faeb6835",
+    "loss-and-recapture.log": "09cbc0ef7a505620d2f49455872af1f10c4c0fb2a65e0df0a1b8b735edf65b71",
+    "native-capture.log": "0beae10a99d7081ddc234423dcd090b09d8cb8cfdbe7fa1d15cc50747eee471a",
+    "nexus-install.log": "c056dcb1bbc615d73eeb5d967a25b8f3782a6a2822e16cc2d76308cb486a1602",
+    "preflight.log": "982952fe11f21ea97529dfa9c3d48182a055816605d6673bbe184d5ee052319e",
+    "route.log": "8d5e21b8d38738e529b9f2abfc4e6c5685e3b31a9f0a6b527e6521b180c441dd"
+  },
+  "nexus_bundle_sha256": "59659ad4666ec9604cc186554d10b84ff655d55f58203f8609fefd65b76a280e",
+  "nexus_revision": "a4f2249726a81d4ca9ab5e38e418c1b95748c026",
+  "reboot_trace": [
+    {
+      "acquisition_epoch_sha256": "a1368a23b09d65503c9156b3f9fb70f4e760b89f94e0f61a1e3e8a5a5082b336",
+      "audit_correlated": true,
+      "edge_dry_run": true,
+      "evidence_digest": "sha256:86c7aa038a9067869308a58a86fcd227898b5a29c06230cce07b4c79bb3ce340",
+      "gateway_epoch_bound": true,
+      "incident_correlated": true,
+      "incident_reference_sha256": "80772c58f07cc2cc691faf4ff0b0f31d248d418e2a638711d6fbd63b783d553d",
+      "operator_and_ui_agree": true,
+      "role": "virtual_ap",
+      "suricata_alert": true
+    },
+    {
+      "acquisition_epoch_sha256": "a1368a23b09d65503c9156b3f9fb70f4e760b89f94e0f61a1e3e8a5a5082b336",
+      "audit_correlated": true,
+      "edge_dry_run": true,
+      "evidence_digest": "sha256:d6b34f07578144fc9ef90b2370cc4a17be50dcede1f840ff2d8b5f626628de64",
+      "gateway_epoch_bound": true,
+      "incident_correlated": true,
+      "incident_reference_sha256": "539d93716220f91ba8737d93fd767dde1b2332b120ca9b9d72167c1fc6fe3ab0",
+      "operator_and_ui_agree": true,
+      "role": "wired",
+      "suricata_alert": true
+    }
+  ],
+  "schema": "cf20-isolated-gateway-rehearsal/v1",
+  "sensor": {
+    "exclusive_rules_sha256": "46ca4c1bfe6308c891fe753eed1a40256f5a6996c59124131864a983da5ccb76",
+    "executable_sha256": "7d886071e4e55212784b918d02376da6add62237bf8fc15ee1dfd03fceb228a1",
+    "native_af_packet_socket_and_eve_fd_verified": true,
+    "trace_sid": 9901201,
+    "version": "1:7.0.10-1+deb13u4",
+    "yaml_sha256": "5f7def8e32cff6568d21952b3dd96e33283133d8474cc9ebb561c47ffebd94ec"
+  },
+  "signed_path_loss_and_refusals": [
+    {
+      "accepted_unchanged": true,
+      "refusal": "observation_unavailable",
+      "route": "wired",
+      "stale_frame_sha256": "6b913b6f15477eed4a9c388a0c0ccecbc4c0ae45ac8569a112911fb9db6077ff"
+    },
+    {
+      "accepted_unchanged": true,
+      "refusal": "observation_unavailable",
+      "route": "virtual_ap",
+      "stale_frame_sha256": "4263dd9671dee045c523bf0ce3d30c13c437d73fedbcb329f570c38083bcc772"
+    },
+    {
+      "accepted_unchanged": true,
+      "actual_ap_bridge_loss": true,
+      "actual_previous_epoch_frame_refused": true,
+      "boot_grants_unchanged": true,
+      "gateway_observation_available": false,
+      "gateway_source_edge_and_watch_stopped": true
+    },
+    {
+      "accepted_unchanged": true,
+      "refusal": "observation_unavailable",
+      "route": "wired",
+      "stale_frame_sha256": "6b913b6f15477eed4a9c388a0c0ccecbc4c0ae45ac8569a112911fb9db6077ff"
+    },
+    {
+      "accepted_unchanged": true,
+      "refusal": "observation_unavailable",
+      "route": "virtual_ap",
+      "stale_frame_sha256": "4263dd9671dee045c523bf0ce3d30c13c437d73fedbcb329f570c38083bcc772"
+    },
+    {
+      "actual_previous_epoch_frame_refused": true,
+      "actual_same_device_return_same_boot": true,
+      "signed_current_identity_review": true,
+      "still_withheld": true
+    },
+    {
+      "fresh_acquisition_epoch": true,
+      "new_epoch_sha256": "a1368a23b09d65503c9156b3f9fb70f4e760b89f94e0f61a1e3e8a5a5082b336",
+      "old_epoch_sha256": "24f82e7f8fdc494f0982a1e6d47ca63bcb67b94dc14a9e176fdf71e18ee0c5ed",
+      "ordinary_reboot": true
+    },
+    {
+      "accepted_unchanged": true,
+      "envelope": "validated_reconstruction_of_stored_observation",
+      "refusal": "acquisition_refused",
+      "route": "wired",
+      "stale_frame_sha256": "5cf6416c3507b99dc57886dcd4d3a2467127a818a4460bca3ebb02c13ced2106"
+    },
+    {
+      "accepted_unchanged": true,
+      "envelope": "validated_reconstruction_of_stored_observation",
+      "refusal": "acquisition_refused",
+      "route": "virtual_ap",
+      "stale_frame_sha256": "5c36e7dcfe90b91ddd0eb4fbd461d93af7edf0f0c721e3eaa697701a73b10aae"
+    }
+  ]
+}

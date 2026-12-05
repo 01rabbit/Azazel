@@ -1228,7 +1228,7 @@
             },
             "cf20_internal_gateway": {
               "path": "cf20-internal-gateway.md",
-              "sha256": "a776832f94b50625c3ffae989dfff657e0ca13f00526d940934afefc85b537de"
+              "sha256": "85cbe892d2ba98871ad37e9b2771a8b5e062876ff5d320f6bcd01354e1c210e0"
             },
             "cf20_internal_identity": {
               "path": "cf20-internal-identity.md",
@@ -1244,11 +1244,11 @@
             },
             "cf20_internal_runbook": {
               "path": "cf20-internal-runbook.md",
-              "sha256": "e99734889e3c27a6ba1ad60017fe8e742e8111260b3b4fd1216d8bec60b7373c"
+              "sha256": "1be40029bb45da2b7ff5f23eb2d2a13f4b514d0a78af71139f6e282e9fec8837"
             },
             "cf20_internal_start": {
               "path": "cf20-internal-start.md",
-              "sha256": "c0540390d376090af2a69c4bd1de85716eeb42a06b17e0eed10046ed81fb407f"
+              "sha256": "4613ca7dc2631d29369ad3f8911128049d4d36a79385ea808724e579a5e42e4f"
             },
             "cf20_internal_terms": {
               "path": "cf20-internal-terms.md",
@@ -1256,7 +1256,7 @@
             },
             "cf20_internal_vm": {
               "path": "cf20-internal-vm.md",
-              "sha256": "a7a999affbfaacb969c93fd4d64e9a681a0a922489c31dc7737156e206a9de16"
+              "sha256": "69651d6f9db5b17a1e64ceec005f879f91725784087a7db81b0b34a579b82728"
             },
             "review": {
               "path": "evidence/gateway/README.md",

@@ -1,4 +1,28 @@
-# CF-20 live gateway rehearsal in separate QEMU clones
+# Independent CF-20 AP and station attempt
+
+A clean Debian AP and station boot independently on the current host with dedicated memfd COW disks and fresh vTPMs and OVMF variables. Both booted UEFI Secure Boot and Linux `6.12.117+deb13-amd64`. They use local ports 49942–49947 and are separate from the retained historical VMs. The signed `8921c37` lab-only module and corresponding public module certificate were staged for independent shim enrollment. The initial QMP screendump to a cross-process memfd was rejected by the workspace sandbox. Temporary PNG screendumps allowed independent enrollment in both shim interfaces. After reboot both VMs reported Secure Boot enabled and integrity lockdown, and confirmed the exact enrollment and module hashes. The post-boot transcript reports the public DER SHA-256 `24c6beeb73ba23355255184274224232c8ae128320c65747bae589572d1c5ff2` and signed module SHA-256 `f5ec643fd7758859f8966f10c4a933fc0aad3e53d8890372c1db76a1bce27266`.
+
+Both guests installed the selected packages using the signed, offline Debian repository and successfully bound their own `wlp0s10` and PHY to PCI function 00:0a.0 using the enrolled module. The clean AP accepted the exact trusted CF-20 nomination.
+
+The unchanged signed gateway installer exited 0, offline pip validation passed, and the exact Edge component preflight returned health passed. The fresh AP provisioned a dedicated TPM-backed LUKS2 commissioning mount and rehearsal data mount.
+
+The exact renderer’s AP, DNS and gateway units were active and both protected ports forwarded through `br0`. The independently enrolled station completed WPA2-PSK/CCMP. The initial isolated WAN HTTP probe reported `EHOSTUNREACH` and ARP for the protected gateway reported `FAILED`. In the dedicated virtual fixture, the gateway bridge MAC differed from the emulated radio MAC. Applying the previously documented simulator workaround to rewrite bridge-origin Ethernet source addresses to the AP MAC on `wlp0s10` egress restored the HTTP round trip. The approved upstream listener independently recorded the station’s request and gateway WAN masquerade. This filter only changes the disposable virtual fixture and is not part of the Edge renderer or signed delivery. The installed gateway HIL preflight returned `HIL_PREFLIGHT_READY` with exit 0.
+
+The fresh gateway’s commissioning and full proposal signatures verified against the selected wired, WAN and AP roles. A signed seven-unit approval was installed and the authentic reboot sequence began. The grant boot and subsequent start boot both reported seven authentic grants and the expected systemd states.
+
+The active signed gateway source ran the exact Debian Suricata on `br0` with the exclusive, byte-matched Edge YAML and rules. The process held a packet socket on the admitted bridge and the fresh epoch’s EVE file. Separate protected wired and WPA2 AP clients each completed one benign HTTP request through the wired WAN to the isolated authorized upstream. The upstream confirmed both masqueraded. In each case EVE SID 9901201 and the signed acquisition epoch correlated to a distinct dry-run Edge evidence digest, Nexus incident and audit entry. The deterministic explanation and incident matched in CLI and authenticated UI.
+
+Removing the actual protected AP from `br0` withdrew observation, stopped the gateway watch, native capture and Edge producer, and left the signed boot grants unchanged. Nexus intake stayed up. The same AP reattached and the signed current identity review matched, but observation stayed withheld in the same boot. Each phase refused both stored observations (one wired and one Wi-Fi) with `observation_unavailable` and no increase in accepted intake.
+
+An ordinary reboot restored the signed source, producer and intake in a different acquisition epoch. The first late replay used only the canonical record persisted by Nexus and received `EDGE_SHAPE`; persistence removes dry-run enforcement envelope fields. The corrected negative added only inert envelope fields and asserted that the installed parser reduced each submitted frame to the exact previously stored observation. Both previous-epoch frames were then refused as `acquisition_refused`, with no increase in accepted intake. The corresponding hash pairs are recorded in the portable receipt.
+
+Two fresh client aliases, one on the protected Ethernet path and the other on the same WPA2 station, repeated the benign requests through the wired WAN. Both correlated again from real Suricata EVE to the new gateway epoch, Edge dry-run, distinct Nexus incident, audit entry and matching CLI/authenticated UI determinations. This separates real recapture from old evidence reappearing.
+
+The tested topology is isolated wired WAN, protected Ethernet and protected WPA2 AP, with the two protected ports on `br0`. Physical CF-20 RF, radio/regulatory behavior and a wireless WAN remain outside this VM evidence. The disposable guests were left available for inspection, and the nominated artifacts remained byte-identical. The earlier evidence and refusal are documented separately.
+
+[Sanitized two-route receipt and supporting log digests](evidence/gateway/cf20-internal-gateway.json)
+
+## Earlier trial on templates with a previous activation
 
 The nominated Suricata executable and embedded Edge configuration captured a live wired SYN on the clone’s `br0`. The positive request produced the expected SID 9901102. The independent radio associated using the inherited lab AP configuration, but traffic did not transit. A second attempt used the exact Edge-rendered WPA2 AP configuration and a fresh PSK. The older radio fixture failed before WPA2 readiness. The selected Edge package also hit the inherited host’s same-version rollback floor. There is no same-candidate commissioned Wi-Fi or Edge-to-Nexus incident receipt from this run.
 

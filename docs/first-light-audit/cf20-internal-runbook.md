@@ -1,6 +1,6 @@
 # Panasonic TOUGHBOOK CF-20 First Light 実機手順
 
-対象は CF-20（CF-20E0193VJ）の 8 GiB pilot、Debian 13 amd64 / CPython 3.13、ゲートウェイ単独構成。段階 0〜7 はインターネット・社内網から隔離した試験区画で実施する。WAN は隔離した上流役につなぎ、保護有線と保護 AP だけを `br0` に収容する。管理復旧には本体コンソールを使う。試験開始前に実施票へ試行 ID、UTC 時刻、担当・確認者、期待結果、停止条件と保管先を記入する。想定外の結果で停止し、是正後は新しい試行 ID でやり直す。製造番号、恒久 MAC、TPM 識別子、資産番号、鍵、Wi-Fi 資格情報は共有票に記さず、必要な生の証跡はアクセス制限された HIL 保管先に置く。[計画 #478](https://github.com/01rabbit/Azazel-Nexus/issues/478) · [構成 #511](https://github.com/01rabbit/Azazel-Nexus/issues/511) · [実施票](https://github.com/01rabbit/Azazel-Nexus/blob/a4f2249726a81d4ca9ab5e38e418c1b95748c026/docs/first-light-worksheet.md)
+対象は CF-20（CF-20E0193VJ）の 8 GiB pilot、Debian 13 amd64 / CPython 3.13、ゲートウェイ単独構成。段階 0〜7 はインターネット・社内網から隔離した試験区画で実施する。今回の WAN は有線で隔離した上流役につなぎ、保護有線と保護 AP だけを `br0` に収容する。管理復旧には本体コンソールを使う。試験開始前に実施票へ試行 ID、UTC 時刻、担当・確認者、期待結果、停止条件と保管先を記入する。想定外の結果で停止し、是正後は新しい試行 ID でやり直す。製造番号、恒久 MAC、TPM 識別子、資産番号、鍵、Wi-Fi 資格情報は共有票に記さず、必要な生の証跡はアクセス制限された HIL 保管先に置く。[計画 #478](https://github.com/01rabbit/Azazel-Nexus/issues/478) · [構成 #511](https://github.com/01rabbit/Azazel-Nexus/issues/511) · [実施票](https://github.com/01rabbit/Azazel-Nexus/blob/a4f2249726a81d4ca9ab5e38e418c1b95748c026/docs/first-light-worksheet.md)
 
 ## 開始の判定と資材
 
@@ -49,7 +49,7 @@ Windows を正常終了する。AC と本体コンソールを確保し、検証
 ## 1〜3 — 導入、preflight、commissioning
 
 1. HG-01 は承認済みのクリーンな永続 Debian 13 amd64 対象で行う。Windows 保全の試行では段階 0 の Live と導入先を区別し、Windows 内蔵 SSD に書かず、オーナーが指定した独立媒体と起動経路を照合する。対象・復旧・承認が未確定ならここで停止する。LUKS2 と commissioning 用の専用暗号化マウント、`nftables`、必要な Debian パッケージを用意する。導入前から独立 capture を開始し、有線・無線観測の範囲とドロップを記録する。
-2. `gateway-prereqs-debian13-amd64-wifi.tar` の署名済み Debian `InRelease` と索引・パッケージを照合し、同梱のローカル APT ソースだけを使う。導入前に Debian の hostapd、Suricata、nftables の既定 unit を文書どおり永続 mask する。無線 WAN を選ぶ試行は、先に `wpa_supplicant.service` と `wpa_supplicant@.service`、`wpa_supplicant-nl80211@.service`、`wpa_supplicant-wired@.service` も mask し、同じ署名済みソースから `wpasupplicant` を入れる。無線 WAN の station と保護 AP は別の物理 NIC。候補メディアの名称と実機の WAN 方式を実施票に記録する。[オフライン前提](https://github.com/01rabbit/Azazel-Nexus/blob/a4f2249726a81d4ca9ab5e38e418c1b95748c026/docs/hil-runbooks/offline-install.md)
+2. `gateway-prereqs-debian13-amd64-wifi.tar` の署名済み Debian `InRelease` と索引・パッケージを照合し、同梱のローカル APT ソースだけを使う。導入前に Debian の hostapd、Suricata、nftables の既定 unit を文書どおり永続 mask する。候補メディアの名称と実機の WAN 方式を実施票に記録する。[オフライン前提](https://github.com/01rabbit/Azazel-Nexus/blob/a4f2249726a81d4ca9ab5e38e418c1b95748c026/docs/hil-runbooks/offline-install.md)
 レビュー済みローカル APT の例。隔離側の Debian 本体で root として実行し、`MEDIA` は検証済み媒体のパスへ置き換える。APT のシミュレーション結果を確認してから実導入へ進む。
 
 ```sh
@@ -71,7 +71,7 @@ apt_gateway -s --no-install-recommends install dnsmasq-base hostapd iproute2 iw 
 apt_gateway --no-install-recommends install dnsmasq-base hostapd iproute2 iw nftables suricata procps python3-venv acl
 ```
 
-無線 WAN のときだけ、上記と同じ APT ソースで続ける。
+VM と同じ選定パッケージを導入する場合、既定の supplicant unit を以下のとおり mask する。今回の WAN は有線のままとする。
 
 ```sh
 systemctl mask wpa_supplicant.service wpa_supplicant@.service \
@@ -137,6 +137,10 @@ PYTHONPATH=src python3 -m tools.hil_evidence accept-gateway-trial HIL_BUNDLE \
 - SO-01 は連続 10 回の cold boot を実施し、各回の解錠完了から probe 決定と監査永続化までの時間、最大値、未完了を記録する。全試行の上限は 120 秒。HG-02 は実機権限境界と各拒否の結果を保全する。HG-05 は 8 GiB class の規定負荷で異なる boot の attested run を 3 回以上採取し、各回の最大値、全体最大値、campaign 検証を記録する。SO-01/HG-05 に室温と AC／バッテリー条件を添える。ローカルモデルの admission は本試験の対象外。[SO-01](https://github.com/01rabbit/Azazel-Nexus/blob/a4f2249726a81d4ca9ab5e38e418c1b95748c026/docs/service-objectives.md#so-01-field-exercise--hardware-only) · [HG-02](https://github.com/01rabbit/Azazel-Nexus/blob/a4f2249726a81d4ca9ab5e38e418c1b95748c026/docs/hil-runbooks/hg-02.md) · [HG-05](https://github.com/01rabbit/Azazel-Nexus/blob/a4f2249726a81d4ca9ab5e38e418c1b95748c026/docs/core-reserve-measurement.md)
 - 段階 0〜6 の first light 判定、段階 7 の個別判定、未実施項目と停止理由を記入し、実機・VM・CI は各試行 ID で追えるようにする。生データと署名済み証跡は保管先で保全し、公開用実施票には匿名参照だけを記す。実網への接続は別途オーナー判断を要する。
 
-段階6で使う通信は [試験ルールの確認結果](cf20-internal-rules.md) に従います。承認経路上の隔離した試験端末に TCP 18080 と 18081 のリスナーを用意し、保護側端末から各1回接続します。18080 で SID 9901102 が現れ、対照の 18081 でこの SID が増えないことを確認します。実際の capture が通る経路を選び、classification・reference・threshold の3設定ファイルも同じ記録に残します。
+センサー単体の対照確認に使う通信は [試験ルールの確認結果](cf20-internal-rules.md) に従います。承認経路上の隔離した試験端末に TCP 18080 と 18081 のリスナーを用意し、保護側端末から各1回接続します。18080 で SID 9901102 が現れ、対照の 18081 でこの SID が増えないことを確認します。実際の capture が通る経路を選び、classification・reference・threshold の3設定ファイルも同じ記録に残します。
 
 各試行の measured boot の成否・PCR 条件・復旧時の観測は、当該試行の HG-08 の記録にも残します。実機測定用の記録票にソフトウェア再演の値を転記しないでください。
+
+### 有線・無線から監査までの再演
+
+隔離した有線 WAN 上流役に HTTP 応答を用意し、保護有線端末と保護 AP 端末から順番に、上流役の IP を明示して `Host: gov.gateway512.invalid` と `GET /login-fixture` を1回ずつ送る。識別用の固定文字列だけを使う。上流で要求と応答を記録し、送信元端末を区別する。それぞれについて SID 9901201、取得世代、Edge の dry-run、インシデント、説明、CLI・認証済み UI・永続監査を同一試行の証跡に結び付ける。VM の仮想無線用 MAC 補正は実機手順に含めない。
