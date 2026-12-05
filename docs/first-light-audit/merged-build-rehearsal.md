@@ -20,6 +20,22 @@ reviewer must verify the detached signature and notices against these bytes.
 | Package manifest, on-disk JSON | `595816065d35453ef71d9e0606489ae1e5f4d38f04ace2ea407b4bc6c748b81e` |
 | Canonical manifest signing target, 2440 bytes | `fd5be3df5ac48c824f239414cd89a0490fe6f9b4ede31b557b000edfb2ce0a08` |
 
+## Access to the exact candidate
+
+Reviewers with only GitHub access cannot retrieve these candidate bytes. An
+authorized recipient can obtain `edge-84c53b7-amd64-issuer-handoff.tar.gz`
+through the internal handoff. Its SHA-256 is
+`8bf6cf94b3e86a5b7e3274a87c221976baf633620464600123adb36f4e2278a6`.
+Inside it, the wrapper and target are
+`edge-84c53b7-amd64/azazel-edge-core-0.2.0-x86_64.release.tar.gz` and
+`edge-84c53b7-amd64/manifest-target.bin`.
+
+The issuer checks the handoff archive against this reviewed digest, checks
+both members against the table, and regenerates the target from the acquired
+manifest before signing. Record the Edge revision, wrapper and target hashes,
+and trusted issuer identity alongside the detached signature. If access or any
+comparison fails, keep the issuer decision pending.
+
 Pin the source revision and run the gateway release build twice using the
 [Edge packaging procedure](https://github.com/01rabbit/Azazel-Edge/blob/84c53b7fda4afb934cbe23a7a14204a1e23097b1/docs/nexus-core-package.md).
 Compare the two wrappers and acquire one into an empty destination using the
