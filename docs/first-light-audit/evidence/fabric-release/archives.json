@@ -1,0 +1,330 @@
+[
+  {
+    "artwork": {
+      "assets/branding/Azazel-Fabric_Banner.png": "49071f3c4ac0ba8ea1ec2e663c397d801a086b4c15f1c492e175ba3bbf0a3021",
+      "images/Azazel-Fabric_Banner.svg": "1d5e9b3e193bba535396ff244940129bc0bec038f0cb08348d0818ac77bcf6c3"
+    },
+    "commit": "397fcce7a87ca7ab1a5e84bc196c44d70c404907",
+    "files": 269,
+    "license": [
+      "100644",
+      "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+    ],
+    "members_sha256": "8545685f4d156f7be8b25aa0344782f501ad444e72cd17d2df956f65292c579f",
+    "tag": "v0.10.0",
+    "tar": {
+      "bytes": 1373639,
+      "sha256": "a3f62a9f4349291103aea4b0e50a4b64d1a28488804afa44ff3d0eaa0ebe6f2f"
+    },
+    "zip": {
+      "bytes": 1542282,
+      "sha256": "f9a4077d6c7fa18c5be37cee5b4bc898455db0af23daa0cdeb509adf74f56ca6"
+    }
+  },
+  {
+    "artwork": {
+      "assets/branding/Azazel-Fabric_Banner.png": "49071f3c4ac0ba8ea1ec2e663c397d801a086b4c15f1c492e175ba3bbf0a3021",
+      "images/Azazel-Fabric_Banner.svg": "1d5e9b3e193bba535396ff244940129bc0bec038f0cb08348d0818ac77bcf6c3"
+    },
+    "commit": "36db04412679e2694d697595cbf913d0bfc72019",
+    "files": 267,
+    "license": [
+      "100644",
+      "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+    ],
+    "members_sha256": "0021a49e6903e6a79c70566d4e4d1f5dbd5af05109a3de6afde53797fd2d908f",
+    "tag": "v0.10.0rc1",
+    "tar": {
+      "bytes": 1371310,
+      "sha256": "c2ac45b5e12956fb6407936a3cc71cf9b83b6ba0562e6b3658ebc6dc69cd4b68"
+    },
+    "zip": {
+      "bytes": 1538086,
+      "sha256": "30cd6debb9dc476e66bb7cc32ce82e6df92dd58150e5f23170c92555890a516e"
+    }
+  },
+  {
+    "artwork": {
+      "assets/branding/Azazel-Fabric_Banner.png": "49071f3c4ac0ba8ea1ec2e663c397d801a086b4c15f1c492e175ba3bbf0a3021",
+      "images/Azazel-Fabric_Banner.svg": "1d5e9b3e193bba535396ff244940129bc0bec038f0cb08348d0818ac77bcf6c3"
+    },
+    "commit": "ee2ab8cf5173b5967481d2452dfd5fd8cf76ade6",
+    "files": 214,
+    "license": [
+      "100644",
+      "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+    ],
+    "members_sha256": "5b4b2832b1775aaf824038677b0420cc935bb1419921078fce9c933625e177c7",
+    "tag": "v0.9.0",
+    "tar": {
+      "bytes": 1321557,
+      "sha256": "cd5dc7910dfbc3e965b7ee6da644cf148cab77bbd7fac4e30400538ec20648c8"
+    },
+    "zip": {
+      "bytes": 1455708,
+      "sha256": "133b14f7433dd8e5d031fe5650524a557010074083b3af95304bae86e3d25b39"
+    }
+  },
+  {
+    "artwork": {
+      "assets/branding/Azazel-Fabric_Banner.png": "49071f3c4ac0ba8ea1ec2e663c397d801a086b4c15f1c492e175ba3bbf0a3021",
+      "images/Azazel-Fabric_Banner.svg": "1d5e9b3e193bba535396ff244940129bc0bec038f0cb08348d0818ac77bcf6c3"
+    },
+    "commit": "023381371b56b3883a89a28a69625ddb87742f2e",
+    "files": 211,
+    "license": [
+      "100644",
+      "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+    ],
+    "members_sha256": "ba270367e9066c171a8932f328668d71f6542e04a7f89001c01fbd572d56961d",
+    "tag": "v0.9.0rc6",
+    "tar": {
+      "bytes": 1318816,
+      "sha256": "03116da9a7f4aae24db0a2bcce4503d7027c7dd6b6f1d1f3a26c8210a91c5d77"
+    },
+    "zip": {
+      "bytes": 1450502,
+      "sha256": "823eb638bd2b79f7d928c5c17b5c30dbd307c13478607076916242148683defd"
+    }
+  },
+  {
+    "artwork": {
+      "assets/branding/Azazel-Fabric_Banner.png": "49071f3c4ac0ba8ea1ec2e663c397d801a086b4c15f1c492e175ba3bbf0a3021",
+      "images/Azazel-Fabric_Banner.svg": "1d5e9b3e193bba535396ff244940129bc0bec038f0cb08348d0818ac77bcf6c3"
+    },
+    "commit": "450d9502884ba533653210056a6fb85012b96b84",
+    "files": 193,
+    "license": [
+      "100644",
+      "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+    ],
+    "members_sha256": "3c89cbabebcc23528a85b6ab48a1b9b3fc159a1a7558d7246856089ddbdee350",
+    "tag": "v0.9.0rc5",
+    "tar": {
+      "bytes": 1235873,
+      "sha256": "af16e9471c8b17bf246a4d7efda2e333eb704932dd264bc65801749d4ecd388c"
+    },
+    "zip": {
+      "bytes": 1350653,
+      "sha256": "54acb2a8d66f24ccc33e7374c6154c5dff6d9a76aa29b84e9621ca399507557e"
+    }
+  },
+  {
+    "artwork": {
+      "assets/branding/Azazel-Fabric_Banner.png": "49071f3c4ac0ba8ea1ec2e663c397d801a086b4c15f1c492e175ba3bbf0a3021",
+      "images/Azazel-Fabric_Banner.svg": "1d5e9b3e193bba535396ff244940129bc0bec038f0cb08348d0818ac77bcf6c3"
+    },
+    "commit": "0c85091d4e2d854fc19e0c855ebe42c88e54b864",
+    "files": 189,
+    "license": [
+      "100644",
+      "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+    ],
+    "members_sha256": "e669d234217d077a8a3b6c10b2503bd51558d0ba75a96cacac7301cffa7cda68",
+    "tag": "v0.9.0rc4",
+    "tar": {
+      "bytes": 1224734,
+      "sha256": "3c3bee8849f41256bd40af805ac94597e163dda6f5c6c1f4ce3fdcf20a0155f7"
+    },
+    "zip": {
+      "bytes": 1334676,
+      "sha256": "e8f9e21b9a1f4348d1ba2f2957f041a180d2ba625129aa1577194ce8d890a77b"
+    }
+  },
+  {
+    "artwork": {
+      "assets/branding/Azazel-Fabric_Banner.png": "49071f3c4ac0ba8ea1ec2e663c397d801a086b4c15f1c492e175ba3bbf0a3021",
+      "images/Azazel-Fabric_Banner.svg": "1d5e9b3e193bba535396ff244940129bc0bec038f0cb08348d0818ac77bcf6c3"
+    },
+    "commit": "973b93749bb43730f44c504fe8e31efc2debfa49",
+    "files": 187,
+    "license": [
+      "100644",
+      "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+    ],
+    "members_sha256": "182a106af8c7d245d800f1d71a67095357f0110f6a83fac34c5be8364991e22e",
+    "tag": "v0.9.0rc3",
+    "tar": {
+      "bytes": 1217987,
+      "sha256": "fdb24208ceae52ea374d278d8b702fa488ea2e0ea49e8a74194632c41c041952"
+    },
+    "zip": {
+      "bytes": 1325640,
+      "sha256": "1ea5aa82381cb1763286d680b759955b4224f84e264bc665b499ae6467df6808"
+    }
+  },
+  {
+    "artwork": {
+      "assets/branding/Azazel-Fabric_Banner.png": "49071f3c4ac0ba8ea1ec2e663c397d801a086b4c15f1c492e175ba3bbf0a3021",
+      "images/Azazel-Fabric_Banner.svg": "1d5e9b3e193bba535396ff244940129bc0bec038f0cb08348d0818ac77bcf6c3"
+    },
+    "commit": "59a546acc3f0cbec8b9510e8bc57f937ec7205f0",
+    "files": 173,
+    "license": [
+      "100644",
+      "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+    ],
+    "members_sha256": "95a23ba54d4fb1eb0e8cb12cfce6904d587bcd864da850b4ce61e64bd8fdcbc8",
+    "tag": "v0.9.0rc2",
+    "tar": {
+      "bytes": 1167508,
+      "sha256": "84032478ac1e69ab9624f284ca0b35e0c9994963940c02edb2ebffc8b288d28e"
+    },
+    "zip": {
+      "bytes": 1264028,
+      "sha256": "b4b0b7e405b632410a621fdea35da26b4f3658e1f8b49bf1b8385571e7122031"
+    }
+  },
+  {
+    "artwork": {
+      "assets/branding/Azazel-Fabric_Banner.png": "49071f3c4ac0ba8ea1ec2e663c397d801a086b4c15f1c492e175ba3bbf0a3021",
+      "images/Azazel-Fabric_Banner.svg": "1d5e9b3e193bba535396ff244940129bc0bec038f0cb08348d0818ac77bcf6c3"
+    },
+    "commit": "d4b3f378a4a05afa7d80caaeb467461ec22150bd",
+    "files": 154,
+    "license": [
+      "100644",
+      "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+    ],
+    "members_sha256": "f1ad40fb24cfd21cafc44322328f1fa5f90b2b864aa9c7f5fc337d2cc20ef8b3",
+    "tag": "v0.9.0rc1",
+    "tar": {
+      "bytes": 1133976,
+      "sha256": "f18ba4a7f03a5a43e2b68fdf3b92d57e18acd8b787e02144e44548589528888c"
+    },
+    "zip": {
+      "bytes": 1216599,
+      "sha256": "d154ae746da130b680d4f060e0d0538cb927ab56fef2db8e39013649a266d4df"
+    }
+  },
+  {
+    "artwork": {
+      "assets/branding/Azazel-Fabric_Banner.png": "49071f3c4ac0ba8ea1ec2e663c397d801a086b4c15f1c492e175ba3bbf0a3021",
+      "images/Azazel-Fabric_Banner.svg": "1d5e9b3e193bba535396ff244940129bc0bec038f0cb08348d0818ac77bcf6c3"
+    },
+    "commit": "b2fd983d411489457e719d018f06172846f115e1",
+    "files": 94,
+    "license": [
+      "100644",
+      "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+    ],
+    "members_sha256": "ebdc3b689e8ff67aabef603b4f301151ff4cd7a0cd6ca1b126cc1dd137dd7b61",
+    "tag": "v0.8.0",
+    "tar": {
+      "bytes": 1058834,
+      "sha256": "05f682f2d6182fa7b17bcdbe993f3f8a2538a87a906d0138b2d9c8d0f6aa68d9"
+    },
+    "zip": {
+      "bytes": 1105920,
+      "sha256": "c96b03b5d234143a15ed9f5a674fc6cb9c7b1627c8156b3a7bf01ac55c519e7f"
+    }
+  },
+  {
+    "artwork": {
+      "assets/branding/Azazel-Fabric_Banner.png": "49071f3c4ac0ba8ea1ec2e663c397d801a086b4c15f1c492e175ba3bbf0a3021",
+      "images/Azazel-Fabric_Banner.svg": "1d5e9b3e193bba535396ff244940129bc0bec038f0cb08348d0818ac77bcf6c3"
+    },
+    "commit": "41f8d27724f7ab80324c6b2b504aa3806c37e838",
+    "files": 76,
+    "license": [
+      "100644",
+      "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+    ],
+    "members_sha256": "6f94dcd720978b5561f1f63d81896abe6a4de6f11d30ef55784da026e4e915da",
+    "tag": "v0.6.0",
+    "tar": {
+      "bytes": 1039793,
+      "sha256": "8540afd18dbbfcfc4f081180f9ad93ac9549fae7d744a1d2e13318815ba80ef2"
+    },
+    "zip": {
+      "bytes": 1077753,
+      "sha256": "777f8139f62ee6d0ce0b04a01ccaf30105b96ba369b5ae01064f263e73b92f71"
+    }
+  },
+  {
+    "artwork": {
+      "assets/branding/Azazel-Fabric_Banner.png": "49071f3c4ac0ba8ea1ec2e663c397d801a086b4c15f1c492e175ba3bbf0a3021",
+      "images/Azazel-Fabric_Banner.svg": "1d5e9b3e193bba535396ff244940129bc0bec038f0cb08348d0818ac77bcf6c3"
+    },
+    "commit": "68301c9be41d817cf4f9384d49b7909c46620f63",
+    "files": 72,
+    "license": [
+      "100644",
+      "66ff3dcc7c613660a7885a5b26c38881474551a213678320dcee3d0beab4b29b"
+    ],
+    "members_sha256": "d47d459d04ad25b2a8eeaec5d5fd7ebf17e3dbe7f93819fe2749003fabd0a2bd",
+    "tag": "v0.5.0",
+    "tar": {
+      "bytes": 1031890,
+      "sha256": "55c47c37f22965a00c94522ff0637be86232a2a163363f590379803f0ef041d1"
+    },
+    "zip": {
+      "bytes": 1066776,
+      "sha256": "52ae4a4d11ffba3697c1d673be9fce92bbc1bcdf281148692254e38c71fc2b88"
+    }
+  },
+  {
+    "artwork": {},
+    "commit": "f89fd91008a78b809638dedda1b428c2fd275c56",
+    "files": 57,
+    "license": null,
+    "members_sha256": "debddeacef43bc0ce45c3364336e7f71d7be1325310be61394153a009d3c0d18",
+    "tag": "v0.4.0",
+    "tar": {
+      "bytes": 58331,
+      "sha256": "7bc151e27d25917436b072ec2f9c9bc004f1b5e8533577ad11985ea17609733f"
+    },
+    "zip": {
+      "bytes": 90296,
+      "sha256": "d800533145a67ab23fe5d2db0f12d01e67aa3680b18658e1977b58a6c7113c61"
+    }
+  },
+  {
+    "artwork": {},
+    "commit": "48edce5011ce8d7198c23fe47bb5018309394dfe",
+    "files": 35,
+    "license": null,
+    "members_sha256": "bde72c92037cede036dc27448396e8e7d65ff0846a092cac0e2c64b70244af89",
+    "tag": "v0.3.0",
+    "tar": {
+      "bytes": 35093,
+      "sha256": "34d319bd9574a093f6cbe2d456322ea877b75a55dd9624b30f18b1b9327193f7"
+    },
+    "zip": {
+      "bytes": 54697,
+      "sha256": "6fe998fd6d9ae80ca318ef2b9d92310013bb6d38e0b6245df433c2c34a1417ca"
+    }
+  },
+  {
+    "artwork": {},
+    "commit": "d08f512464d8994fcbabdd56f31967eb55c70672",
+    "files": 35,
+    "license": null,
+    "members_sha256": "063884d21004cfdc1318e9fd747b66dd9a3e329ab994ce3800a4552c621caa31",
+    "tag": "v0.2.0",
+    "tar": {
+      "bytes": 29690,
+      "sha256": "6863eb23b32c5429d387138356da72fdf002373d19c756346fac23e497a9c6d6"
+    },
+    "zip": {
+      "bytes": 48259,
+      "sha256": "f3c8738170805b82f8da94f0bc3f7858f71b61f8d51642c05f55cb09eb2d1e91"
+    }
+  },
+  {
+    "artwork": {},
+    "commit": "2ea6cbea720b57556b7ac55e048e74dfaeacf735",
+    "files": 31,
+    "license": null,
+    "members_sha256": "1573cd7f4e87fd4a2bf4a1177358c0322aee9d7176d020c6bfc36b34dee327b7",
+    "tag": "v0.1.0",
+    "tar": {
+      "bytes": 24293,
+      "sha256": "094ee8e9c1be82d1900f71e1ef0bba65c67d4b2819fc0adcf11581b10b915749"
+    },
+    "zip": {
+      "bytes": 40040,
+      "sha256": "f5d470b89ccb2a7dc3eae0d4139609d29f283c732b46e78939ae77925c46dcd2"
+    }
+  }
+]
