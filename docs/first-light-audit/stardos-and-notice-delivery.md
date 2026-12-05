@@ -17,16 +17,22 @@ The 34,820-byte vendored TTF exactly matches v1.000 in the initial Google Fonts 
 
 The v1.000 TTF names the copyright and gives an OFL URL. Scanning all regular members of the GitHub source archives for Edge v0.1.0, v0.1.1 and v0.1.2 and Gadget v0.1.0 and v0.2.0 found the exact font and no copy of the full grant with its reserved-name line. Source exports from Edge `84c53b7` and Gadget `2de4d9d` had the same finding. Zero is archived. Preserve the outstanding notice disposition for historical deliveries. The separate Edge amd64 gateway payload from `84c53b7` contains only its executable and redirect policy. [Tagged source archive receipts](https://github.com/01rabbit/Azazel/blob/966fe17d5ec2e3fb7643a047fb6ddd4b483fdbf1/docs/first-light-audit/evidence/tagged-archives.json)
 
-## Recipient verification pending product merges
+## Recipient verification at the product merge commits
 
-The product PRs propose the delivery paths below. Record each full merge SHA from its PR and independently verify the following recipient artifacts before recording notice delivery.
+The checked source archives and Edge Pages deployment contained the 34,820-byte v1.000 font and the 4,424-byte OFL identified above. Each checked pair matched both upstream SHA-256 values. The following SHA-256 values identify the complete archives downloaded for this verification.
 
-| Product PR | Recipient paths | Evidence to capture |
-| --- | --- | --- |
-| [Edge #629](https://github.com/01rabbit/Azazel-Edge/pull/629) | Tagged or commit-pinned source export at `fonts/StardosStencilBold-9mzn.ttf` and `fonts/StardosStencil-OFL.txt`. Standalone installation under `/opt/azazel-edge/fonts/` with the same filenames. Published Pages artifact at `fonts/StardosStencilBold.ttf` and `fonts/StardosStencil-OFL.txt`. | Source archive URL and digest, installed file readback from an authorized installation, and the successful Pages run and downloaded `github-pages` artifact ID and digest for the merged SHA. Verify both file digests for all three paths. |
-| [Gadget #27](https://github.com/01rabbit/Azazel-Gadget/pull/27) | Source checkout and GitHub source export under `fonts/` with `StardosStencilBold-9mzn.ttf` and `StardosStencil-OFL.txt`. The e-paper status renderer uses this same directory on the device. | Source archive URL and digest at the merged SHA, both file digests in the extracted tree, and readback from the same tree if used in an authorized installation. Verify the actual tag archive when a new tag ships. |
+| Recipient artifact | Retrieved archive SHA-256 |
+| --- | --- |
+| [Edge source TAR at merge `4e149c21a2382f35a366cfd2ea4b4406388608f7`](https://codeload.github.com/01rabbit/Azazel-Edge/tar.gz/4e149c21a2382f35a366cfd2ea4b4406388608f7) | `cffd9bf64d50eca55c7874db87bd5b3ecd6986445490e6105fef0dd7c46d6cfa` |
+| [Edge deployed Pages ZIP, artifact 15911107403](https://github.com/01rabbit/Azazel-Edge/actions/runs/47469931066/artifacts/15911107403) | `d917fbb00a6d7a94d63ca16505974e5cdf93b7449f9b89baf7904b7388475c3a` |
+| [Gadget source TAR at merge `31fe8dc0aeaa7ff7d074e11166cab5c889051bc5`](https://github.com/01rabbit/Azazel-Gadget/archive/31fe8dc0aeaa7ff7d074e11166cab5c889051bc5.tar.gz) | `19e26fa221dd49b3ed04822070e64fb030dbeb457328270cea044ee9ed23b4f1` |
+| [Gadget source ZIP at the same merge](https://github.com/01rabbit/Azazel-Gadget/archive/31fe8dc0aeaa7ff7d074e11166cab5c889051bc5.zip) | `ce2f1be0213acce46e90c7d358a4485537d70e30f27fca59f54844c1bcfcc922` |
 
-Until the product PRs merge and their recipient artifacts are checked, the exact merge SHAs and recipient verification remain pending. The historical archives, ownership of other inherited code, and the separate ICBM and Tamanegi findings remain open.
+**Edge.** The extracted source contained `fonts/StardosStencilBold-9mzn.ttf` and `fonts/StardosStencil-OFL.txt`. The delivery test ran the standalone installer’s directory and asset stages (2 and 7) against a temporary root and verified the hashes of both staged files. The merged Pages deployment produced the ZIP above. Its digest matched GitHub’s artifact metadata. The nested `artifact.tar` had SHA-256 `b8a3f6f4c3af8ed4d8d9c6bd45e08b495430fc11b837c4d93f1a145dd31d792e`. A local run of the archive verifier against the downloaded artifact and independent downloads of the two live files confirmed the Pages font and notice at their public paths. [Merge PR](https://github.com/01rabbit/Azazel-Edge/pull/629) · [Deployment](https://github.com/01rabbit/Azazel-Edge/actions/runs/47469931066) · [Published font](https://01rabbit.github.io/Azazel-Edge/fonts/StardosStencilBold.ttf) · [Published notice](https://01rabbit.github.io/Azazel-Edge/fonts/StardosStencil-OFL.txt)
+
+**Gadget.** The TAR metadata and ZIP comment identified the merge commit. Both extracted source trees matched, including `fonts/StardosStencilBold-9mzn.ttf` and `fonts/StardosStencil-OFL.txt`. Both files matched the pinned upstream bytes and the delivery test passed in each tree. The device renderer reads this directory from the checkout. [Merge PR](https://github.com/01rabbit/Azazel-Gadget/pull/27)
+
+**Still pending.** Read back the Edge pair under `/opt/azazel-edge/fonts/` and the Gadget pair in the active checkout when an authorized device installation takes place. Verify the actual tag archives when new releases ship. Historical archive notices, ownership of other inherited code, and the separate ICBM and Tamanegi findings remain open.
 
 Gadget #26 previously removed its Tamanegi font from the forward source tree. Its merge commit is `2de4d9d584b0e864e54e699f2ad530208f47840a`. [Gadget #26](https://github.com/01rabbit/Azazel-Gadget/pull/26)
 
