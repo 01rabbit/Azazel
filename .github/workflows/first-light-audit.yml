@@ -77,9 +77,10 @@ jobs:
         shell: bash
         run: |
           if [[ -n "$ARTIFACT_RUN$ARTIFACT_ID" ]]; then
-            [[ "$ARTIFACT_RUN" =~ ^[1-9][0-9]*$ && "$ARTIFACT_ID" =~ ^[1-9][0-9]*$ ]]
+            python3 -B dev/first-light-83/check_staging_run.py "$ARTIFACT_RUN" "$ARTIFACT_ID" "$GITHUB_SHA"
           fi
         env:
+          GH_TOKEN: ${{ github.token }}
           ARTIFACT_RUN: ${{ inputs.artifact_run }}
           ARTIFACT_ID: ${{ inputs.artifact_id }}
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
