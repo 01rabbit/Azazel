@@ -1,0 +1,204 @@
+{
+  "candidate": "CF-20",
+  "profiles": {
+    "debian-uefi-amd64": {
+      "architecture": "amd64",
+      "binaryVolume": {
+        "expectedSha256": "575aa6b7014ff0daae2f8b926c2614b29d86a85c09c0bb94efe1c836e48ce7aa",
+        "observed": {
+          "sha256": "575aa6b7014ff0daae2f8b926c2614b29d86a85c09c0bb94efe1c836e48ce7aa",
+          "size": 197406720
+        },
+        "reviewedName": "pilot-prereqs-uefi-amd64-v2.tar"
+      },
+      "builtUsingSourceFiles": [
+        {
+          "expected": {
+            "sha256": "e3f3bec0723f780d9ef2a2b3215aea25d34c61cd884f1f858c9708a846c4f8f9",
+            "size": 1999304
+          },
+          "observed": {
+            "sha256": "e3f3bec0723f780d9ef2a2b3215aea25d34c61cd884f1f858c9708a846c4f8f9",
+            "size": 1999304
+          },
+          "path": "built-using-source/linux@6.12.117-1/linux_6.12.117-1.debian.tar.xz",
+          "sourceVersion": "linux@6.12.117-1"
+        },
+        {
+          "expected": {
+            "sha256": "041c7af261546dbad4ee57ccb237f02a8697b762be34aed2e1617ed49595942a",
+            "size": 290418
+          },
+          "observed": {
+            "sha256": "041c7af261546dbad4ee57ccb237f02a8697b762be34aed2e1617ed49595942a",
+            "size": 290418
+          },
+          "path": "built-using-source/linux@6.12.117-1/linux_6.12.117-1.dsc",
+          "sourceVersion": "linux@6.12.117-1"
+        },
+        {
+          "expected": {
+            "sha256": "77cf7a48a73aeaa7cf4f94cb6d17f8fe545bf33a5dd8a56d6428db3a54645c74",
+            "size": 151928652
+          },
+          "observed": {
+            "sha256": "77cf7a48a73aeaa7cf4f94cb6d17f8fe545bf33a5dd8a56d6428db3a54645c74",
+            "size": 151928652
+          },
+          "path": "built-using-source/linux@6.12.117-1/linux_6.12.117.orig.tar.xz",
+          "sourceVersion": "linux@6.12.117-1"
+        },
+        {
+          "expected": {
+            "sha256": "cf18b57e9a0a5c5f816facd5905e5c8dce0f99d2598b8416dab46b0064ba2cd2",
+            "size": 7228
+          },
+          "observed": {
+            "sha256": "cf18b57e9a0a5c5f816facd5905e5c8dce0f99d2598b8416dab46b0064ba2cd2",
+            "size": 7228
+          },
+          "path": "built-using-source/lzo2@2.10-3/lzo2_2.10-3.debian.tar.xz",
+          "sourceVersion": "lzo2@2.10-3"
+        },
+        {
+          "expected": {
+            "sha256": "d3efa3ce5107bafda50ca2769e4ad896a34f7ed0b70600c1d986d6937898786c",
+            "size": 1923
+          },
+          "observed": {
+            "sha256": "d3efa3ce5107bafda50ca2769e4ad896a34f7ed0b70600c1d986d6937898786c",
+            "size": 1923
+          },
+          "path": "built-using-source/lzo2@2.10-3/lzo2_2.10-3.dsc",
+          "sourceVersion": "lzo2@2.10-3"
+        },
+        {
+          "expected": {
+            "sha256": "c0f892943208266f9b6543b3ae308fab6284c5c90e627931446fb49b4221a072",
+            "size": 600622
+          },
+          "observed": {
+            "sha256": "c0f892943208266f9b6543b3ae308fab6284c5c90e627931446fb49b4221a072",
+            "size": 600622
+          },
+          "path": "built-using-source/lzo2@2.10-3/lzo2_2.10.orig.tar.gz",
+          "sourceVersion": "lzo2@2.10-3"
+        }
+      ],
+      "directSourceFiles": 484,
+      "noticeSummary": {
+        "binaryPackages": 248,
+        "copyrightsResolved": 248,
+        "missingBuildSourceVersions": [],
+        "noticeFiles": 259,
+        "unresolvedCommonLicenseReferences": [],
+        "unresolvedCopyrights": []
+      },
+      "privateRecipientReceiptSha256": "df50393ae26cdf9b2a0709017c738ced2382a4673bd701944e98b8f6d146f6b5",
+      "publisherManifest": {
+        "sha256": "49a59631a5c58a6c858c2c396c369421abe44d3a14c6da6e791bd3a6ea104246",
+        "verifiedFiles": 755
+      }
+    },
+    "debian-wifi-amd64": {
+      "architecture": "amd64",
+      "binaryVolume": {
+        "expectedSha256": "750609bea877031f05edc7f91bdff6200f5c95bccd248ce26188ad14dcf6b65b",
+        "observed": {
+          "sha256": "750609bea877031f05edc7f91bdff6200f5c95bccd248ce26188ad14dcf6b65b",
+          "size": 200683520
+        },
+        "reviewedName": "gateway-prereqs-debian13-amd64-wifi.tar"
+      },
+      "builtUsingSourceFiles": [
+        {
+          "expected": {
+            "sha256": "e3f3bec0723f780d9ef2a2b3215aea25d34c61cd884f1f858c9708a846c4f8f9",
+            "size": 1999304
+          },
+          "observed": {
+            "sha256": "e3f3bec0723f780d9ef2a2b3215aea25d34c61cd884f1f858c9708a846c4f8f9",
+            "size": 1999304
+          },
+          "path": "built-using-source/linux@6.12.117-1/linux_6.12.117-1.debian.tar.xz",
+          "sourceVersion": "linux@6.12.117-1"
+        },
+        {
+          "expected": {
+            "sha256": "041c7af261546dbad4ee57ccb237f02a8697b762be34aed2e1617ed49595942a",
+            "size": 290418
+          },
+          "observed": {
+            "sha256": "041c7af261546dbad4ee57ccb237f02a8697b762be34aed2e1617ed49595942a",
+            "size": 290418
+          },
+          "path": "built-using-source/linux@6.12.117-1/linux_6.12.117-1.dsc",
+          "sourceVersion": "linux@6.12.117-1"
+        },
+        {
+          "expected": {
+            "sha256": "77cf7a48a73aeaa7cf4f94cb6d17f8fe545bf33a5dd8a56d6428db3a54645c74",
+            "size": 151928652
+          },
+          "observed": {
+            "sha256": "77cf7a48a73aeaa7cf4f94cb6d17f8fe545bf33a5dd8a56d6428db3a54645c74",
+            "size": 151928652
+          },
+          "path": "built-using-source/linux@6.12.117-1/linux_6.12.117.orig.tar.xz",
+          "sourceVersion": "linux@6.12.117-1"
+        },
+        {
+          "expected": {
+            "sha256": "cf18b57e9a0a5c5f816facd5905e5c8dce0f99d2598b8416dab46b0064ba2cd2",
+            "size": 7228
+          },
+          "observed": {
+            "sha256": "cf18b57e9a0a5c5f816facd5905e5c8dce0f99d2598b8416dab46b0064ba2cd2",
+            "size": 7228
+          },
+          "path": "built-using-source/lzo2@2.10-3/lzo2_2.10-3.debian.tar.xz",
+          "sourceVersion": "lzo2@2.10-3"
+        },
+        {
+          "expected": {
+            "sha256": "d3efa3ce5107bafda50ca2769e4ad896a34f7ed0b70600c1d986d6937898786c",
+            "size": 1923
+          },
+          "observed": {
+            "sha256": "d3efa3ce5107bafda50ca2769e4ad896a34f7ed0b70600c1d986d6937898786c",
+            "size": 1923
+          },
+          "path": "built-using-source/lzo2@2.10-3/lzo2_2.10-3.dsc",
+          "sourceVersion": "lzo2@2.10-3"
+        },
+        {
+          "expected": {
+            "sha256": "c0f892943208266f9b6543b3ae308fab6284c5c90e627931446fb49b4221a072",
+            "size": 600622
+          },
+          "observed": {
+            "sha256": "c0f892943208266f9b6543b3ae308fab6284c5c90e627931446fb49b4221a072",
+            "size": 600622
+          },
+          "path": "built-using-source/lzo2@2.10-3/lzo2_2.10.orig.tar.gz",
+          "sourceVersion": "lzo2@2.10-3"
+        }
+      ],
+      "directSourceFiles": 504,
+      "noticeSummary": {
+        "binaryPackages": 257,
+        "copyrightsResolved": 257,
+        "missingBuildSourceVersions": [],
+        "noticeFiles": 268,
+        "unresolvedCommonLicenseReferences": [],
+        "unresolvedCopyrights": []
+      },
+      "privateRecipientReceiptSha256": "2f305e8a8dbe4678b891c40c43c652a4fe3199acb5e9452ea4e365429d4cb43b",
+      "publisherManifest": {
+        "sha256": "ac3cc292c42853bed90999da09ec1cea25e43820935304ff3916dd810bbc2979",
+        "verifiedFiles": 784
+      }
+    }
+  },
+  "scope": "internal-recipient-byte-and-notice-verification"
+}
