@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title">
+  <title id="title">Azazel — Cyber Scapegoat Gateway</title>
+  <rect width="960" height="360" rx="12" fill="#101923"/>
+  <path d="M56 246h848" stroke="#83bcf0" stroke-width="4"/>
+  <g fill="#f3f7fa" font-family="sans-serif">
+    <text x="56" y="161" font-size="100" font-weight="700" letter-spacing="9">AZAZEL</text>
+    <text x="60" y="218" font-size="42">Cyber Scapegoat Gateway</text>
+  </g>
+  <text x="60" y="299" fill="#b4cbe0" font-family="sans-serif" font-size="28">Azazel Series</text>
+</svg>

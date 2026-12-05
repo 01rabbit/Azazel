@@ -8,7 +8,7 @@ nav_exclude: true
   <p class="az-kicker">Cyber Scapegoat Gateway</p>
   <h1>思想を先に、制御を常に。</h1>
   <p class="az-lead">Azazelは命名規則 <code>Azazel-&lt;Form&gt; &lt;Role&gt;</code> を採用し、決定論的なローカル判断を軸に、サイバー空間で遅滞行動を実装します。</p>
-  <img src="{{ site.baseurl }}/assets/images/azazel-banner.png" alt="Azazel System Banner" />
+  <img src="{{ site.baseurl }}/assets/branding/azazel-series-banner.svg" alt="Azazel System Banner" />
   <p class="az-badges">
     <a href="https://github.com/01rabbit/Azazel-Edge/releases"><img alt="Azazel-Edge release" src="https://img.shields.io/github/v/release/01rabbit/Azazel-Edge?display_name=tag&label=Azazel-Edge&color=00c2d7"></a>
     <a href="https://github.com/01rabbit/Azazel-Gadget/releases"><img alt="Azazel-Gadget release" src="https://img.shields.io/github/v/release/01rabbit/Azazel-Gadget?display_name=tag&label=Azazel-Gadget&color=00c2d7"></a>

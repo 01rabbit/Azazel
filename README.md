@@ -1,6 +1,6 @@
 # Azazel-<Form> <Role> - Cyber Scapegoat Gateway
 
-![Azazel System Banner](docs/assets/images/azazel-banner.png)
+![Azazel System Banner](docs/assets/branding/azazel-series-banner.svg)
 
 ## Development Status
 
