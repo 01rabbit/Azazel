@@ -27,6 +27,10 @@ SURICATA_NOMINATION = {
     "path": "evidence/gateway/cf20-wifi-nomination.json",
     "sha256": "b696df90abb5a92ac7960d97a580ef09efded135a88ae31c67ab190ac5fafb48",
 }
+CF20_OWNER_APPROVAL = {
+    "path": "attestations/cf20-first-light-owner-decision.json",
+    "sha256": "23a00041806501331755a41dbc1967f98523b03b5bf6faae605a483ba10db847",
+}
 DISTRIBUTION_KINDS = {
     "runtime", "development", "build", "optional", "os", "oci", "native",
     "rules", "data",
@@ -748,15 +752,32 @@ def verify_candidate_regression(path, scope, implementation, label):
     require(covered == implementation.keys(), f"{label}/regression: missing implementing repository results")
 
 
-def verify_candidate(root, name, entry, repositories):
+def load_cf20_owner_approval(root):
+    path = evidence_paths(root, {"review": CF20_OWNER_APPROVAL}, "CF-20 owner approval")["review"]
+    approval = read_json(path)
+    object_keys(approval["decisions"], CANDIDATES - {"Oxylabs"}, "CF-20 owner decisions")
+    require(approval["nomination"] == SURICATA_NOMINATION,
+            "CF-20 owner approval must name the exact nominated delivery")
+    return approval
+
+
+def verify_candidate(root, name, entry, repositories, *, cf20_approval=None):
     object_keys(entry, {"decision", "reason", "evidence"}, name)
     nonempty(entry["reason"], f"{name}/reason")
     decision = entry["decision"]
     require(decision in ("pending", "adopted", "rejected", "unnecessary"), f"{name}: invalid decision")
     paths = evidence_paths(root, entry["evidence"], name)
+    required = {"design"}
+    if cf20_approval is not None and name in cf20_approval["decisions"]:
+        require(decision == cf20_approval["decisions"][name],
+                f"{name}: decision differs from the approved CF-20 disposition")
+        require(entry["evidence"].get("owner_approval") == CF20_OWNER_APPROVAL,
+                f"{name}: decision requires the exact CF-20 owner approval receipt")
+        require(entry["evidence"].get("design") == cf20_approval["decision_packet"],
+                f"{name}: decision requires the approved CF-20 decision packet")
+        required.add("owner_approval")
     if decision == "pending":
         return f"{name}: {entry['reason']}"
-    required = {"design"}
     scope = {"candidate": name, "decision": decision}
     nominated_suricata = name == "Suricata" and decision == "adopted"
     if decision == "adopted":
@@ -826,6 +847,7 @@ def verify(index_path, artifact_dir=None, staging_plan=None):
     object_keys(candidates, CANDIDATES, "candidates")
     root = index_path.resolve().parent
     verify_evidence_manifest(root)
+    cf20_approval = load_cf20_owner_approval(root)
     blockers = []
     if staging_plan is None:
         staging_plan = {}
@@ -849,7 +871,7 @@ def verify(index_path, artifact_dir=None, staging_plan=None):
             if blocker:
                 blockers.append(blocker)
     for name, entry in candidates.items():
-        blocker = verify_candidate(root, name, entry, repositories)
+        blocker = verify_candidate(root, name, entry, repositories, cf20_approval=cf20_approval)
         if blocker:
             blockers.append(blocker)
     if artifact_dir is not None:

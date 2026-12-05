@@ -1,0 +1,40 @@
+{
+  "artifacts": {
+    "design": {
+      "path": "cf20-adoption-decisions.md",
+      "sha256": "2bb29b56425042f64c799395a00d74d83e4a430cc2b697505a7a2b3cf8ca198d"
+    },
+    "implementation": {
+      "path": "evidence/gateway/cf20-wifi-tool-packages.json",
+      "sha256": "ce7e010b7117ecbbe46be62a36d12dded7807114e00e4aa9d3aa860232a9c437"
+    },
+    "nomination": {
+      "path": "evidence/gateway/cf20-wifi-nomination.json",
+      "sha256": "b696df90abb5a92ac7960d97a580ef09efded135a88ae31c67ab190ac5fafb48"
+    },
+    "owner_approval": {
+      "path": "attestations/cf20-first-light-owner-decision.json",
+      "sha256": "23a00041806501331755a41dbc1967f98523b03b5bf6faae605a483ba10db847"
+    },
+    "regression": {
+      "path": "evidence/gateway/cf20-suricata-regression.json",
+      "sha256": "cef4acad37ceebce6671d1afb0492a8d17a8f433bc98944f41150cd9ef94d434"
+    }
+  },
+  "checks": {
+    "design": "passed",
+    "implementation": {
+      "Azazel-Edge": "01bd24e6a64287efe76e2fe10723243efd422e65",
+      "Azazel-Nexus": "a4f2249726a81d4ca9ab5e38e418c1b95748c026"
+    },
+    "regression": "passed"
+  },
+  "open_items": [],
+  "result": "accepted",
+  "reviewer": "01rabbit approved decision scope at https://github.com/01rabbit/Azazel/pull/122#pullrequestreview-6202262939",
+  "scope": {
+    "candidate": "Suricata",
+    "decision": "adopted",
+    "nomination_sha256": "b696df90abb5a92ac7960d97a580ef09efded135a88ae31c67ab190ac5fafb48"
+  }
+}

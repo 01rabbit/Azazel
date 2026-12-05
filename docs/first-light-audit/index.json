@@ -1,58 +1,58 @@
 {
   "candidates": {
     "DFIR-IRIS": {
-      "decision": "pending",
+      "decision": "unnecessary",
       "evidence": {
-        "candidate_review": {
-          "path": "cf20-wifi-adoption.md",
-          "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
-        },
-        "decision_packet": {
+        "design": {
           "path": "cf20-adoption-decisions.md",
           "sha256": "2bb29b56425042f64c799395a00d74d83e4a430cc2b697505a7a2b3cf8ca198d"
         },
+        "owner_approval": {
+          "path": "attestations/cf20-first-light-owner-decision.json",
+          "sha256": "23a00041806501331755a41dbc1967f98523b03b5bf6faae605a483ba10db847"
+        },
         "review": {
-          "path": "adoption.md",
-          "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
+          "path": "attestations/cf20-first-light-dfir-iris.json",
+          "sha256": "b58be8e23e915739383e1d94d36bdac9ea0830ea61a63ed426edd24d6ed9b270"
         }
       },
-      "reason": "Ratify reuse of the tested MIO wheel\u2019s bounded local case workflow without a new case interchange format or external application before First Light."
+      "reason": "The nominated MIO wheel already provides bounded local case import, timeline and reporting. First Light requires no new case interchange format or external application."
     },
     "Falco": {
-      "decision": "pending",
+      "decision": "unnecessary",
       "evidence": {
-        "candidate_review": {
-          "path": "cf20-wifi-adoption.md",
-          "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
-        },
-        "decision_packet": {
+        "design": {
           "path": "cf20-adoption-decisions.md",
           "sha256": "2bb29b56425042f64c799395a00d74d83e4a430cc2b697505a7a2b3cf8ca198d"
         },
+        "owner_approval": {
+          "path": "attestations/cf20-first-light-owner-decision.json",
+          "sha256": "23a00041806501331755a41dbc1967f98523b03b5bf6faae605a483ba10db847"
+        },
         "review": {
-          "path": "adoption.md",
-          "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
+          "path": "attestations/cf20-first-light-falco.json",
+          "sha256": "0efc80248ce229e09c4910f706bbfc2d816b1808587ea68f87f08309351e3797"
         }
       },
-      "reason": "Ratify the existing gateway observation-withdrawal checks and Deception-owned isolation monitoring without a new monitoring increment or resident Falco before First Light."
+      "reason": "The pilot uses its gateway observation-withdrawal checks. Isolation-drift monitoring belongs to the Deception profile. First Light requires no new detector or resident Falco."
     },
     "OpenCTI": {
-      "decision": "pending",
+      "decision": "unnecessary",
       "evidence": {
-        "candidate_review": {
-          "path": "cf20-wifi-adoption.md",
-          "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
-        },
-        "decision_packet": {
+        "design": {
           "path": "cf20-adoption-decisions.md",
           "sha256": "2bb29b56425042f64c799395a00d74d83e4a430cc2b697505a7a2b3cf8ca198d"
         },
+        "owner_approval": {
+          "path": "attestations/cf20-first-light-owner-decision.json",
+          "sha256": "23a00041806501331755a41dbc1967f98523b03b5bf6faae605a483ba10db847"
+        },
         "review": {
-          "path": "adoption.md",
-          "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
+          "path": "attestations/cf20-first-light-opencti.json",
+          "sha256": "c1097dafe9b902234815e6a2b0c65fcc9384704096043871435e099b49f90d1f"
         }
       },
-      "reason": "Ratify reuse of the existing STIX subset in Knowledge without a new STIX mapping, CTI feed or OpenCTI application for this nomination."
+      "reason": "Knowledge's existing STIX subset covers the relevant baseline in its own profile. The nomination requires no new STIX mapping, CTI feed or OpenCTI application."
     },
     "Oxylabs": {
       "decision": "rejected",
@@ -69,120 +69,124 @@
       "reason": "The owner expressly rejected this candidate in Azazel #83."
     },
     "Sigma": {
-      "decision": "pending",
+      "decision": "unnecessary",
       "evidence": {
-        "candidate_review": {
-          "path": "cf20-wifi-adoption.md",
-          "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
-        },
-        "decision_packet": {
+        "design": {
           "path": "cf20-adoption-decisions.md",
           "sha256": "2bb29b56425042f64c799395a00d74d83e4a430cc2b697505a7a2b3cf8ca198d"
+        },
+        "owner_approval": {
+          "path": "attestations/cf20-first-light-owner-decision.json",
+          "sha256": "23a00041806501331755a41dbc1967f98523b03b5bf6faae605a483ba10db847"
         },
         "review": {
-          "path": "adoption.md",
-          "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
+          "path": "attestations/cf20-first-light-sigma.json",
+          "sha256": "77fba03c66180d3415ab889102e0e2c1e080542c89757ee9d8379e1ca5471188"
         }
       },
-      "reason": "Ratify reuse of the first-party rule subset in its owning profiles without a new rule field, pySigma or external rule corpus before First Light."
+      "reason": "The first-party rule subset remains available in its owning profiles. First Light requires no new rule field, pySigma or external rule corpus."
     },
     "Suricata": {
-      "decision": "pending",
+      "decision": "adopted",
       "evidence": {
-        "candidate_review": {
-          "path": "cf20-wifi-adoption.md",
-          "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
-        },
-        "decision_packet": {
+        "design": {
           "path": "cf20-adoption-decisions.md",
           "sha256": "2bb29b56425042f64c799395a00d74d83e4a430cc2b697505a7a2b3cf8ca198d"
+        },
+        "implementation": {
+          "path": "evidence/gateway/cf20-wifi-tool-packages.json",
+          "sha256": "ce7e010b7117ecbbe46be62a36d12dded7807114e00e4aa9d3aa860232a9c437"
         },
         "nomination": {
           "path": "evidence/gateway/cf20-wifi-nomination.json",
           "sha256": "b696df90abb5a92ac7960d97a580ef09efded135a88ae31c67ab190ac5fafb48"
+        },
+        "owner_approval": {
+          "path": "attestations/cf20-first-light-owner-decision.json",
+          "sha256": "23a00041806501331755a41dbc1967f98523b03b5bf6faae605a483ba10db847"
         },
         "regression": {
           "path": "evidence/gateway/cf20-suricata-regression.json",
           "sha256": "cef4acad37ceebce6671d1afb0492a8d17a8f433bc98944f41150cd9ef94d434"
         },
         "review": {
-          "path": "adoption.md",
-          "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
+          "path": "attestations/cf20-first-light-suricata.json",
+          "sha256": "1dbe3d743497119731e9c2ad5b74d952c479506fccef4b87957e80b9b4ea39cb"
         }
       },
-      "reason": "Ratify adoption of the existing packaged Suricata gateway observer for I0\u2013I3 without a new increment. The exact nominated Edge and Nexus software regression record is ready."
+      "reason": "Use the existing nominated Debian Suricata observer through the native Edge gateway path for I0–I3. No new Suricata integration is required."
     },
     "Velociraptor": {
-      "decision": "pending",
+      "decision": "unnecessary",
       "evidence": {
-        "candidate_review": {
-          "path": "cf20-wifi-adoption.md",
-          "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
-        },
-        "decision_packet": {
+        "design": {
           "path": "cf20-adoption-decisions.md",
           "sha256": "2bb29b56425042f64c799395a00d74d83e4a430cc2b697505a7a2b3cf8ca198d"
         },
+        "owner_approval": {
+          "path": "attestations/cf20-first-light-owner-decision.json",
+          "sha256": "23a00041806501331755a41dbc1967f98523b03b5bf6faae605a483ba10db847"
+        },
         "review": {
-          "path": "adoption.md",
-          "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
+          "path": "attestations/cf20-first-light-velociraptor.json",
+          "sha256": "0579bcb634a102ca463bc47b05f66e9a40f4cc67e5cb7b2f6bcfabb7bfb1bee4"
         }
       },
-      "reason": "Ratify reuse of the tested MIO wheel\u2019s bounded static evidence import without a new external collector, record format or live ingress before First Light."
+      "reason": "The tested MIO wheel already provides bounded static evidence import for supported inputs. First Light requires no new external collector, record format or live ingress."
     },
     "Wazuh": {
-      "decision": "pending",
+      "decision": "unnecessary",
       "evidence": {
-        "candidate_review": {
-          "path": "cf20-wifi-adoption.md",
-          "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
-        },
-        "decision_packet": {
+        "design": {
           "path": "cf20-adoption-decisions.md",
           "sha256": "2bb29b56425042f64c799395a00d74d83e4a430cc2b697505a7a2b3cf8ca198d"
         },
+        "owner_approval": {
+          "path": "attestations/cf20-first-light-owner-decision.json",
+          "sha256": "23a00041806501331755a41dbc1967f98523b03b5bf6faae605a483ba10db847"
+        },
         "review": {
-          "path": "adoption.md",
-          "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
+          "path": "attestations/cf20-first-light-wazuh.json",
+          "sha256": "8d0043d033d94417cb8a9263b6f68e123b9d3124f42c108055da760a5ed8e9f6"
         }
       },
-      "reason": "Ratify Nexus incident status/UI and audit as sufficient for I0\u2013I3, with endpoint forwarding optional in its owning profile and richer SOC presentation tracked in Edge #548."
+      "reason": "Nexus incident status/UI and audit cover I0–I3. Endpoint forwarding stays optional in its own profile and richer SOC presentation remains in Edge #548."
     },
     "YARA-X": {
-      "decision": "pending",
+      "decision": "unnecessary",
       "evidence": {
-        "candidate_review": {
-          "path": "cf20-wifi-adoption.md",
-          "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
-        },
-        "decision_packet": {
+        "design": {
           "path": "cf20-adoption-decisions.md",
           "sha256": "2bb29b56425042f64c799395a00d74d83e4a430cc2b697505a7a2b3cf8ca198d"
         },
+        "owner_approval": {
+          "path": "attestations/cf20-first-light-owner-decision.json",
+          "sha256": "23a00041806501331755a41dbc1967f98523b03b5bf6faae605a483ba10db847"
+        },
         "review": {
-          "path": "adoption.md",
-          "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
+          "path": "attestations/cf20-first-light-yara-x.json",
+          "sha256": "af0c725e026b3a74f58d8aca98d46d36a2655bc9ce6d149eb7e701280556ec34"
         }
       },
-      "reason": "Ratify excluding the upstream library from this nomination for lack of a required file or rule gap. The general library hold remains in Azazel #83."
+      "reason": "No required file or rule gap justifies the upstream library in this nomination. The general hold stays in Azazel #83."
     },
     "Zeek": {
-      "decision": "pending",
+      "decision": "unnecessary",
       "evidence": {
-        "candidate_review": {
-          "path": "cf20-wifi-adoption.md",
-          "sha256": "c76905578e905aa26d37a4a8d2fa5ed2ae48284a435ac76f30b9fcd48c475393"
-        },
-        "decision_packet": {
+        "design": {
           "path": "cf20-adoption-decisions.md",
           "sha256": "2bb29b56425042f64c799395a00d74d83e4a430cc2b697505a7a2b3cf8ca198d"
         },
+        "owner_approval": {
+          "path": "attestations/cf20-first-light-owner-decision.json",
+          "sha256": "23a00041806501331755a41dbc1967f98523b03b5bf6faae605a483ba10db847"
+        },
         "review": {
-          "path": "adoption.md",
-          "sha256": "9d10a7f4c6e780fdab360243e0b97f587413d0f6f6593bdf958aa1b9fe9807e0"
+          "path": "attestations/cf20-first-light-zeek.json",
+          "sha256": "974916fb92a5c1dea1a91003ce5dab09d4c4931ab0645ecfd71f6c57d70cc3ba"
         }
       },
-      "reason": "Ratify that the existing EVE alert path meets the pilot observation scope. Carry any demonstrated session-observation gap in Edge #547."
+      "reason": "The existing Suricata EVE alert path covers the pilot observation scope. Any demonstrated session-observation gap remains in Edge #547."
     }
   },
   "repositories": {
@@ -198,6 +202,10 @@
               "path": "batch-history.md",
               "sha256": "8ca738d7795271268ece6687ec48ed8365609cb51fa039cfa5ce3b9d744de00e"
             },
+            "deployment_readback": {
+              "path": "evidence/platforms/batch-history/umbrella-pages-pr122-receipt.json",
+              "sha256": "fadfc847525977ae079e590cca66ade787d7194f9500bff79d569d4151351778"
+            },
             "review": {
               "path": "evidence/platforms/README.md",
               "sha256": "9020129819984fa347d476bec1a5154814b851355a59d1d0dd69544710939dee"
@@ -207,7 +215,7 @@
               "sha256": "f4c0bb4d46cd83acf230b84d028d5169ffef72ff9e03b78a8b58efcef3852932"
             }
           },
-          "reason": "The deployed forward build at a13a7e0 matched the pinned theme and verified notices and retired artwork bytes. The current audit still pins the historical site. Nominate and verify the post-merge artifact with the original normalize.css notice, theme photo attribution and reviewed build and browser dependencies.",
+          "reason": "The deployed #122 build at 6fe9b48 delivered the original normalize.css notice and photo attribution. Its 18 sampled live URLs matched the official artifact. Nominate the forward build for this historical profile and finish reviewing its build and browser dependencies.",
           "status": "blocked"
         },
         "azazel-source": {
@@ -571,6 +579,10 @@
             "batch_review": {
               "path": "batch-core.md",
               "sha256": "a672735af587c830390ce6476cef0257c3839fceacd9e603cd18bf3748d18dff"
+            },
+            "native_terms": {
+              "path": "evidence/gateway/cf20-edge-native-terms.md",
+              "sha256": "160c57e10df64ac37c4847e6df68c41b81eed580d84be3fcef6afb62df60b8a7"
             },
             "review": {
               "path": "evidence/gateway/README.md",
@@ -1289,6 +1301,10 @@
             "source-delivery-rehearsal": {
               "path": "evidence/gateway/debian-wifi-source-receipt.json",
               "sha256": "92f437d84d8652d05cc1cdc9a6817610691a2c7d3fc5d417db4961cc1cbb53be"
+            },
+            "suricata_sources": {
+              "path": "evidence/gateway/cf20-suricata-source-review.md",
+              "sha256": "85c18a1523e90dd5fbe5cc5c2ef71d6f00d3529d2481698e17f25be85b038a33"
             }
           },
           "reason": "The selected Wi-Fi volume matches the nomination and internal read-back resolved all 257 package copyrights, 504 source files and six extra Built-Using files. Review the original package grants and confirm that actual release recipients can obtain the exact binary, corresponding sources and notices by the authorized conveyance method.",
