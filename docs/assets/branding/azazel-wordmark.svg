@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="104" viewBox="0 0 360 104" role="img" aria-labelledby="title">
+  <title id="title">Azazel</title>
+  <rect width="360" height="104" rx="8" fill="#101923"/>
+  <path d="M27 80h306" stroke="#83bcf0" stroke-width="3"/>
+  <text x="25" y="66" fill="#f3f7fa" font-family="sans-serif" font-size="54" font-weight="700" letter-spacing="5">AZAZEL</text>
+</svg>

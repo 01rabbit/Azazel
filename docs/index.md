@@ -9,7 +9,7 @@ nav_exclude: false
   <p class="az-kicker">Cyber Scapegoat Gateway</p>
   <h1>Doctrine First. Control Always.</h1>
   <p class="az-lead">Azazel uses the naming standard <code>Azazel-&lt;Form&gt; &lt;Role&gt;</code> and applies delaying action to cyberspace through deterministic local decisions.</p>
-  <img src="{{ site.baseurl }}/assets/images/azazel-banner.png" alt="Azazel System Banner" />
+  <img src="{{ site.baseurl }}/assets/branding/azazel-series-banner.svg" alt="Azazel System Banner" />
   <p class="az-badges">
     <a href="https://github.com/01rabbit/Azazel-Edge/releases"><img alt="Azazel-Edge release" src="https://img.shields.io/github/v/release/01rabbit/Azazel-Edge?display_name=tag&label=Azazel-Edge&color=00c2d7"></a>
     <a href="https://github.com/01rabbit/Azazel-Gadget/releases"><img alt="Azazel-Gadget release" src="https://img.shields.io/github/v/release/01rabbit/Azazel-Gadget?display_name=tag&label=Azazel-Gadget&color=00c2d7"></a>

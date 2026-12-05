@@ -6,7 +6,7 @@ search_enabled: true
 aux_links:
   "View on GitHub":
     - "//github.com/01rabbit/Azazel"
-logo: /assets/images/Azazel_logo.PNG
+logo: /assets/branding/azazel-wordmark.svg
 lang: en
 plugins: []
 exclude:
