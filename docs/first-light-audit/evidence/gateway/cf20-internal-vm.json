@@ -1,0 +1,74 @@
+{
+  "active-status": {
+    "edge_package_digest_verified": true,
+    "edge_ready": false,
+    "gateway_gate": "unavailable",
+    "issuer_authenticated": true,
+    "passive_gate": "ready",
+    "revocation_status": "none",
+    "rollback_floor": "held",
+    "status_schema": "azazel-nexus/status-view/4"
+  },
+  "candidate_guest_verify": "pass",
+  "corrected-start-status": {
+    "edge_package_digest_verified": true,
+    "edge_ready": false,
+    "gateway_gate": "unavailable",
+    "issuer_authenticated": true,
+    "passive_gate": "ready",
+    "revocation_status": "none",
+    "rollback_floor": "held",
+    "status_schema": "azazel-nexus/status-view/4"
+  },
+  "debian_prerequisites_signed_offline_install": "pass",
+  "evidence_sha256": {
+    "activation.log": "f6f829f6a8997d877370786c477198197992612ea7df99ebed3e0ceac8d66a9e",
+    "commissioning.log": "c7e2a65e6866d2fb43faccdca19a9b61bba76d1cb1e8a3447e75919bc1ad4f85",
+    "corrected-probe-order.log": "0e08dfd37d765a5a0c85dd4c604fa215f25c023794894c41b2b1e93341b3a546",
+    "debian-install.log": "7786eadc2a7e2c095df104af6b74cd9b951d63e5fdb3f88afdccc6a6f4e97152",
+    "debian-python.log": "63571da7a5b5279180840769552c5af19b83d27a570760d53b10e2c2b457fb88",
+    "drift-corrected.log": "1f211c4c3233fb8b5a276bd0c968ea2b845afdae15ae0bdde0e2bb38039af098",
+    "drift.log": "bbdd1c0f66e59a74f32f46098a9676b90b67bf96fba4150a25f9e0a49f226488",
+    "guest-identity.log": "0876d66c5e489e693945a63e26991d2b0318cac2068c7f2a4e612b18f91184d6",
+    "guest-nomination.log": "41f5240a5cdc329eb5c897deb385693387ad1acf670d9e91da89c8ce63ee2659",
+    "live-corrected.log": "d7a6d89136ac2e681e3801a6730441006b1e7fe8cffc40470ce8b2ec3044374c",
+    "live.log": "f7a940a5292d69cad45ddf7a143fb8569354b6c57e1a499697f8598c66b55650",
+    "nexus-initial-unit-state.log": "872d36f261c317e49cf000a92a45969e4465c6a2aa7dc0a92ebd39aa271c7d83",
+    "nexus-install.log": "c056dcb1bbc615d73eeb5d967a25b8f3782a6a2822e16cc2d76308cb486a1602",
+    "nexus-missing-venv-refusal.log": "20b24169e24acda5ed86a1dcbe1d128f794243e8f7e293460abb7b7ba4f7e38d",
+    "platform.log": "e465a8fdb9f494507668da59e3e21a45b7c656b9cd39d0244cc71af7ea4f0b90",
+    "probe-order.log": "35cf0542c36e390310235aa2fda33f3ad28e13a73856a277f2a2efcac8995d8d",
+    "recovery.log": "e08f4bcd8073a5094e5ff5a69c2f1d9d3bd5c6e52e4a02cc6f04e54be5c7722e",
+    "roles.log": "c73f1489fd860e8e9e8ec0c99411680c9ddee795bf8ab428548c73a04b471cb9"
+  },
+  "final-status": {
+    "edge_package_digest_verified": true,
+    "edge_ready": false,
+    "gateway_gate": "unavailable",
+    "issuer_authenticated": true,
+    "passive_gate": "ready",
+    "revocation_status": "none",
+    "rollback_floor": "held",
+    "status_schema": "azazel-nexus/status-view/4"
+  },
+  "imports": "pass",
+  "nexus_installer_exit": 0,
+  "nexus_manifest_sha256": "3dc52991a7a97a57c45b99eb1f70b610dda39bf362be60d5e444fbc1d0c39663",
+  "nexus_outer_bundle_authenticated": false,
+  "observed_platform": {
+    "platform_profile_id": "debian-13-amd64-cp313",
+    "purpose": "deployment-baseline"
+  },
+  "pip_check": "pass",
+  "preactivation-status": {
+    "edge_package_digest_verified": true,
+    "edge_ready": false,
+    "gateway_gate": "unavailable",
+    "issuer_authenticated": true,
+    "passive_gate": "unavailable",
+    "revocation_status": "none",
+    "rollback_floor": "absent",
+    "status_schema": "azazel-nexus/status-view/4"
+  },
+  "wheels": 11
+}

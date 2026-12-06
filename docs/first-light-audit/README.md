@@ -5,7 +5,7 @@ permalink: /first-light-audit/
 
 # First Light software and redistribution audit
 
-**Decision for this snapshot: formal CF-20 First Light is blocked.** This audit pins the source of all eleven repositories. Its package and license evidence covers the artifacts identified below. The readiness check identifies the remaining profile reviews individually. A successful evidence integrity check confirms that the recorded files match their hashes. [Owner decision #83](https://github.com/01rabbit/Azazel/issues/83) · [Nexus entry criteria #478](https://github.com/01rabbit/Azazel-Nexus/issues/478)
+**The [CF-20 internal start worksheet](cf20-internal-start.md) governs the nominated internal run.** This audit pins the source of all eleven repositories. Its package and license evidence covers the artifacts identified below. The readiness check identifies the remaining profile reviews individually. A successful evidence integrity check confirms that the recorded files match their hashes. [Owner decision #83](https://github.com/01rabbit/Azazel/issues/83) · [Nexus entry criteria #478](https://github.com/01rabbit/Azazel-Nexus/issues/478)
 
 | Review | Evidence and outstanding work |
 | --- | --- |
@@ -64,7 +64,7 @@ The weekly source comparison reports default-branch changes relative to these pi
 
 Resolve each open entry with its product owner. Where the exact bytes or an original grant cannot be verified, obtain the missing evidence or remove or replace the asset in the affected distribution and review the rebuilt bytes. An exclusion needs a documented scope and independent checking against what actually ships. For a source offer or corresponding-source duty, record the delivery mechanism and verify it for the exact binary version.
 
-Once the software readiness command returns 0 on the reviewed candidate, attach that commit, output, digests and references to the First Light worksheet. Hardware-specific proofs remain with the Nexus hardware campaign. [Gateway acceptance #511](https://github.com/01rabbit/Azazel-Nexus/issues/511) · [First Light #478](https://github.com/01rabbit/Azazel-Nexus/issues/478)
+For series release, attach the passing software readiness result, commit, digests and references to the release record. For the internal CF-20 campaign, use the scoped worksheet above. Hardware-specific proofs remain with the Nexus hardware campaign. [Gateway acceptance #511](https://github.com/01rabbit/Azazel-Nexus/issues/511) · [First Light #478](https://github.com/01rabbit/Azazel-Nexus/issues/478)
 
 The [pre-signing candidate checks](merged-build-rehearsal.md) record the subsequent merged Edge rebuild and Nexus native software baseline.
 
