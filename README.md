@@ -1,6 +1,6 @@
 # Azazel
 
-![Azazel System Banner](docs/assets/branding/azazel-series-banner.png)
+![Azazel System Banner](https://raw.githubusercontent.com/01rabbit/Azazel/69bfce20433ce4695f9b7490c08e5ffa7883ab15/docs/assets/images/azazel-banner.png)
 
 Azazel is a cyber defense doctrine and tool family built around one principle: do not merely block the attacker; bind them, slow them, observe them, and buy time.
 
