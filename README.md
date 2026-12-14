@@ -1,29 +1,25 @@
-# `Azazel-<Form> <Role>` - Cyber Scapegoat Gateway
+# Azazel
 
 ![Azazel System Banner](docs/assets/branding/azazel-series-banner.png)
-
-## Development Status
-
-[![Azazel-Edge release](https://img.shields.io/github/v/release/01rabbit/Azazel-Edge?display_name=tag&label=Azazel-Edge&color=00c2d7)](https://github.com/01rabbit/Azazel-Edge/releases)
-[![Azazel-Gadget release](https://img.shields.io/github/v/release/01rabbit/Azazel-Gadget?display_name=tag&label=Azazel-Gadget&color=00c2d7)](https://github.com/01rabbit/Azazel-Gadget/releases)
-[![Azazel-Knowledge CI](https://img.shields.io/github/actions/workflow/status/01rabbit/Azazel-Knowledge/test.yml?label=Azazel-Knowledge%20CI)](https://github.com/01rabbit/Azazel-Knowledge/actions)
-[![Azazel-Fabric release](https://img.shields.io/github/v/release/01rabbit/Azazel-Fabric?display_name=tag&label=Azazel-Fabric&color=00c2d7)](https://github.com/01rabbit/Azazel-Fabric/releases)
-[![Azazel-Deception CI](https://img.shields.io/github/actions/workflow/status/01rabbit/Azazel-Deception/ci.yml?label=Azazel-Deception%20CI)](https://github.com/01rabbit/Azazel-Deception/actions)
-[![Azazel-Nexus CI](https://img.shields.io/github/actions/workflow/status/01rabbit/Azazel-Nexus/ci.yml?branch=main&label=Azazel-Nexus%20CI)](https://github.com/01rabbit/Azazel-Nexus/actions/workflows/ci.yml)
-[![Azazel-Edge release date](https://img.shields.io/github/release-date/01rabbit/Azazel-Edge?label=Azazel-Edge%20updated)](https://github.com/01rabbit/Azazel-Edge/releases)
-[![Azazel-Gadget release date](https://img.shields.io/github/release-date/01rabbit/Azazel-Gadget?label=Azazel-Gadget%20updated)](https://github.com/01rabbit/Azazel-Gadget/releases)
-[![Azazel-Knowledge last commit](https://img.shields.io/github/last-commit/01rabbit/Azazel-Knowledge?label=Azazel-Knowledge%20updated)](https://github.com/01rabbit/Azazel-Knowledge/commits/main)
-[![Azazel-Fabric release date](https://img.shields.io/github/release-date/01rabbit/Azazel-Fabric?label=Azazel-Fabric%20updated)](https://github.com/01rabbit/Azazel-Fabric/releases)
-[![Azazel-Deception last commit](https://img.shields.io/github/last-commit/01rabbit/Azazel-Deception?label=Azazel-Deception%20updated)](https://github.com/01rabbit/Azazel-Deception/commits/main)
-[![Azazel-MIO last commit](https://img.shields.io/github/last-commit/01rabbit/Azazel-MIO?label=Azazel-MIO%20updated)](https://github.com/01rabbit/Azazel-MIO/commits/main)
-[![Azazel-Boot last commit](https://img.shields.io/github/last-commit/01rabbit/Azazel-Boot?label=Azazel-Boot%20updated)](https://github.com/01rabbit/Azazel-Boot/commits/main)
-[![Azazel-Nexus last commit](https://img.shields.io/github/last-commit/01rabbit/Azazel-Nexus?label=Azazel-Nexus%20updated)](https://github.com/01rabbit/Azazel-Nexus/commits/main)
-
-**Nexus First Light.** The current milestone follows an observation from Edge intake through explanation, operator status, the UI and the audit trail on an 8 GiB Debian pilot. Hardware acceptance remains open. [First Light tracking issue](https://github.com/01rabbit/Azazel-Nexus/issues/478)
 
 Azazel is a cyber defense doctrine and tool family built around one principle: do not merely block the attacker; bind them, slow them, observe them, and buy time.
 
 It applies delaying action to cyberspace through detection, deterministic decision loops, controlled friction, selective redirection, bounded deception environments, and evidence-backed observation.
+
+## Development Status
+
+| Project | Release or CI | Recent activity |
+| --- | --- | --- |
+| [Azazel-Edge](https://github.com/01rabbit/Azazel-Edge) | [![Azazel-Edge release](https://img.shields.io/github/v/release/01rabbit/Azazel-Edge?display_name=tag&label=release&color=00c2d7)](https://github.com/01rabbit/Azazel-Edge/releases) | [![Azazel-Edge release date](https://img.shields.io/github/release-date/01rabbit/Azazel-Edge?label=release%20date)](https://github.com/01rabbit/Azazel-Edge/releases) |
+| [Azazel-Gadget](https://github.com/01rabbit/Azazel-Gadget) | [![Azazel-Gadget release](https://img.shields.io/github/v/release/01rabbit/Azazel-Gadget?display_name=tag&label=release&color=00c2d7)](https://github.com/01rabbit/Azazel-Gadget/releases) | [![Azazel-Gadget release date](https://img.shields.io/github/release-date/01rabbit/Azazel-Gadget?label=release%20date)](https://github.com/01rabbit/Azazel-Gadget/releases) |
+| [Azazel-Boot](https://github.com/01rabbit/Azazel-Boot) | — | [![Azazel-Boot last commit](https://img.shields.io/github/last-commit/01rabbit/Azazel-Boot?label=last%20commit)](https://github.com/01rabbit/Azazel-Boot/commits/main) |
+| [Azazel-Knowledge](https://github.com/01rabbit/Azazel-Knowledge) | [![Azazel-Knowledge CI](https://img.shields.io/github/actions/workflow/status/01rabbit/Azazel-Knowledge/test.yml?label=CI)](https://github.com/01rabbit/Azazel-Knowledge/actions) | [![Azazel-Knowledge last commit](https://img.shields.io/github/last-commit/01rabbit/Azazel-Knowledge?label=last%20commit)](https://github.com/01rabbit/Azazel-Knowledge/commits/main) |
+| [Azazel-Fabric](https://github.com/01rabbit/Azazel-Fabric) | [![Azazel-Fabric release](https://img.shields.io/github/v/release/01rabbit/Azazel-Fabric?display_name=tag&label=release&color=00c2d7)](https://github.com/01rabbit/Azazel-Fabric/releases) | [![Azazel-Fabric release date](https://img.shields.io/github/release-date/01rabbit/Azazel-Fabric?label=release%20date)](https://github.com/01rabbit/Azazel-Fabric/releases) |
+| [Azazel-Deception](https://github.com/01rabbit/Azazel-Deception) | [![Azazel-Deception CI](https://img.shields.io/github/actions/workflow/status/01rabbit/Azazel-Deception/ci.yml?label=CI)](https://github.com/01rabbit/Azazel-Deception/actions) | [![Azazel-Deception last commit](https://img.shields.io/github/last-commit/01rabbit/Azazel-Deception?label=last%20commit)](https://github.com/01rabbit/Azazel-Deception/commits/main) |
+| [Azazel-Nexus](https://github.com/01rabbit/Azazel-Nexus) | [![Azazel-Nexus CI](https://img.shields.io/github/actions/workflow/status/01rabbit/Azazel-Nexus/ci.yml?branch=main&label=CI)](https://github.com/01rabbit/Azazel-Nexus/actions/workflows/ci.yml) | [![Azazel-Nexus last commit](https://img.shields.io/github/last-commit/01rabbit/Azazel-Nexus?label=last%20commit)](https://github.com/01rabbit/Azazel-Nexus/commits/main) |
+| [Azazel-MIO](https://github.com/01rabbit/Azazel-MIO) | — | [![Azazel-MIO last commit](https://img.shields.io/github/last-commit/01rabbit/Azazel-MIO?label=last%20commit)](https://github.com/01rabbit/Azazel-MIO/commits/main) |
+
+**Nexus First Light.** The current milestone follows an observation from Edge intake through explanation, operator status, the UI and the audit trail on an 8 GiB Debian pilot. Hardware acceptance remains open. [First Light tracking issue](https://github.com/01rabbit/Azazel-Nexus/issues/478)
 
 ## Core Idea: Delaying Action in Cyberspace
 
