@@ -6,7 +6,7 @@ nav_exclude: true
 # Azazel Series: Third-Party Development Handoff
 
 Status: active development handoff baseline  
-Last updated: 2026-12-04
+Last updated: 2026-12-06
 Audience: an external engineering team taking responsibility for one or more Azazel repositories.
 
 This is the entry point for continuing the series without relying on private
@@ -54,6 +54,50 @@ Every proposed change must name its contribution to adversary progress suppressi
 Nexus's standalone target is Edge + M.I.O. (including admitted on-premises AI) + Knowledge Lite + Deception Lite. External full nodes are optional extensions, not prerequisites. Edge alone decides and enforces; M.I.O./Knowledge advise operators only in Nexus; Deception materializes only bounded Edge-approved environments. Model failure never transfers authority or stops basic defense. This is a target, not an implemented or verified claim.
 
 Reuse the comparison contract in #67 (including Edge #393); do not invent a parallel metric framework. Measure time to simulated protected-objective arrival and independently scored correct response completion from the same origin; report their difference only where both are observed, distinguish prevention, censoring, failures and missing data. Compare immediate containment, fixed delay, simpler equivalent defenses and delivered integrated capabilities under matching workloads, with preregistered margins, legitimate-service and resource gates, component ablations and honest negative results. Human response claims require independent operator evidence.
+
+## Isolated research and development delivery (2026-12-06)
+
+The owner reports that First Light was executed as planned. This is an
+execution report, not formal acceptance, measured HIL evidence, or closure of
+the pinned-candidate audit. [Nexus #478](https://github.com/01rabbit/Azazel-Nexus/issues/478)
+and [Azazel #83](https://github.com/01rabbit/Azazel/issues/83) retain their
+original evidence and acceptance requirements.
+
+Independent research development may proceed without changing the First Light
+candidate, deployed environment, signed records, procedures, configuration,
+pins, or gate criteria. The executable work register is
+[Azazel #67](https://github.com/01rabbit/Azazel/issues/67); the doctrine owner is
+[#62](https://github.com/01rabbit/Azazel/issues/62). Use the following priority
+order to select the next eligible bounded slice, not to bypass dependencies.
+
+| Priority / owner | Next deliverable | Boundary and prerequisite |
+|---|---|---|
+| P0 [Edge #393](https://github.com/01rabbit/Azazel-Edge/issues/393) | Offline benefit evidence and negative controls; first [PR #631](https://github.com/01rabbit/Azazel-Edge/pull/631) | Review and CI before adoption; no efficacy or HIL claim |
+| P0 [Edge #400](https://github.com/01rabbit/Azazel-Edge/issues/400) | Map safety invariants to existing scope, lease, readback, recovery and cumulative-impact tests | Reuse existing mechanism; no new live authority |
+| P1 [Edge #396](https://github.com/01rabbit/Azazel-Edge/issues/396) | Design and bounded offline comparison of existing eligible response alternatives | Preserve [Edge #408](https://github.com/01rabbit/Azazel-Edge/issues/408) research gates; no live control-path replacement |
+| P1 [Nexus #190](https://github.com/01rabbit/Azazel-Nexus/issues/190) | Minimal Mission Thread mapping, intent assurance and component ADR proposals | Respect Nexus AGENTS and accepted ADRs; no new runtime before individual design approvals and prerequisites |
+| P1 [M.I.O. #58](https://github.com/01rabbit/Azazel-MIO/issues/58), [Knowledge #66](https://github.com/01rabbit/Azazel-Knowledge/issues/66) | Offline advisory-quality, abstention, provenance and operator-effect evaluation | No product pin changes or decision authority; no independent human benefit claim without human evidence |
+| P2 [Deception #30](https://github.com/01rabbit/Azazel-Deception/issues/30), [Fabric #23](https://github.com/01rabbit/Azazel-Fabric/issues/23), [Gadget #18](https://github.com/01rabbit/Azazel-Gadget/issues/18) | Minimal isolated-environment evaluation design, existing contract review, constrained local-defense evaluation | Existing approvals, compatibility and isolation gates; no live expansion |
+| Hardware [Nexus #478](https://github.com/01rabbit/Azazel-Nexus/issues/478), [#513](https://github.com/01rabbit/Azazel-Nexus/issues/513), [#190](https://github.com/01rabbit/Azazel-Nexus/issues/190), [#4](https://github.com/01rabbit/Azazel-Nexus/issues/4) | Formal First Light acceptance, First Defense, component and integrated benefit validation | Preserve the hardware sequence, actual evidence and operator authorization |
+
+Mission assurance is the objective; temporal advantage is an operational effect,
+not a requirement to delay every threat. Distinguish performance of a mechanism
+from measured effectiveness for a protected mission. Derive the protected
+service and dependency scope from existing commissioning and service objectives.
+Use the existing #67 / Edge #393 comparison contract, keep missing observations
+distinct from verified non-completion, and include simpler defenses that can
+outperform the candidate. Preserve the already registered evaluation corpus and
+do not create a second runner.
+
+Use isolated branches and one bounded PR per work slice. Record the base SHA,
+owning issue, dependencies, tests and their results, failure/stop conditions,
+and the next eligible step. Independent offline implementation and tests may
+proceed where local contracts permit; Nexus design work remains design-only
+until its own approvals and prerequisites. Do not restore retired components,
+admit providers, enable enforcement, or deploy research changes to the pilot.
+New dependencies or candidate changes require their normal approval and
+candidate-specific license/SBOM/revalidation gates. The plan neither changes
+First Light acceptance nor asserts hardware success.
 
 ## 3. Product map and ownership
 
