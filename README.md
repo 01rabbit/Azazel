@@ -1,6 +1,6 @@
-# Azazel-<Form> <Role> - Cyber Scapegoat Gateway
+# `Azazel-<Form> <Role>` - Cyber Scapegoat Gateway
 
-![Azazel System Banner](docs/assets/branding/azazel-series-banner.svg)
+![Azazel System Banner](docs/assets/branding/azazel-series-banner.png)
 
 ## Development Status
 
@@ -9,11 +9,17 @@
 [![Azazel-Knowledge CI](https://img.shields.io/github/actions/workflow/status/01rabbit/Azazel-Knowledge/test.yml?label=Azazel-Knowledge%20CI)](https://github.com/01rabbit/Azazel-Knowledge/actions)
 [![Azazel-Fabric release](https://img.shields.io/github/v/release/01rabbit/Azazel-Fabric?display_name=tag&label=Azazel-Fabric&color=00c2d7)](https://github.com/01rabbit/Azazel-Fabric/releases)
 [![Azazel-Deception CI](https://img.shields.io/github/actions/workflow/status/01rabbit/Azazel-Deception/ci.yml?label=Azazel-Deception%20CI)](https://github.com/01rabbit/Azazel-Deception/actions)
+[![Azazel-Nexus CI](https://img.shields.io/github/actions/workflow/status/01rabbit/Azazel-Nexus/ci.yml?branch=main&label=Azazel-Nexus%20CI)](https://github.com/01rabbit/Azazel-Nexus/actions/workflows/ci.yml)
 [![Azazel-Edge release date](https://img.shields.io/github/release-date/01rabbit/Azazel-Edge?label=Azazel-Edge%20updated)](https://github.com/01rabbit/Azazel-Edge/releases)
 [![Azazel-Gadget release date](https://img.shields.io/github/release-date/01rabbit/Azazel-Gadget?label=Azazel-Gadget%20updated)](https://github.com/01rabbit/Azazel-Gadget/releases)
 [![Azazel-Knowledge last commit](https://img.shields.io/github/last-commit/01rabbit/Azazel-Knowledge?label=Azazel-Knowledge%20updated)](https://github.com/01rabbit/Azazel-Knowledge/commits/main)
 [![Azazel-Fabric release date](https://img.shields.io/github/release-date/01rabbit/Azazel-Fabric?label=Azazel-Fabric%20updated)](https://github.com/01rabbit/Azazel-Fabric/releases)
 [![Azazel-Deception last commit](https://img.shields.io/github/last-commit/01rabbit/Azazel-Deception?label=Azazel-Deception%20updated)](https://github.com/01rabbit/Azazel-Deception/commits/main)
+[![Azazel-MIO last commit](https://img.shields.io/github/last-commit/01rabbit/Azazel-MIO?label=Azazel-MIO%20updated)](https://github.com/01rabbit/Azazel-MIO/commits/main)
+[![Azazel-Boot last commit](https://img.shields.io/github/last-commit/01rabbit/Azazel-Boot?label=Azazel-Boot%20updated)](https://github.com/01rabbit/Azazel-Boot/commits/main)
+[![Azazel-Nexus last commit](https://img.shields.io/github/last-commit/01rabbit/Azazel-Nexus?label=Azazel-Nexus%20updated)](https://github.com/01rabbit/Azazel-Nexus/commits/main)
+
+**Nexus First Light.** The current milestone follows an observation from Edge intake through explanation, operator status, the UI and the audit trail on an 8 GiB Debian pilot. Hardware acceptance remains open. [First Light tracking issue](https://github.com/01rabbit/Azazel-Nexus/issues/478)
 
 Azazel is a cyber defense doctrine and tool family built around one principle: do not merely block the attacker; bind them, slow them, observe them, and buy time.
 
@@ -59,8 +65,8 @@ See also: [Deterministic Defense](docs/concepts/deterministic-defense.md) | [Off
 | [Azazel-Knowledge Advisor](https://github.com/01rabbit/Azazel-Knowledge) | AZ-04 | `GRIMOIRE` | Azazel-CTI | Advisory-only tactical CTI / Behavioral CTI node; never commands | Raspberry Pi 4 / on-premises (design target; deployment evidence pending) |
 | [Azazel-Fabric Contract](https://github.com/01rabbit/Azazel-Fabric) | AZ-05 | `COVENANT` | Azazel-Common | Shared contracts library — the series' common language, never a decision core | Cross-repository |
 | [Azazel-Deception Host](https://github.com/01rabbit/Azazel-Deception) | AZ-06 | `THEATRE` | — | Container-first Engagement Environment Plane; materializes, transitions, records, and resets Edge-approved deception environments | Pi 5 / ARM64 / AMD64 / x86 are design targets; support/HIL unverified |
-| [Azazel-Nexus Gateway](https://github.com/01rabbit/Azazel-Nexus) | AZ-07 | — | — | Target persistent self-contained integration of released components without creating another decision authority | Rugged x86_64 / Debian 13 (hardware support unverified) |
-| [Azazel-MIO](https://github.com/01rabbit/Azazel-MIO) | — | — | — | Shared bounded assessment, reasoning, explanation, and advisory core (foundation under construction); products retain transport, admission, lifecycle, and execution authority | Python library used through product-specific adapters; its existence does not mean series-wide integration is complete; integration status belongs to each product |
+| [Azazel-Nexus Gateway](https://github.com/01rabbit/Azazel-Nexus) | AZ-07 | `DOMINION` | — | Integrated SOC/NOC field node for cyber operational sustainment. Nexus observes and explains incidents and presents network health to operators. Edge owns security decisions and enforcement. | Rugged x86_64 / Debian 13 (hardware support unverified) |
+| [Azazel-MIO](https://github.com/01rabbit/Azazel-MIO) | — | — | — | Mission Intelligence Operator (M.I.O.), the shared Python core for assessment, explanation, and advice | Product-specific adapters own integration and execution |
 | Azazel (this repository) | — | — | — | Doctrine, architecture, naming, and product-family entry point | Cross-repository |
 
 Edge, Gadget, and Nexus are defensive deployment classes. Boot is not a deployment class: it provides user-assistance guidance for user-prepared Debian Live persistence and the existing Nexus tools installer, and builds no OS image or media. Deception is the attacker-facing engagement-environment execution class. Fabric and Knowledge are support classes; MIO supplies shared advisory computation and is not another deployment class or decision authority. No AZ designation or separate formal Role suffix is assigned to MIO by this table.
@@ -85,7 +91,7 @@ Naming rule summary: formal names use `Azazel-<Form> <Role>`. `Azazel-Deception 
 - Read [Azazel-Fabric](https://github.com/01rabbit/Azazel-Fabric) for shared series contracts and interoperability.
 - Read [Azazel-Deception](https://github.com/01rabbit/Azazel-Deception) for the container-first deception-environment runtime, reference packages, host capability model, lifecycle, evidence, and reset implementation.
 - Read [Azazel-Nexus](https://github.com/01rabbit/Azazel-Nexus) for the integrated field-node control plane, commissioning, local-first runtime, and HIL boundary.
-- Read [Azazel-MIO](https://github.com/01rabbit/Azazel-MIO) for the shared Python advisory core (still under construction; not a claim of series-wide integration), its internal assessment and reasoning interfaces (not public APIs), and product-adapter boundaries.
+- Read [Azazel-MIO](https://github.com/01rabbit/Azazel-MIO) for the shared advisory core, its assessment and reasoning interfaces, and product-adapter boundaries.
 
 ## AZ-06: Engagement Environment Plane
 
