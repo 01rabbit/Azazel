@@ -1244,11 +1244,11 @@
             },
             "cf20_internal_runbook": {
               "path": "cf20-internal-runbook.md",
-              "sha256": "0eeec08a3f3c268f636778b391d2503a1d5b11cc727c3439dd15fd787c48189b"
+              "sha256": "0f5cf5c6078f17e6a619e73b95e4a7849404a96444dee3ed7937d6b75004dea6"
             },
             "cf20_internal_start": {
               "path": "cf20-internal-start.md",
-              "sha256": "eb91e0125b2b93b46be4958af53b0529fe1f3a4c174771e681a94c17ef46e730"
+              "sha256": "51c5cb6037c913cb3ed46e8e5e8b250df7458ee85a56d1f41a47f0570cc25a18"
             },
             "cf20_internal_terms": {
               "path": "cf20-internal-terms.md",
