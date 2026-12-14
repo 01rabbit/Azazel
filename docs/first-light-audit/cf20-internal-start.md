@@ -1,6 +1,8 @@
 # CF-20 内部 First Light 開始判定
 
-**2026-12-14 のオーナー決定により、正式試験は試験機の現在の状態で行う。** 固定版の候補（Nexus `a4f2249`・Edge 0.2.0）は取りやめ、試験機を入れ直さない。試験機は承認済みの起動で Edge 0.2.2 をすでに有効にしており、巻き戻し防止の下限が 0.2.2 になっている。0.2.0 の候補はこの下限で正しく拒否された。古い候補に戻すために環境を作り直さず、新しい実装に合わせて本票と[実機手順](cf20-internal-runbook.md)を書き換えた。[オーナー決定](https://github.com/01rabbit/Azazel-Nexus/issues/598#issuecomment-7682888108)
+**2026-12-14 のオーナー決定により、正式試験は試験機の最新の状態で行う。** 固定版の候補（Nexus `a4f2249`・Edge 0.2.0）は取りやめ、試験機を入れ直さない。0.2.0 の候補は、試験機の巻き戻し防止の下限で正しく拒否された。古い候補に戻すために環境を作り直さず、新しい実装に合わせて本票と[実機手順](cf20-internal-runbook.md)を書き換えた。[オーナー決定](https://github.com/01rabbit/Azazel-Nexus/issues/598#issuecomment-7682888108)
+
+同じ日のうちに、本試験（#598 の条件 A〜D を含む）の開始前に Edge を 0.2.3 に上げた。0.2.2 では、ゲートウェイの EVE ファイルが 64 MiB の上限に達すると約 12 時間で観測が止まり、耐久試験（OMS-021）の結果にこの欠陥が入るためである。本試験の測定はまだ始まっていないので、すべての条件を同じ環境で比べられる。承認済みの起動で 0.2.3 が有効になると巻き戻し防止の下限は 0.2.3 に上がり、0.2.2 には戻せない。
 
 ## 対象（2026-12-14 以降）
 
@@ -8,15 +10,15 @@
 
 | 項目 | 値 |
 | --- | --- |
-| Nexus | `main` の `a55b38e0e3766d5ecc9b9d2a1750946432274092`（試験機に最後に導入したコミット）。試行の前に導入し直した場合は、導入したコミットで本表を固定し直す |
-| Edge Core | 0.2.2 amd64。生産元は Azazel-Edge `a976d49fb196456167fac7096263f9b82c940101`（[Azazel-Edge#635](https://github.com/01rabbit/Azazel-Edge/pull/635)） |
-| Edge の payload | `azazel-edge-core-0.2.2-x86_64.tar.gz`、SHA-256 `f763b5ac4dd6bb2b9fa5c8a7ff4310c2bb9060f242c517193455344a3205fa54` |
-| Edge の manifest | SHA-256 `0e115182cdef01129aa44e1e9711fd5d44fb25702c12d7d6f82e50fa930e597e` |
-| Edge の分離署名 | SHA-256 `d8ad911f7b1dbed88a3a28eb3c5f503b60e6ec01a7c947171cfc289de3123e82`。`azazel-edge-release` 発行元（公開鍵 `dd62728793f94ea8edb18c125891b59b86781cd2cb62a504dd861066a81edb46`）による |
-| Edge の release wrapper | SHA-256 `d90560f49584cab420953a9f892533c8584bad76c2a5b44fca4ce2691b5d99b4` |
+| Nexus | `main` の `ecf2ec2edd84a2ac6e373dbb05ba0e9ecbc73f89`（2026-12-14 15:24 JST に試験機に導入したコミット。Nexus #616〜#621 を含む）。試行の前に導入し直した場合は、導入したコミットで本表を固定し直す |
+| Edge Core | 0.2.3 amd64。生産元は Azazel-Edge `f30a2ee511e7775372516ee16a4140bbc53a1ca3`（[Azazel-Edge#663](https://github.com/01rabbit/Azazel-Edge/pull/663)。ゲートウェイの EVE の切り替えの [Azazel-Edge#662](https://github.com/01rabbit/Azazel-Edge/pull/662) を含む） |
+| Edge の payload | `azazel-edge-core-0.2.3-x86_64.tar.gz`、SHA-256 `adef78e14f6dd431ba87846a63ec5cdc58b05a9059547491c67e3a0b47381b5b` |
+| Edge の manifest | SHA-256 `6039a396d106565c1bde3c668cb70fd75e73b6ef1d2de597b896426f8587802d` |
+| Edge の分離署名 | SHA-256 `5302f2afcc317328effef1aac08dfe74ae03adb2c76d8624ebdc870a68197b24`。`azazel-edge-release` 発行元（公開鍵 `dd62728793f94ea8edb18c125891b59b86781cd2cb62a504dd861066a81edb46`）による |
+| Edge の release wrapper | SHA-256 `e9846059ce0efa02c202e2ef17db5493299440d413c451ce35a97138f1ec6a1d`（同じツリーから 2 回作って同じバイト） |
 | Suricata | Debian `1:7.0.10-1+deb13u4`（試験機に導入済みの版。選定済みの版と同じ） |
 
-値の出所は、Nexus `main` の[オフライン導入手順](https://github.com/01rabbit/Azazel-Nexus/blob/a55b38e0e3766d5ecc9b9d2a1750946432274092/docs/hil-runbooks/offline-install.md)と、試験機の `/opt/azazel/edge-core` で読み取った manifest・payload・署名のハッシュである。
+値の出所は、Nexus `main` の[オフライン導入手順](https://github.com/01rabbit/Azazel-Nexus/blob/ecf2ec2edd84a2ac6e373dbb05ba0e9ecbc73f89/docs/hil-runbooks/offline-install.md)と、試験機の `/opt/azazel/edge-core` で読み取った manifest・payload・署名のハッシュである。
 
 ## 同一性の確認（配布 verifier に代わるもの）
 
@@ -24,20 +26,21 @@
 
 1. **Nexus**：導入したコミットを、導入時の記録（`git archive` に使ったコミットと `packaging/install.sh --gateway` の結果）で確認する。本表のコミットと異なれば、表を固定し直してから進める。
 2. **Edge**：`azazel-nexus status` の Edge の節で、`version_matches` と `digest_matches` が合格し、発行元の認証が `azazel-edge-release` で成立していることを確認する。payload・manifest・署名のハッシュを上表と照合する。
-3. **発行元の信頼設定**：`/etc/azazel/edge-issuer/issuer.json` の公開鍵が上表と一致し、root 所有であることを確認する。巻き戻し防止の下限（0.2.2）を記録する。
+3. **発行元の信頼設定**：`/etc/azazel/edge-issuer/issuer.json` の公開鍵が上表と一致し、root 所有であることを確認する。巻き戻し防止の下限（0.2.3）を記録する。
 4. **activation**：現在の承認の世代、期限、付与されたユニットを記録する。期限が試行の期間に足りなければ、試行の前に承認を更新する。
 
 いずれかが一致しない、または確認できない場合は正式試験を保留する。
 
 ## オーナー決定（2026-12-14）
 
-- **#83 の採否と監査の引き継ぎ。** 旧候補のバイト列に対して行った #83 の採否と監査は、そのまま Edge 0.2.2 と Nexus `a55b38e0` に引き継ぎ、その結果を使う。差分の監査は行わない。
+- **#83 の採否と監査の引き継ぎ。** 旧候補のバイト列に対して行った #83 の採否と監査は、そのまま本表の Nexus と Edge 0.2.3 に引き継ぎ、その結果を使う。差分の監査は行わない。旧候補から本表までの差分は、記録のために次に挙げる。Nexus #616〜#621（OMS の訂正の集計、#572 の設計文書、HG-05 の道具の担い手の修正、Edge 0.2.3 の固定）と、Azazel-Edge #662・#663（ゲートウェイの EVE の切り替えと 0.2.3 の版上げ）。
+- **試験の範囲に含めないユニット。** 正式試験の間は止めてよい。止めた場合は、止めたユニットと時刻を試行記録に残す。
+- **HG-01。** 入れ直さないので、クリーンな導入直後の記録は取れない。代わりに、grant を取り下げた起動で記録を取る。取ったのは、動いていたユニットと、外部と結んだ接続の記録である。外部からの通信の取得は行っていないので、未実施と記録する。仕組みを大きく変える必要がある場合は適用外とする。
+- **試行の進め方。** 可能なものは並行して行う。
 
 ## 未確定（オーナーの判断が要るもの）
 
-- **試験の範囲に含めないユニットの扱い。** 試験機では、First Light の I0〜I3（観測のみの Edge Core）を超えるユニットが動いている。WAN 側の Edge の enforcement、おとり（decoy）、M.I.O. の助言、試作の画面などである。正式試験の間これらを止めるか、動かしたまま範囲外として記録するかを決める。
-- **HG-01 の扱い。** 入れ直さないため、クリーンな導入直後の記録は取れない。適用外とするか、grant を取り下げた再起動で代わりの記録を取るかを決める。
-- **正式試験の実施日。** activation の承認の期限との関係で決める。
+- **正式試験の実施日。** activation の承認の期限との関係で決める。現在の承認は世代 14 で、2026-12-17 15:25 JST に切れる。
 
 ## 取りやめた候補（2026-12-14 まで、記録として保持）
 
