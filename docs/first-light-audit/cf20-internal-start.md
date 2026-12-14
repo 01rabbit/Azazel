@@ -24,7 +24,7 @@
 
 旧候補の配布 verifier（`tools/verify_cf20_delivery.py` に 4 ファイルを渡す手順）は、受渡しから導入する場合の手順であり、導入済みの試験機には適用しない。代わりに、試行の開始時に次を確認して試行記録に残す。
 
-1. **Nexus**：導入したコミットを、導入時の記録（`git archive` に使ったコミットと `packaging/install.sh --gateway` の結果）で確認する。本表のコミットと異なれば、表を固定し直してから進める。
+1. **Nexus**：導入したコミットを、導入時の記録（`git archive` に使ったコミットと `packaging/install.sh --gateway` の結果）で確認する。本表のコミットと異なれば正式試験を保留し、実測値を試行記録に残して、本表を固定し直すかをオーナーが判断する。
 2. **Edge**：`azazel-nexus status` の Edge の節で、`version_matches` と `digest_matches` が合格し、発行元の認証が `azazel-edge-release` で成立していることを確認する。payload・manifest・署名のハッシュを上表と照合する。
 3. **発行元の信頼設定**：`/etc/azazel/edge-issuer/issuer.json` の公開鍵が上表と一致し、root 所有であることを確認する。巻き戻し防止の下限（0.2.3）を記録する。
 4. **activation**：現在の承認の世代、期限、付与されたユニットを記録する。期限が試行の期間に足りなければ、試行の前に承認を更新する。
